@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-29T00:38:10.666696+00:00",
+  "updatedAt": "2026-11-29T08:45:55.433436+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 478,
+  "totalVerifiedDeals": 483,
   "products": [
     {
       "id": "king-783403955",
@@ -33,22 +33,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-11-26T05:02:37.444425+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1080914823",
-      "name": "Riiffs - Goodness Oud Purple · 100 ML",
-      "brand": "Riiffs",
-      "shop": "The King of Parfums",
-      "price": 199.0,
-      "originalPrice": 529.0,
-      "discountPercent": 62.4,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/godd-069d645c087fd56e9c17335219936573-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/riiffs-goodness-oud-purple/?entry_path=category",
-      "category": "Perfumes",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-19T03:26:17.705867+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -401,22 +385,6 @@
       "volumeMl": 105.0,
       "concentration": null,
       "checkedAt": "2026-11-23T21:22:06.201745+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1585680070",
-      "name": "Riiffs - Intrepid · 100 ML (S/CAIXA)",
-      "brand": "Riiffs",
-      "shop": "The King of Parfums",
-      "price": 149.0,
-      "originalPrice": 249.0,
-      "discountPercent": 40.2,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/intrepid-0fc7d28031a859d94917335207520644-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/riiffs-intrepid/?entry_path=category",
-      "category": "Perfumes",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-19T03:26:17.705867+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -836,22 +804,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1080892947",
-      "name": "Riiffs - Intrepid · 100 ML",
-      "brand": "Riiffs",
-      "shop": "The King of Parfums",
-      "price": 199.0,
-      "originalPrice": 299.0,
-      "discountPercent": 33.4,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/intrepid-0fc7d28031a859d94917335207520644-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/riiffs-intrepid/?entry_path=category",
-      "category": "Perfumes",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-19T03:26:17.705867+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1562128404",
       "name": "Boadicea - Blue Sapphire Supercharged · 100 ML (S/CAIXA C/TAMPA)",
       "brand": "Boadicea",
@@ -881,6 +833,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-11-20T20:16:28.680048+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1562136703",
+      "name": "The Fragrance - Emerald Shine · 75 ML (SEM CAIXA)",
+      "brand": "The Fragrance",
+      "shop": "The King of Parfums",
+      "price": 1899.0,
+      "originalPrice": 2849.0,
+      "discountPercent": 33.3,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351272514-the-fragrance-emerald-shine-8b516bcb78eaef994517848376501247-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/the-fragrance-emerald-shine-6c4ra/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 75.0,
+      "concentration": null,
+      "checkedAt": "2026-11-29T08:45:49.371945+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1444,6 +1412,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1586337017",
+      "name": "Birkholz - Paris Mon Amour · 100 ML (S/CAIXA)",
+      "brand": "Birkholz",
+      "shop": "The King of Parfums",
+      "price": 1599.0,
+      "originalPrice": 2199.0,
+      "discountPercent": 27.3,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351980196-birkholz-paris-mon-amour-3d43e2ea509143e68217848377032373-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/birkholz-paris-mon-amour-pkt6f/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-11-29T08:45:49.371945+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1565531592",
       "name": "Xerjoff - Torino 21 · 100 ML (S/CAIXA)",
       "brand": "Xerjoff",
@@ -1601,6 +1585,22 @@
       "volumeMl": 10.0,
       "concentration": null,
       "checkedAt": "2026-11-19T21:31:34.703936+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1053903857",
+      "name": "Carolina Herrera - Good Girl Hair Mist · 30 ML",
+      "brand": "Carolina Herrera",
+      "shop": "The King of Parfums",
+      "price": 299.0,
+      "originalPrice": 399.0,
+      "discountPercent": 25.1,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/gd-6a38470eb1ea3f578e17304863749925-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/carolina-herrera-good-girl-hair-mist/?entry_path=category",
+      "category": "Perfumes designer",
+      "volumeMl": 30.0,
+      "concentration": null,
+      "checkedAt": "2026-11-20T11:38:42.381019+00:00",
       "basis": "store-listed-reference"
     }
   ]
