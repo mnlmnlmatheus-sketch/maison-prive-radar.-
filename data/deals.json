@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T17:49:45.203968+00:00",
+  "updatedAt": "2026-11-30T00:12:23.873529+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
   "totalVerifiedDeals": 481,
   "products": [
@@ -596,22 +596,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1066693053",
-      "name": "Nabeel - Ocean Blue · 100 ML",
-      "brand": "Nabeel",
-      "shop": "The King of Parfums",
-      "price": 299.0,
-      "originalPrice": 459.0,
-      "discountPercent": 34.9,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/ocean-blue-a07c3709ec5c9d142117319555738284-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/nabeel-ocean-blue/?entry_path=category",
-      "category": "Perfumes",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-20T03:13:20.221175+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1048984450",
       "name": "Xerjoff - Tony Iommi Deified Parfum · 50ML",
       "brand": "Xerjoff",
@@ -625,6 +609,22 @@
       "volumeMl": 50.0,
       "concentration": "Parfum",
       "checkedAt": "2026-11-22T03:12:44.885695+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1307057604",
+      "name": "Profumi Di Polignano - Crema Limone · 100 ML",
+      "brand": "Profumi Di Polignano",
+      "shop": "The King of Parfums",
+      "price": 1499.0,
+      "originalPrice": 2299.0,
+      "discountPercent": 34.8,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-1-ee97dcae1c99a0c4dd17570984633539-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/profumi-di-polignano-crema-limone/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-11-30T00:12:17.995055+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -737,22 +737,6 @@
       "volumeMl": 75.0,
       "concentration": null,
       "checkedAt": "2026-11-29T08:45:49.371945+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-339833980",
-      "name": "Xerjoff - Renaissance · 100 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2699.0,
-      "discountPercent": 33.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/renaa1-c2531c28a9312ae70116221361767510-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-renaissance/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-19T21:31:34.703936+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1524,6 +1508,38 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-685093418",
+      "name": "Xerjoff - Golden Green · 50 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2379.0,
+      "discountPercent": 24.4,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/golden-green1-778be6002268bc2e7e16908979364458-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-golden-green/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 50.0,
+      "concentration": null,
+      "checkedAt": "2026-11-30T00:12:17.995055+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-708222631",
+      "name": "Lattafa - Khaltaat Al Arabia Royal Delight · 100 ML",
+      "brand": "Lattafa",
+      "shop": "The King of Parfums",
+      "price": 249.0,
+      "originalPrice": 329.0,
+      "discountPercent": 24.3,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/royal1-286cfd42e42b24fa9416940112822425-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/lattafa-khaltaat-al-arabia-royal-delight/?entry_path=category",
+      "category": "Perfumes árabes",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-11-30T00:12:17.995055+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1432828687",
       "name": "Gulf Orchid - Old Fashioned · 100 ML",
       "brand": "Gulf Orchid",
@@ -1585,22 +1601,6 @@
       "volumeMl": 30.0,
       "concentration": "EDP",
       "checkedAt": "2026-11-29T08:45:49.371945+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-967317474",
-      "name": "Paco Rabanne - Calandre · 100 ML",
-      "brand": "Paco Rabanne",
-      "shop": "The King of Parfums",
-      "price": 379.0,
-      "originalPrice": 499.0,
-      "discountPercent": 24.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/calandre-d53af4e57c5cbeeb2d17204644601889-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/paco-rabanne-calandre/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-22T19:38:05.071041+00:00",
       "basis": "store-listed-reference"
     }
   ]
