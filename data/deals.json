@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-30T08:18:57.817502+00:00",
+  "updatedAt": "2026-11-30T22:32:35.757414+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 473,
+  "totalVerifiedDeals": 469,
   "products": [
     {
       "id": "king-783403955",
@@ -228,22 +228,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1048032090",
-      "name": "Creed - Delphinus · 100 ML",
-      "brand": "Creed",
-      "shop": "The King of Parfums",
-      "price": 2999.0,
-      "originalPrice": 5289.0,
-      "discountPercent": 43.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/238753503-creed-delphinus-4a4a864303988f6e0b17848325369871-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/creed-delphinus/?entry_path=category",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-20T20:16:28.680048+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-504389811",
       "name": "Xerjoff - Dolce Amalfi · 100 ML",
       "brand": "Xerjoff",
@@ -257,22 +241,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-11-22T11:22:01.007797+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-368423199",
-      "name": "Xerjoff - Decas · 100 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1759.0,
-      "originalPrice": 2999.0,
-      "discountPercent": 41.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/xerjoff-decas1-26f76367a9639be0f116293134383543-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-decas/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-20T20:16:28.680048+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -689,22 +657,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-11-23T21:22:06.201745+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1178141512",
-      "name": "Xerjoff - Mefisto Gentiluomo · 100 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1999.0,
-      "originalPrice": 2999.0,
-      "discountPercent": 33.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/375x500-524321-f10d9faa728d81d37416269862782610-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-mefisto-gentiluomo/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-20T20:16:28.680048+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1524,6 +1476,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1641996315",
+      "name": "Parfums de Marly - Haltane · 125 ML (S/CAIXA)",
+      "brand": "Parfums de Marly",
+      "shop": "The King of Parfums",
+      "price": 2299.0,
+      "originalPrice": 2999.0,
+      "discountPercent": 23.3,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/images-jpeg1-bf22afbb1de261461316913282127445-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/parfums-de-marly-haltane/?entry_path=category",
+      "category": "Perfumes de nicho",
+      "volumeMl": 125.0,
+      "concentration": null,
+      "checkedAt": "2026-11-30T22:32:28.130763+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1487273738",
       "name": "Byredo - Gypsy Water · 100 ML",
       "brand": "Byredo",
@@ -1601,6 +1569,38 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-11-28T01:58:57.526847+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1007675069",
+      "name": "Versace - Crystal Noir Eau de Parfum · 90 ML",
+      "brand": "Versace",
+      "shop": "The King of Parfums",
+      "price": 619.0,
+      "originalPrice": 799.0,
+      "discountPercent": 22.5,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/ve-c76d91b770b099d01917252957354579-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/versace-crystal-noir-eau-de-parfum/?entry_path=category",
+      "category": "Perfumes designer",
+      "volumeMl": 90.0,
+      "concentration": "EDP",
+      "checkedAt": "2026-11-21T17:31:05.508036+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1027127263",
+      "name": "Valentino - Kit Valentino Uomo · 100 ML x 100 ML x 4 ML",
+      "brand": "Valentino",
+      "shop": "The King of Parfums",
+      "price": 699.0,
+      "originalPrice": 899.0,
+      "discountPercent": 22.2,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/226037662-valentino-kit-valentino-uomo-ac48246670c4564e4c17848321118825-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/valentino-kit-valentino-uomo/?entry_path=category",
+      "category": "Perfumes designer",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-11-21T23:15:06.080047+00:00",
       "basis": "store-listed-reference"
     }
   ]
