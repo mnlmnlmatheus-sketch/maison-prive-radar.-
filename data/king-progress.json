@@ -1,23 +1,23 @@
 {
   "cursor": 0,
   "pages": {
-    "king-niche": 35,
-    "king-all": 153
+    "king-niche": 36,
+    "king-all": 154
   },
-  "lastRunAt": "2026-12-01T11:47:27.534732+00:00",
-  "verifiedThisRun": 26,
-  "addedThisRun": 23,
-  "catalogSize": 3523,
+  "lastRunAt": "2026-12-02T10:50:36.943795+00:00",
+  "verifiedThisRun": 28,
+  "addedThisRun": 27,
+  "catalogSize": 3533,
   "status": [
     {
       "source": "king-niche",
-      "page": 34,
+      "page": 35,
       "status": "ok",
-      "variants": 12
+      "variants": 14
     },
     {
       "source": "king-all",
-      "page": 152,
+      "page": 153,
       "status": "ok",
       "variants": 14
     }

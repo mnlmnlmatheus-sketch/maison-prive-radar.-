@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T11:47:33.597736+00:00",
+  "updatedAt": "2026-12-02T10:50:45.010892+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 463,
+  "totalVerifiedDeals": 466,
   "products": [
     {
       "id": "king-783403955",
@@ -401,22 +401,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-11-21T17:31:05.508036+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1572817030",
-      "name": "Initio - Side Effect · 90 ML (S/CAIXA)",
-      "brand": "Initio",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2899.0,
-      "discountPercent": 37.9,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/effect1-27ae56c991e50448f116807989432408-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/initio-side-effect/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 90.0,
-      "concentration": null,
-      "checkedAt": "2026-11-21T09:49:01.653798+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1364,22 +1348,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-627367394",
-      "name": "Initio - Side Effect · 90 ML",
-      "brand": "Initio",
-      "shop": "The King of Parfums",
-      "price": 2199.0,
-      "originalPrice": 2899.0,
-      "discountPercent": 24.1,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/effect1-27ae56c991e50448f116807989432408-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/initio-side-effect/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 90.0,
-      "concentration": null,
-      "checkedAt": "2026-11-21T09:49:01.653798+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-738145361",
       "name": "Jean Paul Gaultier - La Belle Eau de Parfum · 30 ML",
       "brand": "Jean Paul Gaultier",
@@ -1540,6 +1508,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1466790025",
+      "name": "Le Labo - Fleur d'Oranger 27 · 100 ML",
+      "brand": "Le Labo",
+      "shop": "The King of Parfums",
+      "price": 2399.0,
+      "originalPrice": 3099.0,
+      "discountPercent": 22.6,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/329623026-le-labo-fleur-d-oranger-27-5100a3c1bc4ffc9bc517848364228146-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/le-labo-fleur-doranger-27-gnmdj/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-02T10:50:36.943795+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1007675069",
       "name": "Versace - Crystal Noir Eau de Parfum · 90 ML",
       "brand": "Versace",
@@ -1601,6 +1585,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-01T11:47:27.534732+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1641993190",
+      "name": "Xerjoff - Gran Ballo · 100 ML (S/CAIXA)",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2299.0,
+      "discountPercent": 21.7,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/gran-ballo1-172bd4e65caf47976216389031648016-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-gran-ballo/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-11-25T22:31:13.212813+00:00",
       "basis": "store-listed-reference"
     }
   ]
