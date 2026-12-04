@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-03T13:22:25.598546+00:00",
+  "updatedAt": "2026-12-04T08:36:18.546004+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 402,
+  "totalVerifiedDeals": 383,
   "products": [
     {
       "id": "king-783403955",
@@ -212,22 +212,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-417523690",
-      "name": "Tom Ford - Rose Prick · 100ML",
-      "brand": "Tom Ford",
-      "shop": "The King of Parfums",
-      "price": 2248.0,
-      "originalPrice": 3699.0,
-      "discountPercent": 39.2,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/109068152-tom-ford-rose-prick-1ac3e53f5ee67257b517848274333456-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/tom-ford-rose-prick/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-23T00:52:20.922034+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-748446551",
       "name": "Carolina Herrera - 212 Men Heroes Forever Young · 150 ML",
       "brand": "Carolina Herrera",
@@ -289,22 +273,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-11-28T01:58:57.526847+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1562130146",
-      "name": "Thameen - Patiala · 100 ML (S/CAIXA C/TAMPA)",
-      "brand": "Thameen",
-      "shop": "The King of Parfums",
-      "price": 1569.0,
-      "originalPrice": 2499.0,
-      "discountPercent": 37.2,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/patiala-573c63c84f168ff99717539006108657-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/thameen-patiala/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-22T19:38:05.071041+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -628,22 +596,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-967324733",
-      "name": "Paco Rabanne - Phantom Intense · 100 ML",
-      "brand": "Paco Rabanne",
-      "shop": "The King of Parfums",
-      "price": 699.0,
-      "originalPrice": 999.0,
-      "discountPercent": 30.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/phantom-intense-180ac6de337b76ce8d17204648479177-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/paco-rabanne-phantom-intense/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-22T19:38:05.071041+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-941569320",
       "name": "Parfums de Marly - Delina Crème Mains · 30 ML",
       "brand": "Parfums de Marly",
@@ -900,22 +852,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1432828687",
-      "name": "Gulf Orchid - Old Fashioned · 100 ML",
-      "brand": "Gulf Orchid",
-      "shop": "The King of Parfums",
-      "price": 249.0,
-      "originalPrice": 329.0,
-      "discountPercent": 24.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/323303496-gulf-orchid-old-fashioned-f419badace93627ff917848362191313-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/gulf-orchid-old-fashioned-1xs57/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-23T00:52:20.922034+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-738145361",
       "name": "Jean Paul Gaultier - La Belle Eau de Parfum · 30 ML",
       "brand": "Jean Paul Gaultier",
@@ -929,22 +865,6 @@
       "volumeMl": 30.0,
       "concentration": "EDP",
       "checkedAt": "2026-11-29T08:45:49.371945+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-967317474",
-      "name": "Paco Rabanne - Calandre · 100 ML",
-      "brand": "Paco Rabanne",
-      "shop": "The King of Parfums",
-      "price": 379.0,
-      "originalPrice": 499.0,
-      "discountPercent": 24.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/calandre-d53af4e57c5cbeeb2d17204644601889-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/paco-rabanne-calandre/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-22T19:38:05.071041+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1601,6 +1521,86 @@
       "volumeMl": 100.0,
       "concentration": "Parfum",
       "checkedAt": "2026-11-28T18:56:56.320370+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1586335155",
+      "name": "Birkholz - Bordeaux Plaisir de la Nuit · 100 ML (S/CAIXA)",
+      "brand": "Birkholz",
+      "shop": "The King of Parfums",
+      "price": 1599.0,
+      "originalPrice": 1959.0,
+      "discountPercent": 18.4,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/354146981-birkholz-bordeaux-plaisir-de-la-nuit-be6531aceba388fcab17848379088187-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/birkholz-bordeaux-plaisir-de-la-nuit-1nhgt/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-04T08:36:12.531531+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1479476212",
+      "name": "Nusuk - Ana Al Awwal Golden · 100 ML",
+      "brand": "Nusuk",
+      "shop": "The King of Parfums",
+      "price": 179.0,
+      "originalPrice": 219.0,
+      "discountPercent": 18.3,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/194276572-nusuk-ana-al-awwal-golden-e13c1e293711be43a217848306290957-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/nusuk-ana-al-awwal-golden/?entry_path=category",
+      "category": "Perfumes",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-11-27T18:58:28.632287+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1582899807",
+      "name": "Birkholz - Visions Of Venice · 100 ML (S/ CAIXA)",
+      "brand": "Birkholz",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2199.0,
+      "discountPercent": 18.2,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351979964-birkholz-visions-of-venice-fcdd4f3d341979318517848377003094-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/birkholz-visions-of-venice-1wc3n/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-11-30T22:32:28.130763+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1571505043",
+      "name": "Stéphane Humbert Lucas 777 - The Queen and the Viper · 50 ML (SEM CAIXA)",
+      "brand": "Stéphane Humbert Lucas 777",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2199.0,
+      "discountPercent": 18.2,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/48e64740-1fbe-482c-88c1-a275c37fd7d3-1515a1464071682efd17647595987057-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/stephane-humbert-lucas-777-the-queen-and-the-viper-8ow71/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 50.0,
+      "concentration": null,
+      "checkedAt": "2026-11-25T02:27:13.452993+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1188421817",
+      "name": "Dolce & Gabbana - Light Blue Pour Homme Summer Vibes · 125 ML (S/ CAIXA)",
+      "brand": "Dolce & Gabbana",
+      "shop": "The King of Parfums",
+      "price": 449.0,
+      "originalPrice": 549.0,
+      "discountPercent": 18.2,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/lb-d5ed108120dc9ebac617177010319927-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/dolce-gabbana-light-blue-pour-homme-summer-vibes/?entry_path=category",
+      "category": "Perfumes designer",
+      "volumeMl": 125.0,
+      "concentration": null,
+      "checkedAt": "2026-11-24T06:01:07.843956+00:00",
       "basis": "store-listed-reference"
     }
   ]
