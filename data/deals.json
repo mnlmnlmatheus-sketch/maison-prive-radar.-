@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T08:36:18.546004+00:00",
+  "updatedAt": "2026-12-04T17:57:42.126409+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 383,
+  "totalVerifiedDeals": 369,
   "products": [
     {
       "id": "king-783403955",
@@ -145,6 +145,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-11-29T17:49:39.137784+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-564415162",
+      "name": "Lattafa - Maahir Black Edition Eau de Parfum · 100 ML",
+      "brand": "Lattafa",
+      "shop": "The King of Parfums",
+      "price": 279.0,
+      "originalPrice": 499.0,
+      "discountPercent": 44.1,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/lattafa-perfumes-maahir-black-lattafa-eau-de-parfu1-a5fb6d421bc1988a7d16708532307966-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/lattafa-maahir-black-edition-eau-de-parfum/?entry_path=category",
+      "category": "Perfumes árabes",
+      "volumeMl": 100.0,
+      "concentration": "EDP",
+      "checkedAt": "2026-12-04T17:57:33.195343+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -340,22 +356,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1533615532",
-      "name": "Boadicea - Glorious · 100 ML (S/CAIXA e  COM TAMPA)",
-      "brand": "Boadicea",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2799.0,
-      "discountPercent": 35.7,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/344161665-boadicea-glorious-dfa51c4cfbd1291ec517848373341536-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-glorious-1bj9q/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-23T09:02:56.502959+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1307057604",
       "name": "Profumi Di Polignano - Crema Limone · 100 ML",
       "brand": "Profumi Di Polignano",
@@ -513,22 +513,6 @@
       "volumeMl": 60.0,
       "concentration": null,
       "checkedAt": "2026-11-26T05:02:37.444425+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1531075240",
-      "name": "Boadicea - Knight of Love · 100 ML (S/CAIXA e  COM TAMPA)",
-      "brand": "Boadicea",
-      "shop": "The King of Parfums",
-      "price": 2499.0,
-      "originalPrice": 3599.0,
-      "discountPercent": 30.6,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/344765244-boadicea-knight-of-love-f3733a8e1fbb8b85de17848373491561-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-knight-of-love-s9txf/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-23T09:02:56.502959+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -980,22 +964,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-959544748",
-      "name": "Carolina Herrera - 212 NYC Body Spray · 250 ML",
-      "brand": "Carolina Herrera",
-      "shop": "The King of Parfums",
-      "price": 179.0,
-      "originalPrice": 229.0,
-      "discountPercent": 21.8,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/212-nyc-26bda3ead8dc384e9717195857598182-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/carolina-herrera-212-nyc-body-spray/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 250.0,
-      "concentration": null,
-      "checkedAt": "2026-11-23T00:52:20.922034+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1641995423",
       "name": "Xerjoff - 40 Knots · 100 ML (S/CAIXA)",
       "brand": "Xerjoff",
@@ -1364,22 +1332,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1517309591",
-      "name": "Sospiro - Maraschino · 100 ML (S/ CAIXA)",
-      "brand": "Sospiro",
-      "shop": "The King of Parfums",
-      "price": 1599.0,
-      "originalPrice": 1999.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/sem-titulo-1-0dfb8a0b268779f71517292541918901-640-0-53c2014b66c30b953b17555508107045-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/sospiro-maraschino/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-23T09:02:56.502959+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-738154133",
       "name": "Jean Paul Gaultier - La Belle Le Parfum · 100 ML",
       "brand": "Jean Paul Gaultier",
@@ -1556,6 +1508,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1582899444",
+      "name": "Birkholz - Saint Tropez Eclat du Soleil · 100 ML (S/ CAIXA)",
+      "brand": "Birkholz",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2199.0,
+      "discountPercent": 18.2,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351980381-birkholz-saint-tropez-eclat-du-soleil-fdf0f748cbea86f47d17848377063783-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/birkholz-saint-tropez-eclat-du-soleil-12rxp/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-04T17:57:33.195343+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1582899807",
       "name": "Birkholz - Visions Of Venice · 100 ML (S/ CAIXA)",
       "brand": "Birkholz",
@@ -1601,6 +1569,38 @@
       "volumeMl": 125.0,
       "concentration": null,
       "checkedAt": "2026-11-24T06:01:07.843956+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1580617390",
+      "name": "Memo Paris - French Leather · 75 ML (S/CAIXA S/TAMPA)",
+      "brand": "Memo Paris",
+      "shop": "The King of Parfums",
+      "price": 1399.0,
+      "originalPrice": 1699.0,
+      "discountPercent": 17.7,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-43-bcc946b5cd17f66f6117225522263589-640-0-7188cad07ca45504e717510738939590-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/memo-paris-french-leather1/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 75.0,
+      "concentration": null,
+      "checkedAt": "2026-11-23T21:22:06.201745+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1067589632",
+      "name": "Unique'e Luxury - Mashumaro · 1OO ML",
+      "brand": "Unique'e Luxury",
+      "shop": "The King of Parfums",
+      "price": 3299.0,
+      "originalPrice": 3999.0,
+      "discountPercent": 17.5,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/captura-de-tela-2024-11-19-164447-fe77dea940e3b9198c17320462969721-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/uniquee-luxury-mashumaro/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": null,
+      "concentration": null,
+      "checkedAt": "2026-12-02T10:50:36.943795+00:00",
       "basis": "store-listed-reference"
     }
   ]
