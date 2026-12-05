@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T17:57:42.126409+00:00",
+  "updatedAt": "2026-12-05T00:57:18.557511+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 369,
+  "totalVerifiedDeals": 383,
   "products": [
     {
       "id": "king-783403955",
@@ -160,7 +160,7 @@
       "category": "Perfumes árabes",
       "volumeMl": 100.0,
       "concentration": "EDP",
-      "checkedAt": "2026-12-04T17:57:33.195343+00:00",
+      "checkedAt": "2026-12-05T00:57:10.183573+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -228,6 +228,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1276197043",
+      "name": "Creed - Love in White · 75ML S/CAIXA S/TAMPA",
+      "brand": "Creed",
+      "shop": "The King of Parfums",
+      "price": 1199.0,
+      "originalPrice": 1954.0,
+      "discountPercent": 38.6,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/141525212-creed-love-in-white-e5679b8c62daa78e0217848283419909-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/creed-love-in-white/?entry_path=category",
+      "category": "Perfumes de nicho",
+      "volumeMl": 75.0,
+      "concentration": null,
+      "checkedAt": "2026-12-05T00:57:10.183573+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-748446551",
       "name": "Carolina Herrera - 212 Men Heroes Forever Young · 150 ML",
       "brand": "Carolina Herrera",
@@ -292,6 +308,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1408907856",
+      "name": "Lattafa - Bade'e Al Oud Amethyst · 100 ML",
+      "brand": "Lattafa",
+      "shop": "The King of Parfums",
+      "price": 239.0,
+      "originalPrice": 379.0,
+      "discountPercent": 36.9,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/141774998-lattafa-bade-e-al-oud-amethyst-9fd20278b978a11b4317848283600772-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/badee-al-oud-amethyst-lattafa-5-dias-uteis-para-envio/?entry_path=category",
+      "category": "Perfumes árabes",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-05T00:57:10.183573+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1562135993",
       "name": "The Fragrance - Saphirre Passion · 75 ML (SEM CAIXA)",
       "brand": "The Fragrance",
@@ -353,6 +385,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-11-26T05:02:37.444425+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1487252774",
+      "name": "Marc-Antoine Barrois - B683 · 100 ML",
+      "brand": "Marc-Antoine Barrois",
+      "shop": "The King of Parfums",
+      "price": 1999.0,
+      "originalPrice": 3104.0,
+      "discountPercent": 35.6,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/334474439-marc-antoine-barrois-b683-c8531d8673e26bb2a017848367717659-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/marc-antoine-barrois-b683-1k2c7/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-05T00:57:10.183573+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -452,22 +500,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1116934079",
-      "name": "Xerjoff - Regio · 100 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1699.0,
-      "originalPrice": 2529.0,
-      "discountPercent": 32.8,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/regio1-926798dd9c75059c5a16389024542336-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-regio-tester/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-23T21:22:06.201745+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1631590283",
       "name": "Initio - Oud for Happiness · 90 ML S/CAIXA",
       "brand": "Initio",
@@ -481,6 +513,22 @@
       "volumeMl": 90.0,
       "concentration": null,
       "checkedAt": "2026-12-03T13:22:17.044392+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1518673646",
+      "name": "Electimuss - Aurora · 100 ML",
+      "brand": "Electimuss",
+      "shop": "The King of Parfums",
+      "price": 1699.0,
+      "originalPrice": 2499.0,
+      "discountPercent": 32.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/342266241-electimuss-aurora-7acf5f0d8600af978117848372284104-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/electimuss-aurora-12rkf/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-05T00:57:10.183573+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -593,6 +641,38 @@
       "volumeMl": 30.0,
       "concentration": null,
       "checkedAt": "2026-11-24T17:42:00.105018+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1281214107",
+      "name": "Creed - Aventus · 100 ML - S/CAIXA S/TAMPA",
+      "brand": "Creed",
+      "shop": "The King of Parfums",
+      "price": 1999.0,
+      "originalPrice": 2799.0,
+      "discountPercent": 28.6,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/aventus1-b4c94ab44d9d36dfaf16680247366766-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/creed-aventus1/?entry_path=category",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-05T00:57:10.183573+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1276228683",
+      "name": "Creed - Silver Mountain Water · 100ML S/CAIXA S/TAMPA",
+      "brand": "Creed",
+      "shop": "The King of Parfums",
+      "price": 1999.0,
+      "originalPrice": 2799.0,
+      "discountPercent": 28.6,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/141526603-creed-silver-mountain-water-b7ac0c605903e053ca17848283570667-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/creed-silver-mountain-water1/?entry_path=category",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-05T00:57:10.183573+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -769,6 +849,22 @@
       "volumeMl": 50.0,
       "concentration": null,
       "checkedAt": "2026-11-25T12:52:23.539776+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1489596624",
+      "name": "Marc Antoine Barrois - Aldebaran · 100 ML",
+      "brand": "Marc Antoine Barrois",
+      "shop": "The King of Parfums",
+      "price": 1999.0,
+      "originalPrice": 2699.0,
+      "discountPercent": 25.9,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/334927280-marc-antoine-barrois-aldebaran-aef18d36e23960bc4917848368137058-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/marc-antoine-barrois-aldebaran-1bwke/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-05T00:57:10.183573+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1364,6 +1460,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-544948406",
+      "name": "Lancôme - La Vie Est Belle BODY CREAM · 200ML",
+      "brand": "Lancôme",
+      "shop": "The King of Parfums",
+      "price": 399.0,
+      "originalPrice": 499.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/lancome-la-vie-est-belle-laist-de-parfum-200ml1-c39aae4bdffd2a763916674759791308-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/lancome-la-vie-est-belle-lancome-lait-de-parfum-nutritif/?entry_path=category",
+      "category": "Perfumes designer",
+      "volumeMl": 200.0,
+      "concentration": null,
+      "checkedAt": "2026-12-05T00:57:10.183573+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-748222204",
       "name": "Carolina Herrera - Good Girl · 30 ML",
       "brand": "Carolina Herrera",
@@ -1489,118 +1601,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-04T08:36:12.531531+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1479476212",
-      "name": "Nusuk - Ana Al Awwal Golden · 100 ML",
-      "brand": "Nusuk",
-      "shop": "The King of Parfums",
-      "price": 179.0,
-      "originalPrice": 219.0,
-      "discountPercent": 18.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/194276572-nusuk-ana-al-awwal-golden-e13c1e293711be43a217848306290957-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/nusuk-ana-al-awwal-golden/?entry_path=category",
-      "category": "Perfumes",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-27T18:58:28.632287+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1582899444",
-      "name": "Birkholz - Saint Tropez Eclat du Soleil · 100 ML (S/ CAIXA)",
-      "brand": "Birkholz",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2199.0,
-      "discountPercent": 18.2,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351980381-birkholz-saint-tropez-eclat-du-soleil-fdf0f748cbea86f47d17848377063783-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/birkholz-saint-tropez-eclat-du-soleil-12rxp/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-04T17:57:33.195343+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1582899807",
-      "name": "Birkholz - Visions Of Venice · 100 ML (S/ CAIXA)",
-      "brand": "Birkholz",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2199.0,
-      "discountPercent": 18.2,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351979964-birkholz-visions-of-venice-fcdd4f3d341979318517848377003094-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/birkholz-visions-of-venice-1wc3n/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-30T22:32:28.130763+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1571505043",
-      "name": "Stéphane Humbert Lucas 777 - The Queen and the Viper · 50 ML (SEM CAIXA)",
-      "brand": "Stéphane Humbert Lucas 777",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2199.0,
-      "discountPercent": 18.2,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/48e64740-1fbe-482c-88c1-a275c37fd7d3-1515a1464071682efd17647595987057-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/stephane-humbert-lucas-777-the-queen-and-the-viper-8ow71/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 50.0,
-      "concentration": null,
-      "checkedAt": "2026-11-25T02:27:13.452993+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1188421817",
-      "name": "Dolce & Gabbana - Light Blue Pour Homme Summer Vibes · 125 ML (S/ CAIXA)",
-      "brand": "Dolce & Gabbana",
-      "shop": "The King of Parfums",
-      "price": 449.0,
-      "originalPrice": 549.0,
-      "discountPercent": 18.2,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/lb-d5ed108120dc9ebac617177010319927-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/dolce-gabbana-light-blue-pour-homme-summer-vibes/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 125.0,
-      "concentration": null,
-      "checkedAt": "2026-11-24T06:01:07.843956+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1580617390",
-      "name": "Memo Paris - French Leather · 75 ML (S/CAIXA S/TAMPA)",
-      "brand": "Memo Paris",
-      "shop": "The King of Parfums",
-      "price": 1399.0,
-      "originalPrice": 1699.0,
-      "discountPercent": 17.7,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-43-bcc946b5cd17f66f6117225522263589-640-0-7188cad07ca45504e717510738939590-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/memo-paris-french-leather1/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 75.0,
-      "concentration": null,
-      "checkedAt": "2026-11-23T21:22:06.201745+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1067589632",
-      "name": "Unique'e Luxury - Mashumaro · 1OO ML",
-      "brand": "Unique'e Luxury",
-      "shop": "The King of Parfums",
-      "price": 3299.0,
-      "originalPrice": 3999.0,
-      "discountPercent": 17.5,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/captura-de-tela-2024-11-19-164447-fe77dea940e3b9198c17320462969721-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/uniquee-luxury-mashumaro/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": null,
-      "concentration": null,
-      "checkedAt": "2026-12-02T10:50:36.943795+00:00",
       "basis": "store-listed-reference"
     }
   ]
