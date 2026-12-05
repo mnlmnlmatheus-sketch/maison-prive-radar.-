@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-05T09:02:16.609464+00:00",
+  "updatedAt": "2026-12-05T17:58:30.798292+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 390,
+  "totalVerifiedDeals": 386,
   "products": [
     {
       "id": "king-783403955",
@@ -65,22 +65,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-11-25T12:52:23.539776+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-946958146",
-      "name": "Lattafa - Affection · 100 ML",
-      "brand": "Lattafa",
-      "shop": "The King of Parfums",
-      "price": 199.0,
-      "originalPrice": 399.0,
-      "discountPercent": 50.1,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/afee-ed93b8aec2faef14ef17180190610174-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/lattafa-affection/?entry_path=category",
-      "category": "Perfumes árabes",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-24T06:01:07.843956+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -353,6 +337,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-01T11:47:27.534732+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1641994248",
+      "name": "Xerjoff - La Tosca · 100 ML (S/CAIXA)",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1599.0,
+      "originalPrice": 2499.0,
+      "discountPercent": 36.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/la-tosca1-cfff460ac41043524f16389028645803-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-la-tosca/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-05T17:58:22.349031+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -660,6 +660,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-405032573",
+      "name": "Xerjoff - La Tosca · 100 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2499.0,
+      "discountPercent": 28.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/la-tosca1-cfff460ac41043524f16389028645803-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-la-tosca/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-05T17:58:22.349031+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-405036495",
       "name": "Xerjoff - Dama Bianca · 100 ML",
       "brand": "Xerjoff",
@@ -833,6 +849,38 @@
       "volumeMl": 50.0,
       "concentration": null,
       "checkedAt": "2026-11-27T18:58:28.632287+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-487247661",
+      "name": "Afnan - Supremacy Silver · 100 ML",
+      "brand": "Afnan",
+      "shop": "The King of Parfums",
+      "price": 299.0,
+      "originalPrice": 399.0,
+      "discountPercent": 25.1,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/afnan-silver1-44f0c246fff20c70b416564673506509-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/afnan-supremacy-silver/?entry_path=category",
+      "category": "Perfumes árabes",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-05T17:58:22.349031+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-487244401",
+      "name": "Afnan - Supremacy In Heaven · 100 ML",
+      "brand": "Afnan",
+      "shop": "The King of Parfums",
+      "price": 299.0,
+      "originalPrice": 399.0,
+      "discountPercent": 25.1,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/afnan-in-heaven1-bdb849faade2cf6f8016564669768788-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/afnan-supremacy-in-heaven/?entry_path=category",
+      "category": "Perfumes árabes",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-05T17:58:22.349031+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1012,6 +1060,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-501387017",
+      "name": "Versace - Pour Homme Oud Noir · 100 ML",
+      "brand": "Versace",
+      "shop": "The King of Parfums",
+      "price": 599.0,
+      "originalPrice": 769.0,
+      "discountPercent": 22.1,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/versace-pour-homme-oud-noir1-73b19870f69a3974fd16594408424583-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/versace-pour-homme-oud-noir/?entry_path=category",
+      "category": "Perfumes designer",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-05T17:58:22.349031+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1641995423",
       "name": "Xerjoff - 40 Knots · 100 ML (S/CAIXA)",
       "brand": "Xerjoff",
@@ -1073,22 +1137,6 @@
       "volumeMl": 90.0,
       "concentration": null,
       "checkedAt": "2026-12-03T13:22:17.044392+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1553508690",
-      "name": "The Fragrance - Pearl Harmony · 75 ML",
-      "brand": "The Fragrance",
-      "shop": "The King of Parfums",
-      "price": 2199.0,
-      "originalPrice": 2799.0,
-      "discountPercent": 21.4,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/353791750-the-fragrance-pearl-harmony-932c9712b7eef4b56117848378678743-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/the-fragrance-pearl-harmony-39ck4/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 75.0,
-      "concentration": null,
-      "checkedAt": "2026-11-24T06:01:07.843956+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1553,54 +1601,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-11-30T22:32:28.130763+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1571505043",
-      "name": "Stéphane Humbert Lucas 777 - The Queen and the Viper · 50 ML (SEM CAIXA)",
-      "brand": "Stéphane Humbert Lucas 777",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2199.0,
-      "discountPercent": 18.2,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/48e64740-1fbe-482c-88c1-a275c37fd7d3-1515a1464071682efd17647595987057-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/stephane-humbert-lucas-777-the-queen-and-the-viper-8ow71/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 50.0,
-      "concentration": null,
-      "checkedAt": "2026-11-25T02:27:13.452993+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1188421817",
-      "name": "Dolce & Gabbana - Light Blue Pour Homme Summer Vibes · 125 ML (S/ CAIXA)",
-      "brand": "Dolce & Gabbana",
-      "shop": "The King of Parfums",
-      "price": 449.0,
-      "originalPrice": 549.0,
-      "discountPercent": 18.2,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/lb-d5ed108120dc9ebac617177010319927-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/dolce-gabbana-light-blue-pour-homme-summer-vibes/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 125.0,
-      "concentration": null,
-      "checkedAt": "2026-11-24T06:01:07.843956+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1067589632",
-      "name": "Unique'e Luxury - Mashumaro · 1OO ML",
-      "brand": "Unique'e Luxury",
-      "shop": "The King of Parfums",
-      "price": 3299.0,
-      "originalPrice": 3999.0,
-      "discountPercent": 17.5,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/captura-de-tela-2024-11-19-164447-fe77dea940e3b9198c17320462969721-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/uniquee-luxury-mashumaro/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": null,
-      "concentration": null,
-      "checkedAt": "2026-12-02T10:50:36.943795+00:00",
       "basis": "store-listed-reference"
     }
   ]
