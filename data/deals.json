@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T07:29:36.091975+00:00",
+  "updatedAt": "2026-12-06T17:06:48.059616+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 395,
+  "totalVerifiedDeals": 409,
   "products": [
     {
       "id": "king-783403955",
@@ -612,6 +612,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1134594227",
+      "name": "Dolce&Gabbana - The One · 75 ML",
+      "brand": "Dolce&Gabbana",
+      "shop": "The King of Parfums",
+      "price": 699.0,
+      "originalPrice": 999.0,
+      "discountPercent": 30.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/the-one-gold-f1-6772af3c3dd888b4ee16479760909119-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/dolcegabbana-the-one-gold/?entry_path=category",
+      "category": "Perfumes",
+      "volumeMl": 75.0,
+      "concentration": null,
+      "checkedAt": "2026-12-06T17:06:41.845271+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-484303510",
       "name": "Al Haramain - Amber Oud Exclusif Sport · 60ML",
       "brand": "Al Haramain",
@@ -1172,6 +1188,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-654409930",
+      "name": "Orientica - Royal Bleu · 80 ML",
+      "brand": "Orientica",
+      "shop": "The King of Parfums",
+      "price": 699.0,
+      "originalPrice": 899.0,
+      "discountPercent": 22.2,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/royal1-0e0b9a58bfd39dcca216863417009994-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/orientica-royal-bleu/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes árabes",
+      "volumeMl": 80.0,
+      "concentration": null,
+      "checkedAt": "2026-12-06T17:06:41.845271+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-501387017",
       "name": "Versace - Pour Homme Oud Noir · 100 ML",
       "brand": "Versace",
@@ -1460,6 +1492,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1631589285",
+      "name": "Parfums De Marly - Delina · 75 ML S/CAIXA",
+      "brand": "Parfums De Marly",
+      "shop": "The King of Parfums",
+      "price": 1999.0,
+      "originalPrice": 2499.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/delina1-44e8a8845e65a6cd4c16270774183462-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/parfums-de-marly-delina/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 75.0,
+      "concentration": null,
+      "checkedAt": "2026-12-06T17:06:41.845271+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1518671351",
       "name": "Electimuss - Black Caviar · 100 ML",
       "brand": "Electimuss",
@@ -1551,54 +1599,6 @@
       "url": "https://www.thekingofparfums.com.br/produtos/carolina-herrera-good-girl/?entry_path=category",
       "category": "Perfumes designer",
       "volumeMl": 30.0,
-      "concentration": null,
-      "checkedAt": "2026-11-28T18:56:56.320370+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-748222185",
-      "name": "Carolina Herrera - Good Girl · 80 ML",
-      "brand": "Carolina Herrera",
-      "shop": "The King of Parfums",
-      "price": 729.0,
-      "originalPrice": 899.0,
-      "discountPercent": 18.9,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/gg-9b6a948f65a2b1fcd316981661533995-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/carolina-herrera-good-girl/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 80.0,
-      "concentration": null,
-      "checkedAt": "2026-11-28T18:56:56.320370+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-842601480",
-      "name": "Hugo Boss - Boss Bottled Elixir · 100ML",
-      "brand": "Hugo Boss",
-      "shop": "The King of Parfums",
-      "price": 729.0,
-      "originalPrice": 899.0,
-      "discountPercent": 18.9,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/sem-titulo-1-75be6462d3eee78960169935768876431-80e9835116c08b5fd116993577861003-640-0-a8472d7093de69108417089770100849-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/hugo-boss-boss-bottled-elixir/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 100.0,
-      "concentration": "Elixir",
-      "checkedAt": "2026-11-26T05:02:37.444425+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1547906340",
-      "name": "Spirit Of Kings - Matar · 100 ML",
-      "brand": "Spirit Of Kings",
-      "shop": "The King of Parfums",
-      "price": 1299.0,
-      "originalPrice": 1599.0,
-      "discountPercent": 18.8,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351982545-spirit-of-kings-matar-0cbd891064e83f1cfa17848377237370-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/spirit-of-kings-matar-6nhs3/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-11-28T18:56:56.320370+00:00",
       "basis": "store-listed-reference"
