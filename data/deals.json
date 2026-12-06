@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-05T17:58:30.798292+00:00",
+  "updatedAt": "2026-12-06T00:02:32.229463+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 386,
+  "totalVerifiedDeals": 394,
   "products": [
     {
       "id": "king-783403955",
@@ -564,6 +564,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-484303510",
+      "name": "Al Haramain - Amber Oud Exclusif Sport · 60ML",
+      "brand": "Al Haramain",
+      "shop": "The King of Parfums",
+      "price": 329.0,
+      "originalPrice": 469.0,
+      "discountPercent": 29.9,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/ouod-sporyt1-4552e1619c89f2ca4616558604666650-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/al-haramain-amber-oud-exclusif-sport/?entry_path=category",
+      "category": "Perfumes árabes",
+      "volumeMl": 60.0,
+      "concentration": null,
+      "checkedAt": "2026-12-06T00:02:24.463989+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-941569320",
       "name": "Parfums de Marly - Delina Crème Mains · 30 ML",
       "brand": "Parfums de Marly",
@@ -772,6 +788,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1565531592",
+      "name": "Xerjoff - Torino 21 · 100 ML (S/CAIXA)",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1459.0,
+      "originalPrice": 1999.0,
+      "discountPercent": 27.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/xerjoff-torino1-eec238c30cec1332f216510904159861-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-torino-21/?entry_path=category",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-06T00:02:24.463989+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1339126484",
       "name": "Xerjoff - Duran Duran NeoRio Orange · 50 ML",
       "brand": "Xerjoff",
@@ -900,6 +932,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1381606976",
+      "name": "Mercedes-Benz - Select · 100 ML",
+      "brand": "Mercedes-Benz",
+      "shop": "The King of Parfums",
+      "price": 329.0,
+      "originalPrice": 436.0,
+      "discountPercent": 24.5,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/122121529-mercedes-benz-select-a84c2d09ea1b40ca2717848278876629-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/mercedes-benz-select/?entry_path=category",
+      "category": "Perfumes",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-06T00:02:24.463989+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-685093418",
       "name": "Xerjoff - Golden Green · 50 ML",
       "brand": "Xerjoff",
@@ -945,6 +993,22 @@
       "volumeMl": 30.0,
       "concentration": "EDP",
       "checkedAt": "2026-11-29T08:45:49.371945+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-488015434",
+      "name": "Al Haramain - L'Aventure Intense · 100 ML",
+      "brand": "Al Haramain",
+      "shop": "The King of Parfums",
+      "price": 319.0,
+      "originalPrice": 419.9,
+      "discountPercent": 24.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/124459516-al-haramain-l-aventure-intense-5c249f7e134cbd09e217848279382040-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/al-haramain-laventure-intense/?entry_path=category",
+      "category": "Perfumes árabes",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-06T00:02:24.463989+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1537,70 +1601,6 @@
       "volumeMl": 100.0,
       "concentration": "Parfum",
       "checkedAt": "2026-11-28T18:56:56.320370+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1586335155",
-      "name": "Birkholz - Bordeaux Plaisir de la Nuit · 100 ML (S/CAIXA)",
-      "brand": "Birkholz",
-      "shop": "The King of Parfums",
-      "price": 1599.0,
-      "originalPrice": 1959.0,
-      "discountPercent": 18.4,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/354146981-birkholz-bordeaux-plaisir-de-la-nuit-be6531aceba388fcab17848379088187-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/birkholz-bordeaux-plaisir-de-la-nuit-1nhgt/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-04T08:36:12.531531+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1479476212",
-      "name": "Nusuk - Ana Al Awwal Golden · 100 ML",
-      "brand": "Nusuk",
-      "shop": "The King of Parfums",
-      "price": 179.0,
-      "originalPrice": 219.0,
-      "discountPercent": 18.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/194276572-nusuk-ana-al-awwal-golden-e13c1e293711be43a217848306290957-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/nusuk-ana-al-awwal-golden/?entry_path=category",
-      "category": "Perfumes",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-27T18:58:28.632287+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1582899444",
-      "name": "Birkholz - Saint Tropez Eclat du Soleil · 100 ML (S/ CAIXA)",
-      "brand": "Birkholz",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2199.0,
-      "discountPercent": 18.2,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351980381-birkholz-saint-tropez-eclat-du-soleil-fdf0f748cbea86f47d17848377063783-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/birkholz-saint-tropez-eclat-du-soleil-12rxp/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-04T17:57:33.195343+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1582899807",
-      "name": "Birkholz - Visions Of Venice · 100 ML (S/ CAIXA)",
-      "brand": "Birkholz",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2199.0,
-      "discountPercent": 18.2,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351979964-birkholz-visions-of-venice-fcdd4f3d341979318517848377003094-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/birkholz-visions-of-venice-1wc3n/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-30T22:32:28.130763+00:00",
       "basis": "store-listed-reference"
     }
   ]
