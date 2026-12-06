@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T17:06:48.059616+00:00",
+  "updatedAt": "2026-12-06T23:21:16.110642+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 409,
+  "totalVerifiedDeals": 402,
   "products": [
     {
       "id": "king-783403955",
@@ -228,6 +228,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-417523690",
+      "name": "Tom Ford - Rose Prick · 100ML",
+      "brand": "Tom Ford",
+      "shop": "The King of Parfums",
+      "price": 2248.0,
+      "originalPrice": 3699.0,
+      "discountPercent": 39.2,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/109068152-tom-ford-rose-prick-1ac3e53f5ee67257b517848274333456-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/tom-ford-rose-prick/?entry_path=category",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-06T23:21:10.200909+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1565531246",
       "name": "Xerjoff - Erba Pura · 100 ML (S/CAIXA)",
       "brand": "Xerjoff",
@@ -273,22 +289,6 @@
       "volumeMl": 150.0,
       "concentration": null,
       "checkedAt": "2026-11-28T10:25:42.859980+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1572823408",
-      "name": "Stéphane Humbert Lucas 777 - Sand Dance · 50 ML (S/CAIXA C/TAMPA)",
-      "brand": "Stéphane Humbert Lucas 777",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2908.0,
-      "discountPercent": 38.1,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/dance-14d67e80ba5126930b17404235187861-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/stephane-humbert-lucas-777-sand-dance/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 50.0,
-      "concentration": null,
-      "checkedAt": "2026-11-25T02:27:13.452993+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -580,22 +580,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1562125703",
-      "name": "Memo Paris - Lalibela · 75ML SEM CAIXA",
-      "brand": "Memo Paris",
-      "shop": "The King of Parfums",
-      "price": 1359.0,
-      "originalPrice": 1954.0,
-      "discountPercent": 30.5,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-1-1641aa1d896a0691db17618239152422-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/memo-paris-lalibela/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 75.0,
-      "concentration": null,
-      "checkedAt": "2026-11-25T02:27:13.452993+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1518660647",
       "name": "Boadicea - Empire · 100 ML",
       "brand": "Boadicea",
@@ -644,6 +628,38 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1345296317",
+      "name": "Creed - Green Irish Tweed · 100 ML (S/ CAIXA S/TAMPA)",
+      "brand": "Creed",
+      "shop": "The King of Parfums",
+      "price": 1999.0,
+      "originalPrice": 2799.0,
+      "discountPercent": 28.6,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/creed-green-irish-tweed1-efcfb704c469e772d416624620786335-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/creed-green-irish-tweed/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-06T23:21:10.200909+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1276228683",
+      "name": "Creed - Silver Mountain Water · 100ML S/CAIXA S/TAMPA",
+      "brand": "Creed",
+      "shop": "The King of Parfums",
+      "price": 1999.0,
+      "originalPrice": 2799.0,
+      "discountPercent": 28.6,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/141526603-creed-silver-mountain-water-b7ac0c605903e053ca17848283570667-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/creed-silver-mountain-water1/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-06T23:21:10.200909+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1281214107",
       "name": "Creed - Aventus · 100 ML - S/CAIXA S/TAMPA",
       "brand": "Creed",
@@ -657,38 +673,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-06T07:29:28.529022+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1345296317",
-      "name": "Creed - Green Irish Tweed · 100 ML (S/ CAIXA S/TAMPA)",
-      "brand": "Creed",
-      "shop": "The King of Parfums",
-      "price": 1999.0,
-      "originalPrice": 2799.0,
-      "discountPercent": 28.6,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/creed-green-irish-tweed1-efcfb704c469e772d416624620786335-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/creed-green-irish-tweed/?entry_path=category",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-05T09:02:08.947023+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1276228683",
-      "name": "Creed - Silver Mountain Water · 100ML S/CAIXA S/TAMPA",
-      "brand": "Creed",
-      "shop": "The King of Parfums",
-      "price": 1999.0,
-      "originalPrice": 2799.0,
-      "discountPercent": 28.6,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/141526603-creed-silver-mountain-water-b7ac0c605903e053ca17848283570667-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/creed-silver-mountain-water1/?entry_path=category",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-05T00:57:10.183573+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1108,22 +1092,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1510771906",
-      "name": "Boadicea - Heroine · 100 ML (S/CAIXA e  COM TAMPA)",
-      "brand": "Boadicea",
-      "shop": "The King of Parfums",
-      "price": 1999.0,
-      "originalPrice": 2599.0,
-      "discountPercent": 23.1,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/339941995-boadicea-heroine-740321608e53495e9e17848370842968-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-heroine-1eoa9/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-25T02:27:13.452993+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1439205918",
       "name": "Gritti - Tangerina · 100 ML",
       "brand": "Gritti",
@@ -1332,6 +1300,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-422500134",
+      "name": "Narciso Rodriguez - For Him Bleu Noir EDT · 100 ML",
+      "brand": "Narciso Rodriguez",
+      "shop": "The King of Parfums",
+      "price": 629.0,
+      "originalPrice": 799.0,
+      "discountPercent": 21.3,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/narciso-edt1-e777cd23def5c6ac1a16438421910467-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/narciso-rodriguez-for-him-bleu-noir-edt/?entry_path=category",
+      "category": "Perfumes",
+      "volumeMl": 100.0,
+      "concentration": "EDT",
+      "checkedAt": "2026-12-06T23:21:10.200909+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-738913385",
       "name": "Paco Rabanne - Phantom Parfum · 100 ML",
       "brand": "Paco Rabanne",
@@ -1393,22 +1377,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-11-25T22:31:13.212813+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-873632741",
-      "name": "Lancôme - La Vie Est Belle Rose Extraordinaire · 30 ML",
-      "brand": "Lancôme",
-      "shop": "The King of Parfums",
-      "price": 379.0,
-      "originalPrice": 479.0,
-      "discountPercent": 20.9,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/la-vie-dd4e2b3d16a134e59a17133816428066-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/lancome-la-vie-est-belle-rose-extraordinaire/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 30.0,
-      "concentration": null,
-      "checkedAt": "2026-11-25T02:27:13.452993+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1601,6 +1569,38 @@
       "volumeMl": 30.0,
       "concentration": null,
       "checkedAt": "2026-11-28T18:56:56.320370+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-748222185",
+      "name": "Carolina Herrera - Good Girl · 80 ML",
+      "brand": "Carolina Herrera",
+      "shop": "The King of Parfums",
+      "price": 729.0,
+      "originalPrice": 899.0,
+      "discountPercent": 18.9,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/gg-9b6a948f65a2b1fcd316981661533995-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/carolina-herrera-good-girl/?entry_path=category",
+      "category": "Perfumes designer",
+      "volumeMl": 80.0,
+      "concentration": null,
+      "checkedAt": "2026-11-28T18:56:56.320370+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-842601480",
+      "name": "Hugo Boss - Boss Bottled Elixir · 100ML",
+      "brand": "Hugo Boss",
+      "shop": "The King of Parfums",
+      "price": 729.0,
+      "originalPrice": 899.0,
+      "discountPercent": 18.9,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/sem-titulo-1-75be6462d3eee78960169935768876431-80e9835116c08b5fd116993577861003-640-0-a8472d7093de69108417089770100849-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/hugo-boss-boss-bottled-elixir/?entry_path=category",
+      "category": "Perfumes designer",
+      "volumeMl": 100.0,
+      "concentration": "Elixir",
+      "checkedAt": "2026-11-26T05:02:37.444425+00:00",
       "basis": "store-listed-reference"
     }
   ]
