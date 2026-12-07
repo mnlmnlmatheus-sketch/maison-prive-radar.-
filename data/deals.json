@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T23:21:16.110642+00:00",
+  "updatedAt": "2026-12-07T08:06:18.664853+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 402,
+  "totalVerifiedDeals": 405,
   "products": [
     {
       "id": "king-783403955",
@@ -180,6 +180,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-368423199",
+      "name": "Xerjoff - Decas · 100 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1759.0,
+      "originalPrice": 2999.0,
+      "discountPercent": 41.3,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/xerjoff-decas1-26f76367a9639be0f116293134383543-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-decas/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-07T08:06:10.657018+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-950554732",
       "name": "Armaf - Club De Nuit Oud · 105 ML",
       "brand": "Armaf",
@@ -204,11 +220,11 @@
       "originalPrice": 2499.0,
       "discountPercent": 40.0,
       "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/106021694-xerjoff-dama-bianca-f470add4498b08d95417848273357239-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-dama-bianca/?entry_path=category&entry_category_id=8624724",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-dama-bianca/?entry_path=category",
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-11-28T10:25:42.859980+00:00",
+      "checkedAt": "2026-12-07T08:06:10.657018+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -380,11 +396,11 @@
       "originalPrice": 2499.0,
       "discountPercent": 36.0,
       "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/la-tosca1-cfff460ac41043524f16389028645803-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-la-tosca/?entry_path=category&entry_category_id=8624724",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-la-tosca/?entry_path=category",
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-05T17:58:22.349031+00:00",
+      "checkedAt": "2026-12-07T08:06:10.657018+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -513,6 +529,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-06T07:29:28.529022+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1116934079",
+      "name": "Xerjoff - Regio · 100 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1699.0,
+      "originalPrice": 2529.0,
+      "discountPercent": 32.8,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/regio1-926798dd9c75059c5a16389024542336-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-regio-tester/?entry_path=category",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-07T08:06:10.657018+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -708,22 +740,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-405032573",
-      "name": "Xerjoff - La Tosca · 100 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2499.0,
-      "discountPercent": 28.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/la-tosca1-cfff460ac41043524f16389028645803-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-la-tosca/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-05T17:58:22.349031+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-405036495",
       "name": "Xerjoff - Dama Bianca · 100 ML",
       "brand": "Xerjoff",
@@ -732,11 +748,27 @@
       "originalPrice": 2499.0,
       "discountPercent": 28.0,
       "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/106021694-xerjoff-dama-bianca-f470add4498b08d95417848273357239-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-dama-bianca/?entry_path=category&entry_category_id=8624724",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-dama-bianca/?entry_path=category",
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-11-28T10:25:42.859980+00:00",
+      "checkedAt": "2026-12-07T08:06:10.657018+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-405032573",
+      "name": "Xerjoff - La Tosca · 100 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2499.0,
+      "discountPercent": 28.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/la-tosca1-cfff460ac41043524f16389028645803-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-la-tosca/?entry_path=category",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-07T08:06:10.657018+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -881,22 +913,6 @@
       "volumeMl": 50.0,
       "concentration": null,
       "checkedAt": "2026-11-28T10:25:42.859980+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1339122868",
-      "name": "Xerjoff - Duran Duran NeoRio Green · 50 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1759.0,
-      "originalPrice": 2379.0,
-      "discountPercent": 26.1,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-2025-07-31t192021-661-8c73e985dc3870066d17540004324299-640-0-f60d09869ae635074b17605438509674-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-duran-duran-neorio-green/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 50.0,
-      "concentration": null,
-      "checkedAt": "2026-11-25T12:52:23.539776+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1060,6 +1076,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1178300958",
+      "name": "Kajal - Lamar · 100 ML",
+      "brand": "Kajal",
+      "shop": "The King of Parfums",
+      "price": 1299.0,
+      "originalPrice": 1699.0,
+      "discountPercent": 23.5,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/105724378-kajal-lamar-b6a6a9441a4b0bb89217848272944649-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/kajal-lamar/?entry_path=category",
+      "category": "Perfumes",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-07T08:06:10.657018+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1641996315",
       "name": "Parfums de Marly - Haltane · 125 ML (S/CAIXA)",
       "brand": "Parfums de Marly",
@@ -1188,6 +1220,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1641993190",
+      "name": "Xerjoff - Gran Ballo · 100 ML (S/CAIXA)",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2299.0,
+      "discountPercent": 21.7,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/gran-ballo1-172bd4e65caf47976216389031648016-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-gran-ballo/?entry_path=category",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-07T08:06:10.657018+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1641995423",
       "name": "Xerjoff - 40 Knots · 100 ML (S/CAIXA)",
       "brand": "Xerjoff",
@@ -1201,22 +1249,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-01T11:47:27.534732+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1641993190",
-      "name": "Xerjoff - Gran Ballo · 100 ML (S/CAIXA)",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2299.0,
-      "discountPercent": 21.7,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/gran-ballo1-172bd4e65caf47976216389031648016-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-gran-ballo/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-25T22:31:13.212813+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1569,38 +1601,6 @@
       "volumeMl": 30.0,
       "concentration": null,
       "checkedAt": "2026-11-28T18:56:56.320370+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-748222185",
-      "name": "Carolina Herrera - Good Girl · 80 ML",
-      "brand": "Carolina Herrera",
-      "shop": "The King of Parfums",
-      "price": 729.0,
-      "originalPrice": 899.0,
-      "discountPercent": 18.9,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/gg-9b6a948f65a2b1fcd316981661533995-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/carolina-herrera-good-girl/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 80.0,
-      "concentration": null,
-      "checkedAt": "2026-11-28T18:56:56.320370+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-842601480",
-      "name": "Hugo Boss - Boss Bottled Elixir · 100ML",
-      "brand": "Hugo Boss",
-      "shop": "The King of Parfums",
-      "price": 729.0,
-      "originalPrice": 899.0,
-      "discountPercent": 18.9,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/sem-titulo-1-75be6462d3eee78960169935768876431-80e9835116c08b5fd116993577861003-640-0-a8472d7093de69108417089770100849-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/hugo-boss-boss-bottled-elixir/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 100.0,
-      "concentration": "Elixir",
-      "checkedAt": "2026-11-26T05:02:37.444425+00:00",
       "basis": "store-listed-reference"
     }
   ]
