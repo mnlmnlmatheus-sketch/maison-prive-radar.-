@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T08:06:18.664853+00:00",
+  "updatedAt": "2026-12-07T21:52:44.355699+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 405,
+  "totalVerifiedDeals": 400,
   "products": [
     {
       "id": "king-783403955",
@@ -49,22 +49,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-11-27T18:58:28.632287+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-866824836",
-      "name": "Mercedes Benz - Sea · 100 ML",
-      "brand": "Mercedes Benz",
-      "shop": "The King of Parfums",
-      "price": 289.0,
-      "originalPrice": 620.0,
-      "discountPercent": 53.4,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/207552272-mercedes-benz-sea-b9ee86a828c0b5562f17848310637220-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/mercedes-benz-sea/?entry_path=category",
-      "category": "Perfumes",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-25T12:52:23.539776+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -580,6 +564,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-395138812",
+      "name": "Giorgio Armani - Stronger With You Intensely · 100 ML",
+      "brand": "Giorgio Armani",
+      "shop": "The King of Parfums",
+      "price": 829.0,
+      "originalPrice": 1199.0,
+      "discountPercent": 30.9,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/stronger1-991a7b92c2efa89dd716361429179022-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/giorgio-armani-stronger-with-you-intensely/?entry_path=category",
+      "category": "Perfumes designer",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-07T21:52:36.035355+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-838816693",
       "name": "Apple Beauty - Cinderella Pink · 60 ML",
       "brand": "Apple Beauty",
@@ -705,22 +705,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-06T07:29:28.529022+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-860263353",
-      "name": "Lattafa - Asad Zanzibar · 100 ML",
-      "brand": "Lattafa",
-      "shop": "The King of Parfums",
-      "price": 329.0,
-      "originalPrice": 459.0,
-      "discountPercent": 28.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/206123761-lattafa-asad-zanzibar-3e44c698ca52e4d86917848310179615-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/lattafa-asad-zanzibar/?entry_path=category",
-      "category": "Perfumes árabes",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-25T12:52:23.539776+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -980,19 +964,19 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1466828638",
-      "name": "Xerjoff - Alexandria II Anniversary · 100 ML",
-      "brand": "Xerjoff",
+      "id": "king-1375467695",
+      "name": "Nishane - Kredo · 100 ML (S/ CAIXA)",
+      "brand": "Nishane",
       "shop": "The King of Parfums",
-      "price": 2999.0,
-      "originalPrice": 3999.0,
+      "price": 1499.0,
+      "originalPrice": 1999.0,
       "discountPercent": 25.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/captura-de-tela-2026-03-05-145437-b6b147a98e5768437817727332846410-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-alexandria-ii-anniversary-uvxkg/?entry_path=category&entry_category_id=8624724",
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/kredo1-22a33ac63e3ecba9af16869476983532-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/nishane-kredo/?entry_path=category&entry_category_id=8624724",
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-11-25T12:52:23.539776+00:00",
+      "checkedAt": "2026-12-07T21:52:36.035355+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1217,6 +1201,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-05T17:58:22.349031+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1554611874",
+      "name": "Boadicea - Ardent · 100 ML (S/ CAIXA C/ TAMPA)",
+      "brand": "Boadicea",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2299.0,
+      "discountPercent": 21.7,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/339944174-boadicea-ardent-406e742128894009f117848370903200-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-ardent-fnncl/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-07T21:52:36.035355+00:00",
       "basis": "store-listed-reference"
     },
     {
