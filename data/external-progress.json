@@ -1,27 +1,27 @@
 {
-  "cursor": 0,
-  "lastRunAt": "2026-12-07T21:52:22.942296+00:00",
-  "verifiedThisRun": 65,
-  "addedThisRun": 11,
-  "catalogSize": 3511,
+  "cursor": 4,
+  "lastRunAt": "2026-12-08T07:41:38.227343+00:00",
+  "verifiedThisRun": 66,
+  "addedThisRun": 4,
+  "catalogSize": 3504,
   "status": [
     {
-      "source": "droper-sneakers",
-      "status": "ok",
-      "verified": 30
-    },
-    {
-      "source": "dl-nicho-2",
-      "status": "ok",
-      "verified": 11
-    },
-    {
-      "source": "dl-arabes-2",
+      "source": "dl-nicho-1",
       "status": "ok",
       "verified": 12
     },
     {
-      "source": "dl-geral-2",
+      "source": "droper-perfumes",
+      "status": "ok",
+      "verified": 30
+    },
+    {
+      "source": "dl-arabes-1",
+      "status": "ok",
+      "verified": 12
+    },
+    {
+      "source": "dl-designer-geral",
       "status": "ok",
       "verified": 12
     }

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T21:52:44.355699+00:00",
+  "updatedAt": "2026-12-08T07:41:55.590956+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 400,
+  "totalVerifiedDeals": 404,
   "products": [
     {
       "id": "king-783403955",
@@ -268,11 +268,11 @@
       "originalPrice": 1954.0,
       "discountPercent": 38.6,
       "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/141525212-creed-love-in-white-e5679b8c62daa78e0217848283419909-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/creed-love-in-white/?entry_path=category",
+      "url": "https://www.thekingofparfums.com.br/produtos/creed-love-in-white/?entry_path=category&entry_category_id=8624724",
       "category": "Perfumes de nicho",
       "volumeMl": 75.0,
       "concentration": null,
-      "checkedAt": "2026-12-05T00:57:10.183573+00:00",
+      "checkedAt": "2026-12-08T07:41:49.853973+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -289,6 +289,22 @@
       "volumeMl": 150.0,
       "concentration": null,
       "checkedAt": "2026-11-28T10:25:42.859980+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1150081784",
+      "name": "Kajal - Lamar Noir · 100 ML",
+      "brand": "Kajal",
+      "shop": "The King of Parfums",
+      "price": 1299.0,
+      "originalPrice": 2099.0,
+      "discountPercent": 38.1,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/lamar_noir-shop_1_afcb9289-29cf-4e99-a04d-6b5d086b04e5_2033x-54848a1fe954ce906b17417146456618-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/kajal-lamar-noir/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-08T07:41:49.853973+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -708,22 +724,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1483090469",
-      "name": "Gritti - Neroli Extreme · 100 ML",
-      "brand": "Gritti",
-      "shop": "The King of Parfums",
-      "price": 1579.0,
-      "originalPrice": 2199.0,
-      "discountPercent": 28.2,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/333488229-gritti-neroli-extreme-aebfa54cdc7f7f296317848366998917-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/gritti-neroli-extreme-12q21/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-25T22:31:13.212813+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-405036495",
       "name": "Xerjoff - Dama Bianca · 100 ML",
       "brand": "Xerjoff",
@@ -916,6 +916,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-505311307",
+      "name": "Xerjoff - Amabile · 100ml",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2414.0,
+      "discountPercent": 25.5,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/129142145-xerjoff-amabile-ce2a9d34d33709f8c317848280860661-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-amabile/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-08T07:41:49.853973+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1572821180",
       "name": "Stéphane Humbert Lucas 777 - Lady White Snake · 50 ML (S/CAIXA C/TAMPA)",
       "brand": "Stéphane Humbert Lucas 777",
@@ -961,6 +977,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-05T17:58:22.349031+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1480633616",
+      "name": "Imperial Parfums - Kashmir · 100 ML",
+      "brand": "Imperial Parfums",
+      "shop": "The King of Parfums",
+      "price": 1499.0,
+      "originalPrice": 1999.0,
+      "discountPercent": 25.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/editedimage_1789739382084-892ef48b4eb05bf96117897393879582-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/imperial-parfums-kashmir-fbc1f/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-08T07:41:49.853973+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1324,11 +1356,11 @@
       "originalPrice": 2414.0,
       "discountPercent": 21.3,
       "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/more-than1-d79bc164fb49ee741116926536217663-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-more-than-words/?entry_path=category",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-more-than-words/?entry_path=category&entry_category_id=8624724",
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-11-30T22:32:28.130763+00:00",
+      "checkedAt": "2026-12-08T07:41:49.853973+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1396,22 +1428,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-851685436",
-      "name": "Maison Alhambra - Galatea · 100 ML",
-      "brand": "Maison Alhambra",
-      "shop": "The King of Parfums",
-      "price": 199.0,
-      "originalPrice": 252.0,
-      "discountPercent": 21.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/galatea-118f0bded2d3b8f5cd17102692074845-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/maison-alhambra-galatea/?entry_path=category",
-      "category": "Perfumes árabes",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-25T22:31:13.212813+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-738214783",
       "name": "Paco Rabanne - Invictus Victory · 200 ML",
       "brand": "Paco Rabanne",
@@ -1457,22 +1473,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-11-27T18:58:28.632287+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-851675875",
-      "name": "Maison Alhambra - Reyna · 100 ML",
-      "brand": "Maison Alhambra",
-      "shop": "The King of Parfums",
-      "price": 199.0,
-      "originalPrice": 249.0,
-      "discountPercent": 20.1,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/reyna-05158d980cdce6bf5f17102685689058-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/maison-alhambra-reyna/?entry_path=category",
-      "category": "Perfumes árabes",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-25T22:31:13.212813+00:00",
       "basis": "store-listed-reference"
     },
     {
