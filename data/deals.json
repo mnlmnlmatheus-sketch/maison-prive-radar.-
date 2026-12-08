@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T07:41:55.590956+00:00",
+  "updatedAt": "2026-12-08T20:24:57.774533+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 404,
+  "totalVerifiedDeals": 402,
   "products": [
     {
       "id": "king-783403955",
@@ -17,22 +17,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-11-27T18:58:28.632287+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1526509776",
-      "name": "Boadicea - Rebellious · 100 ML (S/ CAIXA e COM TAMPA)",
-      "brand": "Boadicea",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 4799.0,
-      "discountPercent": 62.5,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/342263117-boadicea-rebellious-4373233866693b212d17848372196718-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-rebellious-1f0lr/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-26T05:02:37.444425+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -65,6 +49,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-01T11:47:27.534732+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1513596350",
+      "name": "Sospiro - Cavatina · 75 ML (SEM CAIXA)",
+      "brand": "Sospiro",
+      "shop": "The King of Parfums",
+      "price": 1199.0,
+      "originalPrice": 2299.0,
+      "discountPercent": 47.8,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-9703e6506cddf9d88b17555515178018-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/sospiro-cavatina/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 75.0,
+      "concentration": null,
+      "checkedAt": "2026-12-08T20:24:51.865886+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -292,6 +292,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1641993805",
+      "name": "Xerjoff - Casamorati Italica · 100 ML (S/CAIXA)",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1599.0,
+      "originalPrice": 2586.0,
+      "discountPercent": 38.2,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/xerjoff-italica1-e462fccba07a46aed416293133469335-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-casamorati-italica/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-08T20:24:51.865886+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1150081784",
       "name": "Kajal - Lamar Noir · 100 ML",
       "brand": "Kajal",
@@ -420,22 +436,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1526509648",
-      "name": "Boadicea - Envious · 100 ML (S/ CAIXA e COM TAMPA)",
-      "brand": "Boadicea",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2799.0,
-      "discountPercent": 35.7,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/344157916-boadicea-envious-728684b968d87d7eed17848373280317-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-envious-e47bj/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-26T05:02:37.444425+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1487252774",
       "name": "Marc-Antoine Barrois - B683 · 100 ML",
       "brand": "Marc-Antoine Barrois",
@@ -449,6 +449,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-05T00:57:10.183573+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1082685477",
+      "name": "Animale - Animale Seduction Homme · 30 ML",
+      "brand": "Animale",
+      "shop": "The King of Parfums",
+      "price": 129.0,
+      "originalPrice": 199.0,
+      "discountPercent": 35.2,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/animale-sedcution1-2777a31ba3a664d3c316299490977294-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/animale-animale-seduction-homme/?entry_path=category",
+      "category": "Perfumes",
+      "volumeMl": 30.0,
+      "concentration": null,
+      "checkedAt": "2026-12-08T20:24:51.865886+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -596,35 +612,19 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-838816693",
-      "name": "Apple Beauty - Cinderella Pink · 60 ML",
-      "brand": "Apple Beauty",
+      "id": "king-368422602",
+      "name": "Xerjoff - Casamorati Italica · 100 ML",
+      "brand": "Xerjoff",
       "shop": "The King of Parfums",
-      "price": 79.0,
-      "originalPrice": 114.0,
-      "discountPercent": 30.7,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/1000083575-5b64728bb2c8c9f07217084728202548-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/apple-beauty-cinderella-pink/?entry_path=category",
-      "category": "Perfumes",
-      "volumeMl": 60.0,
+      "price": 1799.0,
+      "originalPrice": 2586.0,
+      "discountPercent": 30.4,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/xerjoff-italica1-e462fccba07a46aed416293133469335-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-casamorati-italica/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-11-26T05:02:37.444425+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-838812128",
-      "name": "Apple Beauty - Cinderella Blue · 60 ML",
-      "brand": "Apple Beauty",
-      "shop": "The King of Parfums",
-      "price": 79.0,
-      "originalPrice": 114.0,
-      "discountPercent": 30.7,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/cinderella-blue-25a017298ad5b2e32417084525363407-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/apple-beauty-cinderella-blue/?entry_path=category",
-      "category": "Perfumes",
-      "volumeMl": 60.0,
-      "concentration": null,
-      "checkedAt": "2026-11-26T05:02:37.444425+00:00",
+      "checkedAt": "2026-12-08T20:24:51.865886+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -788,22 +788,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1571504101",
-      "name": "Stéphane Humbert Lucas 777 - Pink Boa · 50 ML (S/CAIXA C/TAMPA)",
-      "brand": "Stéphane Humbert Lucas 777",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2499.0,
-      "discountPercent": 28.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/244431079-stephane-humbert-lucas-777-pink-boa-8fdfa512094c85c1bb17848327774207-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/stephane-humbert-lucas-777-pink-boa/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 50.0,
-      "concentration": null,
-      "checkedAt": "2026-11-26T05:02:37.444425+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1586337017",
       "name": "Birkholz - Paris Mon Amour · 100 ML (S/CAIXA)",
       "brand": "Birkholz",
@@ -928,7 +912,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-08T07:41:49.853973+00:00",
+      "checkedAt": "2026-12-08T20:24:51.865886+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1164,11 +1148,11 @@
       "originalPrice": 2199.0,
       "discountPercent": 22.7,
       "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/97237104-xerjoff-kbridge-club-fe66cebb837814ab3517848269023013-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-kbridge-club/?entry_path=category&entry_category_id=8624724",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-kbridge-club/?entry_path=category",
       "category": "Perfumes de nicho",
       "volumeMl": 50.0,
       "concentration": null,
-      "checkedAt": "2026-11-29T00:38:04.625357+00:00",
+      "checkedAt": "2026-12-08T20:24:51.865886+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1329,6 +1313,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-06T07:29:28.529022+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1328968519",
+      "name": "Gritti - Gossip Night · 100 ML",
+      "brand": "Gritti",
+      "shop": "The King of Parfums",
+      "price": 1099.0,
+      "originalPrice": 1399.0,
+      "discountPercent": 21.4,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-2-98b10c2d127e6dc7a017594290703866-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/gritti-gossip-night/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-08T20:24:51.865886+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1540,6 +1540,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1329005602",
+      "name": "Gritti - Tutù Blanc · 100 ML",
+      "brand": "Gritti",
+      "shop": "The King of Parfums",
+      "price": 1599.0,
+      "originalPrice": 1999.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-4-78fb0378487a82430e17594311803920-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/gritti-tutu-blanc/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-08T20:24:51.865886+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-738154133",
       "name": "Jean Paul Gaultier - La Belle Le Parfum · 100 ML",
       "brand": "Jean Paul Gaultier",
@@ -1585,22 +1601,6 @@
       "volumeMl": 200.0,
       "concentration": null,
       "checkedAt": "2026-12-05T00:57:10.183573+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-748222204",
-      "name": "Carolina Herrera - Good Girl · 30 ML",
-      "brand": "Carolina Herrera",
-      "shop": "The King of Parfums",
-      "price": 399.0,
-      "originalPrice": 499.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/gg-9b6a948f65a2b1fcd316981661533995-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/carolina-herrera-good-girl/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 30.0,
-      "concentration": null,
-      "checkedAt": "2026-11-28T18:56:56.320370+00:00",
       "basis": "store-listed-reference"
     }
   ]
