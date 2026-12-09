@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T20:24:57.774533+00:00",
+  "updatedAt": "2026-12-09T05:43:15.621393+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 402,
+  "totalVerifiedDeals": 405,
   "products": [
     {
       "id": "king-783403955",
@@ -148,22 +148,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1281158368",
-      "name": "Xerjoff - Bouquet Ideale · 100 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1399.0,
-      "originalPrice": 2499.0,
-      "discountPercent": 44.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/bouquet-idealeeau-de-parfum-100ml1-b21efa941b3ec4a7bc16337232250530-640-0-8b5d32c92275d832a117545883451519-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-bouquet-ideale/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-26T15:13:38.924694+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-368423199",
       "name": "Xerjoff - Decas · 100 ML",
       "brand": "Xerjoff",
@@ -209,22 +193,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-07T08:06:10.657018+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1641992493",
-      "name": "Xerjoff - Lira · 100 ML (S/CAIXA)",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1499.0,
-      "originalPrice": 2499.0,
-      "discountPercent": 40.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/dsfsfsdf-3949fb31b97c2f474e17207903101917-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-lira/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-26T15:13:38.924694+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -468,6 +436,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1048984450",
+      "name": "Xerjoff - Tony Iommi Deified Parfum · 50ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2759.0,
+      "discountPercent": 34.8,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/captura-de-tela-2024-10-25-192556-741a25562763c6200317298951909384-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-tony-iommi-deified-parfum/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 50.0,
+      "concentration": "Parfum",
+      "checkedAt": "2026-12-09T05:43:07.466837+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1307057604",
       "name": "Profumi Di Polignano - Crema Limone · 100 ML",
       "brand": "Profumi Di Polignano",
@@ -628,6 +612,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1536244927",
+      "name": "Boadicea - Blue Sapphire · 100 ML (S/ CAIXA e COM TAMPA)",
+      "brand": "Boadicea",
+      "shop": "The King of Parfums",
+      "price": 3289.0,
+      "originalPrice": 4699.0,
+      "discountPercent": 30.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/340651025-boadicea-blue-sapphire-28aa830980262cda5817848371402306-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-blue-sapphire-acvy9/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-09T05:43:07.466837+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1518660647",
       "name": "Boadicea - Empire · 100 ML",
       "brand": "Boadicea",
@@ -673,6 +673,22 @@
       "volumeMl": 60.0,
       "concentration": null,
       "checkedAt": "2026-12-06T00:02:24.463989+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1524626741",
+      "name": "Boadicea - Blue Sapphire · 100 ML",
+      "brand": "Boadicea",
+      "shop": "The King of Parfums",
+      "price": 3549.0,
+      "originalPrice": 4999.0,
+      "discountPercent": 29.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/340651025-boadicea-blue-sapphire-28aa830980262cda5817848371402306-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-blue-sapphire-acvy9/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-09T05:43:07.466837+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -769,22 +785,6 @@
       "volumeMl": 50.0,
       "concentration": null,
       "checkedAt": "2026-11-28T10:25:42.859980+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-969798946",
-      "name": "Xerjoff - Lira · 100 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2499.0,
-      "discountPercent": 28.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/dsfsfsdf-3949fb31b97c2f474e17207903101917-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-lira/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-26T15:13:38.924694+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1084,11 +1084,11 @@
       "originalPrice": 1699.0,
       "discountPercent": 23.5,
       "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/105724378-kajal-lamar-b6a6a9441a4b0bb89217848272944649-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/kajal-lamar/?entry_path=category",
-      "category": "Perfumes",
+      "url": "https://www.thekingofparfums.com.br/produtos/kajal-lamar/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-07T08:06:10.657018+00:00",
+      "checkedAt": "2026-12-09T05:43:07.466837+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1412,6 +1412,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-969229528",
+      "name": "Versace - Red Jeans · 75 ML",
+      "brand": "Versace",
+      "shop": "The King of Parfums",
+      "price": 259.0,
+      "originalPrice": 329.0,
+      "discountPercent": 21.3,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/red-jeans1-57fca6f8a79992a5bd16281988405861-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/tester-versace-red-jeans-versace/?entry_path=category",
+      "category": "Perfumes designer",
+      "volumeMl": 75.0,
+      "concentration": null,
+      "checkedAt": "2026-12-09T05:43:07.466837+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-703194642",
       "name": "Azzaro - Wanted Eau de Parfum · 100 ML",
       "brand": "Azzaro",
@@ -1425,6 +1441,22 @@
       "volumeMl": 100.0,
       "concentration": "EDP",
       "checkedAt": "2026-11-30T08:18:50.433461+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-969228039",
+      "name": "Versace - Blue Jeans · 75 ML",
+      "brand": "Versace",
+      "shop": "The King of Parfums",
+      "price": 299.0,
+      "originalPrice": 378.0,
+      "discountPercent": 20.9,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/blue-jeans1-1ff0ff87a83fcb388416281987532413-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/tester-versace-blue-jeans-versace/?entry_path=category",
+      "category": "Perfumes designer",
+      "volumeMl": 75.0,
+      "concentration": null,
+      "checkedAt": "2026-12-09T05:43:07.466837+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1500,11 +1532,11 @@
       "originalPrice": 2499.0,
       "discountPercent": 20.0,
       "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/delina1-44e8a8845e65a6cd4c16270774183462-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/parfums-de-marly-delina/?entry_path=category&entry_category_id=8624724",
+      "url": "https://www.thekingofparfums.com.br/produtos/parfums-de-marly-delina/?entry_path=category",
       "category": "Perfumes de nicho",
       "volumeMl": 75.0,
       "concentration": null,
-      "checkedAt": "2026-12-06T17:06:41.845271+00:00",
+      "checkedAt": "2026-12-09T05:43:07.466837+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1540,6 +1572,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1576082016",
+      "name": "Sospiro - Vibranna · 100 ML (S/ CAIXA C/ TAMPA)",
+      "brand": "Sospiro",
+      "shop": "The King of Parfums",
+      "price": 1599.0,
+      "originalPrice": 1999.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/354168446-sospiro-vibranna-404f9ae6e8b3554f1e17848379209955-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/sospiro-vibranna-dsq22/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-09T05:43:07.466837+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1329005602",
       "name": "Gritti - Tutù Blanc · 100 ML",
       "brand": "Gritti",
@@ -1553,54 +1601,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-08T20:24:51.865886+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-738154133",
-      "name": "Jean Paul Gaultier - La Belle Le Parfum · 100 ML",
-      "brand": "Jean Paul Gaultier",
-      "shop": "The King of Parfums",
-      "price": 799.0,
-      "originalPrice": 999.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/lblp-049981d46e1aeae6d316977219208371-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/jean-paul-gaultier-la-belle-le-parfum/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 100.0,
-      "concentration": "Parfum",
-      "checkedAt": "2026-11-29T08:45:49.371945+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-738310240",
-      "name": "Jean Paul Gaultier - Scandal Eau de Parfum · 80 ML",
-      "brand": "Jean Paul Gaultier",
-      "shop": "The King of Parfums",
-      "price": 719.0,
-      "originalPrice": 899.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/scandal-307002c7e012b2729916977280356252-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/jean-paul-gaultier-scandal-eau-de-parfum/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 80.0,
-      "concentration": "EDP",
-      "checkedAt": "2026-11-29T00:38:04.625357+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-544948406",
-      "name": "Lancôme - La Vie Est Belle BODY CREAM · 200ML",
-      "brand": "Lancôme",
-      "shop": "The King of Parfums",
-      "price": 399.0,
-      "originalPrice": 499.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/lancome-la-vie-est-belle-laist-de-parfum-200ml1-c39aae4bdffd2a763916674759791308-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/lancome-la-vie-est-belle-lancome-lait-de-parfum-nutritif/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 200.0,
-      "concentration": null,
-      "checkedAt": "2026-12-05T00:57:10.183573+00:00",
       "basis": "store-listed-reference"
     }
   ]
