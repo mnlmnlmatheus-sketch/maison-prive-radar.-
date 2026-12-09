@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T05:43:15.621393+00:00",
+  "updatedAt": "2026-12-09T20:55:02.613431+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 405,
+  "totalVerifiedDeals": 403,
   "products": [
     {
       "id": "king-783403955",
@@ -68,22 +68,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1531075495",
-      "name": "Boadicea - Empire · 100 ML (S/CAIXA e  COM TAMPA)",
-      "brand": "Boadicea",
-      "shop": "The King of Parfums",
-      "price": 1999.0,
-      "originalPrice": 3799.0,
-      "discountPercent": 47.4,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/342262649-boadicea-empire-386f11dc1cd1a3642217848372167450-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-empire-1ocjy/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-26T23:51:50.291191+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1353110336",
       "name": "Xerjoff - Torino 22 · 50 ML",
       "brand": "Xerjoff",
@@ -145,6 +129,22 @@
       "volumeMl": 100.0,
       "concentration": "EDP",
       "checkedAt": "2026-12-05T00:57:10.183573+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-504389811",
+      "name": "Xerjoff - Dolce Amalfi · 100 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1699.0,
+      "originalPrice": 2908.0,
+      "discountPercent": 41.6,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/128920841-xerjoff-dolce-amalfi-fbf7bb77605a009c2617848280590170-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-dolce-amalfi/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-09T20:54:56.290196+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -324,6 +324,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1639603568",
+      "name": "Initio - Paragon · 90 ML (S/CAIXA)",
+      "brand": "Initio",
+      "shop": "The King of Parfums",
+      "price": 2199.0,
+      "originalPrice": 3499.0,
+      "discountPercent": 37.2,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/paragon-6115c83855acba9d6b17313288279047-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/initio-paragon/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 90.0,
+      "concentration": null,
+      "checkedAt": "2026-12-09T20:54:56.290196+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1408907856",
       "name": "Lattafa - Bade'e Al Oud Amethyst · 100 ML",
       "brand": "Lattafa",
@@ -337,22 +353,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-05T00:57:10.183573+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1562135993",
-      "name": "The Fragrance - Saphirre Passion · 75 ML (SEM CAIXA)",
-      "brand": "The Fragrance",
-      "shop": "The King of Parfums",
-      "price": 1899.0,
-      "originalPrice": 2999.0,
-      "discountPercent": 36.7,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351270735-the-fragrance-saphirre-passion-b25c8bc91d5e6fb2a317848376472715-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/the-fragrance-saphire-passion-osw8n/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 75.0,
-      "concentration": null,
-      "checkedAt": "2026-11-26T23:51:50.291191+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -628,22 +628,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1518660647",
-      "name": "Boadicea - Empire · 100 ML",
-      "brand": "Boadicea",
-      "shop": "The King of Parfums",
-      "price": 2799.0,
-      "originalPrice": 3999.0,
-      "discountPercent": 30.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/342262649-boadicea-empire-386f11dc1cd1a3642217848372167450-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-empire-1ocjy/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-26T23:51:50.291191+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1134594227",
       "name": "Dolce&Gabbana - The One · 75 ML",
       "brand": "Dolce&Gabbana",
@@ -689,6 +673,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-09T05:43:07.466837+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1061234744",
+      "name": "Initio - Paragon · 90 ML",
+      "brand": "Initio",
+      "shop": "The King of Parfums",
+      "price": 2499.0,
+      "originalPrice": 3499.0,
+      "discountPercent": 28.6,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/paragon-6115c83855acba9d6b17313288279047-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/initio-paragon/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 90.0,
+      "concentration": null,
+      "checkedAt": "2026-12-09T20:54:56.290196+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -964,6 +964,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-339854874",
+      "name": "Tiziana Terenzi - Orion · 100 ML",
+      "brand": "Tiziana Terenzi",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2399.0,
+      "discountPercent": 25.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/89155165-tiziana-terenzi-orion-9f03cc079ddb6ebe4017848264789376-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/tiziana-terenzi-orion/?entry_path=category",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-09T20:54:56.290196+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1480633616",
       "name": "Imperial Parfums - Kashmir · 100 ML",
       "brand": "Imperial Parfums",
@@ -1025,6 +1041,22 @@
       "volumeMl": 50.0,
       "concentration": null,
       "checkedAt": "2026-12-01T11:47:27.534732+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1431784391",
+      "name": "Gulf Orchid - Mangotini · 100 ML",
+      "brand": "Gulf Orchid",
+      "shop": "The King of Parfums",
+      "price": 249.0,
+      "originalPrice": 329.0,
+      "discountPercent": 24.3,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/323059645-gulf-orchid-mangotini-6309f36be0f3c02a6f17848361758629-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/gulf-orchid-mangotini-84d9c/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-09T20:54:56.290196+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1137,6 +1169,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-11-28T01:58:57.526847+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-342779200",
+      "name": "Armaf - Club De Nuit Milestone · 105 ML",
+      "brand": "Armaf",
+      "shop": "The King of Parfums",
+      "price": 269.0,
+      "originalPrice": 349.0,
+      "discountPercent": 22.9,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/club-d-nuit1-a5e6d6d6c2b18cd5cc16228318613357-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/armaf-club-de-nuit-milestone/?entry_path=category",
+      "category": "Perfumes árabes",
+      "volumeMl": 105.0,
+      "concentration": null,
+      "checkedAt": "2026-12-09T20:54:56.290196+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1553,54 +1601,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-11-29T17:49:39.137784+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1116934921",
-      "name": "Xerjoff - Fiore d'Ulivo · 100 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1759.0,
-      "originalPrice": 2199.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/fiore1-2aa8d2b5faa51c949616451309870806-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-fiore-dulivo/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-26T23:51:50.291191+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1576082016",
-      "name": "Sospiro - Vibranna · 100 ML (S/ CAIXA C/ TAMPA)",
-      "brand": "Sospiro",
-      "shop": "The King of Parfums",
-      "price": 1599.0,
-      "originalPrice": 1999.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/354168446-sospiro-vibranna-404f9ae6e8b3554f1e17848379209955-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/sospiro-vibranna-dsq22/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-09T05:43:07.466837+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1329005602",
-      "name": "Gritti - Tutù Blanc · 100 ML",
-      "brand": "Gritti",
-      "shop": "The King of Parfums",
-      "price": 1599.0,
-      "originalPrice": 1999.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-4-78fb0378487a82430e17594311803920-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/gritti-tutu-blanc/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-08T20:24:51.865886+00:00",
       "basis": "store-listed-reference"
     }
   ]
