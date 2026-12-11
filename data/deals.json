@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T03:25:32.152389+00:00",
+  "updatedAt": "2026-12-11T20:51:18.622801+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 395,
+  "totalVerifiedDeals": 392,
   "products": [
     {
       "id": "king-1560818176",
@@ -560,7 +560,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-11T03:25:26.232944+00:00",
+      "checkedAt": "2026-12-11T20:51:10.892079+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -704,7 +704,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-11T03:25:26.232944+00:00",
+      "checkedAt": "2026-12-11T20:51:10.892079+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -804,22 +804,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1126164589",
-      "name": "Xerjoff - JTC 400 · 50 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2499.0,
-      "discountPercent": 28.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/400-527dc0fc4e16e87c5d17316154656642-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-jtc-400/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 50.0,
-      "concentration": null,
-      "checkedAt": "2026-11-28T10:25:42.859980+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1524613707",
       "name": "Boadicea - Azrak · 100 ML",
       "brand": "Boadicea",
@@ -913,22 +897,6 @@
       "volumeMl": 50.0,
       "concentration": null,
       "checkedAt": "2026-11-28T18:56:56.320370+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1339121730",
-      "name": "Xerjoff - Duran Duran NeoRio Yellow · 50 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1759.0,
-      "originalPrice": 2379.0,
-      "discountPercent": 26.1,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-2025-07-31t191537-800-5b17263f839acfe82917540001922025-640-0-941417a56cdad66b1d17605437945647-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-duran-duran-neorio-yellow/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 50.0,
-      "concentration": null,
-      "checkedAt": "2026-11-28T10:25:42.859980+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1601,6 +1569,38 @@
       "volumeMl": 75.0,
       "concentration": null,
       "checkedAt": "2026-12-09T05:43:07.466837+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1518671351",
+      "name": "Electimuss - Black Caviar · 100 ML",
+      "brand": "Electimuss",
+      "shop": "The King of Parfums",
+      "price": 1999.0,
+      "originalPrice": 2499.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/342265549-electimuss-black-caviar-04c8a86c87d71c93a617848372254477-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/electimuss-black-caviar-efdud/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-11-29T17:49:39.137784+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1576082016",
+      "name": "Sospiro - Vibranna · 100 ML (S/ CAIXA C/ TAMPA)",
+      "brand": "Sospiro",
+      "shop": "The King of Parfums",
+      "price": 1599.0,
+      "originalPrice": 1999.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/354168446-sospiro-vibranna-404f9ae6e8b3554f1e17848379209955-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/sospiro-vibranna-dsq22/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-09T20:54:56.290196+00:00",
       "basis": "store-listed-reference"
     }
   ]
