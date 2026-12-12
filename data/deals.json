@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T20:51:18.622801+00:00",
+  "updatedAt": "2026-12-12T11:04:32.696777+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 392,
+  "totalVerifiedDeals": 385,
   "products": [
     {
       "id": "king-1560818176",
@@ -140,11 +140,11 @@
       "originalPrice": 2999.0,
       "discountPercent": 41.3,
       "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/xerjoff-decas1-26f76367a9639be0f116293134383543-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-decas/?entry_path=category&entry_category_id=8624724",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-decas/?entry_path=category",
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-07T08:06:10.657018+00:00",
+      "checkedAt": "2026-12-12T11:04:24.404765+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -188,11 +188,11 @@
       "originalPrice": 3699.0,
       "discountPercent": 39.2,
       "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/109068152-tom-ford-rose-prick-1ac3e53f5ee67257b517848274333456-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/tom-ford-rose-prick/?entry_path=category",
+      "url": "https://www.thekingofparfums.com.br/produtos/tom-ford-rose-prick/?entry_path=category&entry_category_id=8624724",
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-06T23:21:10.200909+00:00",
+      "checkedAt": "2026-12-12T11:04:24.404765+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -225,22 +225,6 @@
       "volumeMl": 75.0,
       "concentration": null,
       "checkedAt": "2026-12-08T07:41:49.853973+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-748446551",
-      "name": "Carolina Herrera - 212 Men Heroes Forever Young · 150 ML",
-      "brand": "Carolina Herrera",
-      "shop": "The King of Parfums",
-      "price": 429.0,
-      "originalPrice": 699.0,
-      "discountPercent": 38.6,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/heroesmen-91e5b4a17e852f9f3716981712964010-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/carolina-herrera-212-men-heroes-forever-young/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 150.0,
-      "concentration": null,
-      "checkedAt": "2026-11-28T10:25:42.859980+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -416,7 +400,7 @@
       "category": "Perfumes",
       "volumeMl": 30.0,
       "concentration": null,
-      "checkedAt": "2026-12-08T20:24:51.865886+00:00",
+      "checkedAt": "2026-12-12T11:04:24.404765+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1044,6 +1028,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1432828687",
+      "name": "Gulf Orchid - Old Fashioned · 100 ML",
+      "brand": "Gulf Orchid",
+      "shop": "The King of Parfums",
+      "price": 249.0,
+      "originalPrice": 329.0,
+      "discountPercent": 24.3,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/323303496-gulf-orchid-old-fashioned-f419badace93627ff917848362191313-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/gulf-orchid-old-fashioned-1xs57/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-12T11:04:24.404765+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1431784391",
       "name": "Gulf Orchid - Mangotini · 100 ML",
       "brand": "Gulf Orchid",
@@ -1200,7 +1200,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 50.0,
       "concentration": null,
-      "checkedAt": "2026-12-08T20:24:51.865886+00:00",
+      "checkedAt": "2026-12-12T11:04:24.404765+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1444,22 +1444,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-748475257",
-      "name": "Carolina Herrera - 212 VIP Rosé · 80 ML",
-      "brand": "Carolina Herrera",
-      "shop": "The King of Parfums",
-      "price": 629.0,
-      "originalPrice": 799.0,
-      "discountPercent": 21.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/vip-roes-da452c2ef933dbaa9216981721578935-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/carolina-herrera-212-vip-rose/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 80.0,
-      "concentration": null,
-      "checkedAt": "2026-11-28T10:25:42.859980+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-969229528",
       "name": "Versace - Red Jeans · 75 ML",
       "brand": "Versace",
@@ -1585,6 +1569,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-11-29T17:49:39.137784+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1517309591",
+      "name": "Sospiro - Maraschino · 100 ML (S/ CAIXA)",
+      "brand": "Sospiro",
+      "shop": "The King of Parfums",
+      "price": 1599.0,
+      "originalPrice": 1999.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/sem-titulo-1-0dfb8a0b268779f71517292541918901-640-0-53c2014b66c30b953b17555508107045-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/sospiro-maraschino/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-12T11:04:24.404765+00:00",
       "basis": "store-listed-reference"
     },
     {
