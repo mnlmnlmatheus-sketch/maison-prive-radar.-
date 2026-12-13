@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-13T02:52:27.654515+00:00",
+  "updatedAt": "2026-12-13T17:37:38.534361+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 358,
+  "totalVerifiedDeals": 342,
   "products": [
     {
       "id": "king-1560818176",
@@ -484,22 +484,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1562136703",
-      "name": "The Fragrance - Emerald Shine · 75 ML (SEM CAIXA)",
-      "brand": "The Fragrance",
-      "shop": "The King of Parfums",
-      "price": 1899.0,
-      "originalPrice": 2849.0,
-      "discountPercent": 33.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351272514-the-fragrance-emerald-shine-8b516bcb78eaef994517848376501247-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/the-fragrance-emerald-shine-6c4ra/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 75.0,
-      "concentration": null,
-      "checkedAt": "2026-11-29T08:45:49.371945+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-339833980",
       "name": "Xerjoff - Renaissance · 100 ML",
       "brand": "Xerjoff",
@@ -868,22 +852,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1586337017",
-      "name": "Birkholz - Paris Mon Amour · 100 ML (S/CAIXA)",
-      "brand": "Birkholz",
-      "shop": "The King of Parfums",
-      "price": 1599.0,
-      "originalPrice": 2199.0,
-      "discountPercent": 27.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351980196-birkholz-paris-mon-amour-3d43e2ea509143e68217848377032373-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/birkholz-paris-mon-amour-pkt6f/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-29T08:45:49.371945+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1565531592",
       "name": "Xerjoff - Torino 21 · 100 ML (S/CAIXA)",
       "brand": "Xerjoff",
@@ -1124,22 +1092,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-738145361",
-      "name": "Jean Paul Gaultier - La Belle Eau de Parfum · 30 ML",
-      "brand": "Jean Paul Gaultier",
-      "shop": "The King of Parfums",
-      "price": 379.0,
-      "originalPrice": 499.0,
-      "discountPercent": 24.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/la-belle-b013065cb896f108d916977215925622-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/jean-paul-gaultier-la-belle-eau-de-parfum/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 30.0,
-      "concentration": "EDP",
-      "checkedAt": "2026-11-29T08:45:49.371945+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-488015434",
       "name": "Al Haramain - L'Aventure Intense · 100 ML",
       "brand": "Al Haramain",
@@ -1232,7 +1184,7 @@
       "category": "Perfumes árabes",
       "volumeMl": 105.0,
       "concentration": null,
-      "checkedAt": "2026-12-09T20:54:56.290196+00:00",
+      "checkedAt": "2026-12-13T17:37:30.195678+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1508,38 +1460,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-738214783",
-      "name": "Paco Rabanne - Invictus Victory · 200 ML",
-      "brand": "Paco Rabanne",
-      "shop": "The King of Parfums",
-      "price": 799.0,
-      "originalPrice": 1004.0,
-      "discountPercent": 20.4,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/victory-8818c3240db365337916977241280267-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/paco-rabanne-invictus-victory/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 200.0,
-      "concentration": null,
-      "checkedAt": "2026-11-29T08:45:49.371945+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1584756002",
-      "name": "Boadicea - Oud Sapphire · 100 ML (S/CAIXA C/TAMPA)",
-      "brand": "Boadicea",
-      "shop": "The King of Parfums",
-      "price": 3999.0,
-      "originalPrice": 4999.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351261294-boadicea-oud-sapphire-cf91756202e0b8acc417848376351880-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-oud-sapphire-1h62b/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-29T08:45:49.371945+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1631589285",
       "name": "Parfums De Marly - Delina · 75 ML S/CAIXA",
       "brand": "Parfums De Marly",
@@ -1601,6 +1521,86 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-09T20:54:56.290196+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1329005602",
+      "name": "Gritti - Tutù Blanc · 100 ML",
+      "brand": "Gritti",
+      "shop": "The King of Parfums",
+      "price": 1599.0,
+      "originalPrice": 1999.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-4-78fb0378487a82430e17594311803920-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/gritti-tutu-blanc/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-08T20:24:51.865886+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-544948406",
+      "name": "Lancôme - La Vie Est Belle BODY CREAM · 200ML",
+      "brand": "Lancôme",
+      "shop": "The King of Parfums",
+      "price": 399.0,
+      "originalPrice": 499.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/lancome-la-vie-est-belle-laist-de-parfum-200ml1-c39aae4bdffd2a763916674759791308-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/lancome-la-vie-est-belle-lancome-lait-de-parfum-nutritif/?entry_path=category",
+      "category": "Perfumes designer",
+      "volumeMl": 200.0,
+      "concentration": null,
+      "checkedAt": "2026-12-05T00:57:10.183573+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1116202657",
+      "name": "By Kilian - Angels' Share · 100 ML",
+      "brand": "By Kilian",
+      "shop": "The King of Parfums",
+      "price": 3499.0,
+      "originalPrice": 4299.0,
+      "discountPercent": 18.6,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/angels-share1-2d17e278d2fd86631116355424518887-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/by-kilian-angels-share/?entry_path=category",
+      "category": "Perfumes",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-07T21:52:36.035355+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1629912695",
+      "name": "Initio - Atomic Rose · 90 ML (S/CAIXA)",
+      "brand": "Initio",
+      "shop": "The King of Parfums",
+      "price": 2199.0,
+      "originalPrice": 2699.0,
+      "discountPercent": 18.5,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/atomic-rose-efd579ba6c83a605bc17206393596264-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/initio-atomic-rose/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 90.0,
+      "concentration": null,
+      "checkedAt": "2026-12-13T17:37:30.195678+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1627356557",
+      "name": "Versace - Kit Versace Eros Eau de Parfum · 100 ML x 10 ML (Caixa danificada)",
+      "brand": "Versace",
+      "shop": "The King of Parfums",
+      "price": 749.0,
+      "originalPrice": 919.0,
+      "discountPercent": 18.5,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/kit-versace1-fede27cd15d8e4ab5c16389133984614-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/versace-kit-versace-eros-eau-de-parfum/?entry_path=category",
+      "category": "Perfumes designer",
+      "volumeMl": 100.0,
+      "concentration": "EDP",
+      "checkedAt": "2026-12-07T08:06:10.657018+00:00",
       "basis": "store-listed-reference"
     }
   ]
