@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-12T11:04:32.696777+00:00",
+  "updatedAt": "2026-12-13T02:52:27.654515+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 385,
+  "totalVerifiedDeals": 358,
   "products": [
     {
       "id": "king-1560818176",
@@ -276,22 +276,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1560817162",
-      "name": "Spirit Of Kings - Sagira · 100 ML (S/ CAIXA C/ TAMPA)",
-      "brand": "Spirit Of Kings",
-      "shop": "The King of Parfums",
-      "price": 999.0,
-      "originalPrice": 1599.0,
-      "discountPercent": 37.5,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/352535117-spirit-of-kings-sagira-67b06bd1aad541fc0417848377335556-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/spirit-of-kings-sagira-1h3a6/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-29T00:38:04.625357+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1639603568",
       "name": "Initio - Paragon · 90 ML (S/CAIXA)",
       "brand": "Initio",
@@ -369,6 +353,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-07T08:06:10.657018+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1533615532",
+      "name": "Boadicea - Glorious · 100 ML (S/CAIXA e  COM TAMPA)",
+      "brand": "Boadicea",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2799.0,
+      "discountPercent": 35.7,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/344161665-boadicea-glorious-dfa51c4cfbd1291ec517848373341536-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-glorious-1bj9q/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-13T02:52:18.884136+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -452,6 +452,38 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1562128404",
+      "name": "Boadicea - Blue Sapphire Supercharged · 100 ML (S/CAIXA C/TAMPA)",
+      "brand": "Boadicea",
+      "shop": "The King of Parfums",
+      "price": 4999.0,
+      "originalPrice": 7499.0,
+      "discountPercent": 33.3,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351259805-boadicea-blue-sapphire-supercharged-3247950981eb7a165817848376294444-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-blue-sapphire-supercharged-1t7yz/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-13T02:52:18.884136+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1178141512",
+      "name": "Xerjoff - Mefisto Gentiluomo · 100 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1999.0,
+      "originalPrice": 2999.0,
+      "discountPercent": 33.3,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/375x500-524321-f10d9faa728d81d37416269862782610-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-mefisto-gentiluomo/?entry_path=category",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-13T02:52:18.884136+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1562136703",
       "name": "The Fragrance - Emerald Shine · 75 ML (SEM CAIXA)",
       "brand": "The Fragrance",
@@ -492,11 +524,11 @@
       "originalPrice": 2529.0,
       "discountPercent": 32.8,
       "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/regio1-926798dd9c75059c5a16389024542336-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-regio-tester/?entry_path=category",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-regio-tester/?entry_path=category&entry_category_id=8624724",
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-07T08:06:10.657018+00:00",
+      "checkedAt": "2026-12-13T02:52:18.884136+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -561,6 +593,38 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-07T21:52:36.035355+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1531075240",
+      "name": "Boadicea - Knight of Love · 100 ML (S/CAIXA e  COM TAMPA)",
+      "brand": "Boadicea",
+      "shop": "The King of Parfums",
+      "price": 2499.0,
+      "originalPrice": 3599.0,
+      "discountPercent": 30.6,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/344765244-boadicea-knight-of-love-f3733a8e1fbb8b85de17848373491561-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-knight-of-love-s9txf/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-13T02:52:18.884136+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1572822944",
+      "name": "Stéphane Humbert Lucas 777 - Venom Incarnat · 50 ML (S/CAIXA C/TAMPA)",
+      "brand": "Stéphane Humbert Lucas 777",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2589.0,
+      "discountPercent": 30.5,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/venom-027b96bc7170a227f417381804006265-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/stephane-humbert-lucas-777-venom-incarnat/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 50.0,
+      "concentration": null,
+      "checkedAt": "2026-12-13T02:52:18.884136+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -865,22 +929,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-06T07:29:28.529022+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1339126484",
-      "name": "Xerjoff - Duran Duran NeoRio Orange · 50 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1759.0,
-      "originalPrice": 2379.0,
-      "discountPercent": 26.1,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-2025-07-31t192241-980-fd1b324124c40b357617540005881693-640-0-1e826efd9e946aff6817605439969488-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-duran-duran-neorio-orange/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 50.0,
-      "concentration": null,
-      "checkedAt": "2026-11-28T18:56:56.320370+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1316,22 +1364,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-738930059",
-      "name": "Paco Rabanne - Black XS · 100 ML",
-      "brand": "Paco Rabanne",
-      "shop": "The King of Parfums",
-      "price": 549.0,
-      "originalPrice": 699.0,
-      "discountPercent": 21.5,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/bxsm-428677e8c5fee5b9e516978108646323-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/paco-rabanne-black-xs-2018/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-29T00:38:04.625357+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-627367069",
       "name": "Initio - Oud for Happiness · 90 ML",
       "brand": "Initio",
@@ -1428,22 +1460,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-738913385",
-      "name": "Paco Rabanne - Phantom Parfum · 100 ML",
-      "brand": "Paco Rabanne",
-      "shop": "The King of Parfums",
-      "price": 629.0,
-      "originalPrice": 799.0,
-      "discountPercent": 21.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/pp-82beaafefc66bcbb1816978089881717-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/paco-rabanne-phantom-parfum/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 100.0,
-      "concentration": "Parfum",
-      "checkedAt": "2026-11-29T00:38:04.625357+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-969229528",
       "name": "Versace - Red Jeans · 75 ML",
       "brand": "Versace",
@@ -1456,7 +1472,7 @@
       "category": "Perfumes designer",
       "volumeMl": 75.0,
       "concentration": null,
-      "checkedAt": "2026-12-09T05:43:07.466837+00:00",
+      "checkedAt": "2026-12-13T02:52:18.884136+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1488,7 +1504,7 @@
       "category": "Perfumes designer",
       "volumeMl": 75.0,
       "concentration": null,
-      "checkedAt": "2026-12-09T05:43:07.466837+00:00",
+      "checkedAt": "2026-12-13T02:52:18.884136+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1505,22 +1521,6 @@
       "volumeMl": 200.0,
       "concentration": null,
       "checkedAt": "2026-11-29T08:45:49.371945+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-738910277",
-      "name": "Paco Rabanne - 1 Million · 100 ML",
-      "brand": "Paco Rabanne",
-      "shop": "The King of Parfums",
-      "price": 599.0,
-      "originalPrice": 752.0,
-      "discountPercent": 20.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/187622199-paco-rabanne-1-million-0a452335621bf709cd17848301855991-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/paco-rabanne-1-million/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-11-29T00:38:04.625357+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1552,7 +1552,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 75.0,
       "concentration": null,
-      "checkedAt": "2026-12-09T05:43:07.466837+00:00",
+      "checkedAt": "2026-12-13T02:52:18.884136+00:00",
       "basis": "store-listed-reference"
     },
     {
