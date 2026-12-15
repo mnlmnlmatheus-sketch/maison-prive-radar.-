@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T07:51:50.282390+00:00",
+  "updatedAt": "2026-12-15T05:04:18.680491+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 321,
+  "totalVerifiedDeals": 318,
   "products": [
     {
       "id": "king-1560818176",
@@ -516,6 +516,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-310141270",
+      "name": "Guy Laroche - Drakkar Noir · 100 ML",
+      "brand": "Guy Laroche",
+      "shop": "The King of Parfums",
+      "price": 219.0,
+      "originalPrice": 319.0,
+      "discountPercent": 31.3,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/drakkar-noir1-25832545dbf17023a016159980637246-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/guy-laroche-drakkar-noir/?entry_path=category",
+      "category": "Perfumes",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-15T05:04:09.965002+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1417322414",
       "name": "Stella Dustin - Capri - comprar online · 100 ML",
       "brand": "Stella Dustin",
@@ -673,6 +689,22 @@
       "volumeMl": 60.0,
       "concentration": null,
       "checkedAt": "2026-12-06T00:02:24.463989+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-941569320",
+      "name": "Parfums de Marly - Delina Crème Mains · 30 ML",
+      "brand": "Parfums de Marly",
+      "shop": "The King of Parfums",
+      "price": 349.0,
+      "originalPrice": 493.0,
+      "discountPercent": 29.2,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/215080939-parfums-de-marly-delina-creme-mains-894ce348a479adedad17848314452775-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/parfums-de-marly-delina-creme-mains/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 30.0,
+      "concentration": null,
+      "checkedAt": "2026-12-15T05:04:09.965002+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1092,19 +1124,19 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1641996315",
-      "name": "Parfums de Marly - Haltane · 125 ML (S/CAIXA)",
-      "brand": "Parfums de Marly",
+      "id": "king-1510771906",
+      "name": "Boadicea - Heroine · 100 ML (S/CAIXA e  COM TAMPA)",
+      "brand": "Boadicea",
       "shop": "The King of Parfums",
-      "price": 2299.0,
-      "originalPrice": 2999.0,
-      "discountPercent": 23.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/images-jpeg1-bf22afbb1de261461316913282127445-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/parfums-de-marly-haltane/?entry_path=category",
+      "price": 1999.0,
+      "originalPrice": 2599.0,
+      "discountPercent": 23.1,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/339941995-boadicea-heroine-740321608e53495e9e17848370842968-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-heroine-1eoa9/?entry_path=category&entry_category_id=8624724",
       "category": "Perfumes de nicho",
-      "volumeMl": 125.0,
+      "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-11-30T22:32:28.130763+00:00",
+      "checkedAt": "2026-12-15T05:04:09.965002+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1380,22 +1412,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-703194642",
-      "name": "Azzaro - Wanted Eau de Parfum · 100 ML",
-      "brand": "Azzaro",
-      "shop": "The King of Parfums",
-      "price": 599.0,
-      "originalPrice": 759.0,
-      "discountPercent": 21.1,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/wanted1-c622c6b60f3f95cadb16934160778493-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/azzaro-wanted-eau-de-parfum/?entry_path=category",
-      "category": "Perfumes",
-      "volumeMl": 100.0,
-      "concentration": "EDP",
-      "checkedAt": "2026-11-30T08:18:50.433461+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-336739615",
       "name": "Al Haramain - L'Aventure EDP · 100 ML",
       "brand": "Al Haramain",
@@ -1428,6 +1444,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1632266573",
+      "name": "Nishane - Favonius · 100 ML",
+      "brand": "Nishane",
+      "shop": "The King of Parfums",
+      "price": 2399.0,
+      "originalPrice": 2999.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/340654425-nishane-favonius-0662fb294fce98107217848371431067-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/nishane-favonius-if7rw/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-15T05:04:09.965002+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1631589285",
       "name": "Parfums De Marly - Delina · 75 ML S/CAIXA",
       "brand": "Parfums De Marly",
@@ -1456,7 +1488,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-14T07:51:43.813977+00:00",
+      "checkedAt": "2026-12-15T05:04:09.965002+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1569,38 +1601,6 @@
       "volumeMl": 100.0,
       "concentration": "EDP",
       "checkedAt": "2026-12-07T08:06:10.657018+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1586335155",
-      "name": "Birkholz - Bordeaux Plaisir de la Nuit · 100 ML (S/CAIXA)",
-      "brand": "Birkholz",
-      "shop": "The King of Parfums",
-      "price": 1599.0,
-      "originalPrice": 1959.0,
-      "discountPercent": 18.4,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/354146981-birkholz-bordeaux-plaisir-de-la-nuit-be6531aceba388fcab17848379088187-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/birkholz-bordeaux-plaisir-de-la-nuit-1nhgt/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-04T08:36:12.531531+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1424544386",
-      "name": "Xerjoff - Torino24 · 50 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2199.0,
-      "discountPercent": 18.2,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/torino-24-1e590dfdd067020ac317416310087119-640-0-90387b41b6153cc04117696171346030-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-torino24-15k99/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 50.0,
-      "concentration": null,
-      "checkedAt": "2026-12-12T11:04:24.404765+00:00",
       "basis": "store-listed-reference"
     }
   ]
