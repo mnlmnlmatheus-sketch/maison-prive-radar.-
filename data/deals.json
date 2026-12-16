@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T12:22:46.494199+00:00",
+  "updatedAt": "2026-12-16T21:43:33.815710+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 314,
+  "totalVerifiedDeals": 330,
   "products": [
     {
       "id": "king-1560818176",
@@ -369,6 +369,22 @@
       "volumeMl": 30.0,
       "concentration": null,
       "checkedAt": "2026-12-12T11:04:24.404765+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-305481641",
+      "name": "Hermes – Terre D'Hermes EDT · 100 ML",
+      "brand": "Marca não identificada",
+      "shop": "The King of Parfums",
+      "price": 649.0,
+      "originalPrice": 999.0,
+      "discountPercent": 35.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/terre-d-hermes1-bb43e5551f57c3427e16154062933894-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/hermes-terre-dhermes-edt/?entry_path=category",
+      "category": "Perfumes",
+      "volumeMl": 100.0,
+      "concentration": "EDT",
+      "checkedAt": "2026-12-16T21:43:28.056050+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -804,6 +820,38 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-969798946",
+      "name": "Xerjoff - Lira · 100 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2499.0,
+      "discountPercent": 28.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/dsfsfsdf-3949fb31b97c2f474e17207903101917-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-lira/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-16T21:43:28.056050+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1571504101",
+      "name": "Stéphane Humbert Lucas 777 - Pink Boa · 50 ML (S/CAIXA C/TAMPA)",
+      "brand": "Stéphane Humbert Lucas 777",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2499.0,
+      "discountPercent": 28.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/244431079-stephane-humbert-lucas-777-pink-boa-8fdfa512094c85c1bb17848327774207-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/stephane-humbert-lucas-777-pink-boa/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 50.0,
+      "concentration": null,
+      "checkedAt": "2026-12-16T21:43:28.056050+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-405036495",
       "name": "Xerjoff - Dama Bianca · 100 ML",
       "brand": "Xerjoff",
@@ -948,6 +996,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1389836869",
+      "name": "Lancome – La Vie Est Belle EDP · 30 ML",
+      "brand": "Marca não identificada",
+      "shop": "The King of Parfums",
+      "price": 409.0,
+      "originalPrice": 549.0,
+      "discountPercent": 25.5,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/3605533286555-bea2721942957a153617848258454476-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/lancome-la-vie-est-belle-edp/?entry_path=category",
+      "category": "Perfumes",
+      "volumeMl": 30.0,
+      "concentration": "EDP",
+      "checkedAt": "2026-12-16T21:43:28.056050+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-487247661",
       "name": "Afnan - Supremacy Silver · 100 ML",
       "brand": "Afnan",
@@ -1041,6 +1105,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-07T21:52:36.035355+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-305476393",
+      "name": "Versace - Pour Homme Dylan Blue · 100 ML",
+      "brand": "Versace",
+      "shop": "The King of Parfums",
+      "price": 599.0,
+      "originalPrice": 799.0,
+      "discountPercent": 25.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/8011003826490p-47c6d200e017294f1517848257788801-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/versace-pour-homme-dylan-blue/?entry_path=category",
+      "category": "Perfumes designer",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-16T21:43:28.056050+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1268,6 +1348,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1641993190",
+      "name": "Xerjoff - Gran Ballo · 100 ML (S/CAIXA)",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2299.0,
+      "discountPercent": 21.7,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/gran-ballo1-172bd4e65caf47976216389031648016-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-gran-ballo/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-16T21:43:28.056050+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1554611874",
       "name": "Boadicea - Ardent · 100 ML (S/ CAIXA C/ TAMPA)",
       "brand": "Boadicea",
@@ -1281,22 +1377,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-07T21:52:36.035355+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1641993190",
-      "name": "Xerjoff - Gran Ballo · 100 ML (S/CAIXA)",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2299.0,
-      "discountPercent": 21.7,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/gran-ballo1-172bd4e65caf47976216389031648016-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-gran-ballo/?entry_path=category",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-07T08:06:10.657018+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1521,86 +1601,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-09T20:54:56.290196+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1329005602",
-      "name": "Gritti - Tutù Blanc · 100 ML",
-      "brand": "Gritti",
-      "shop": "The King of Parfums",
-      "price": 1599.0,
-      "originalPrice": 1999.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-4-78fb0378487a82430e17594311803920-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/gritti-tutu-blanc/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-08T20:24:51.865886+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-544948406",
-      "name": "Lancôme - La Vie Est Belle BODY CREAM · 200ML",
-      "brand": "Lancôme",
-      "shop": "The King of Parfums",
-      "price": 399.0,
-      "originalPrice": 499.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/lancome-la-vie-est-belle-laist-de-parfum-200ml1-c39aae4bdffd2a763916674759791308-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/lancome-la-vie-est-belle-lancome-lait-de-parfum-nutritif/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 200.0,
-      "concentration": null,
-      "checkedAt": "2026-12-05T00:57:10.183573+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-305889851",
-      "name": "Montblanc - Femme Individuelle · 75 ML",
-      "brand": "Montblanc",
-      "shop": "The King of Parfums",
-      "price": 319.0,
-      "originalPrice": 396.0,
-      "discountPercent": 19.4,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/mont-blanc-femme-individuelle-edt-perfumes-importados-perfumes-fracionados-decants-de-perfumes-perfumes-importados-baratos-perfume-original-macdecants21-256da1a1db53897c8515542218032689-640-01-3eb0a91fc0ebd53af316154959923804-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/montblanc-femme-individuelle/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 75.0,
-      "concentration": null,
-      "checkedAt": "2026-12-16T12:22:37.983843+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1116202657",
-      "name": "By Kilian - Angels' Share · 100 ML",
-      "brand": "By Kilian",
-      "shop": "The King of Parfums",
-      "price": 3499.0,
-      "originalPrice": 4299.0,
-      "discountPercent": 18.6,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/angels-share1-2d17e278d2fd86631116355424518887-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/by-kilian-angels-share/?entry_path=category",
-      "category": "Perfumes",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-07T21:52:36.035355+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1629912695",
-      "name": "Initio - Atomic Rose · 90 ML (S/CAIXA)",
-      "brand": "Initio",
-      "shop": "The King of Parfums",
-      "price": 2199.0,
-      "originalPrice": 2699.0,
-      "discountPercent": 18.5,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/atomic-rose-efd579ba6c83a605bc17206393596264-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/initio-atomic-rose/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 90.0,
-      "concentration": null,
-      "checkedAt": "2026-12-13T17:37:30.195678+00:00",
       "basis": "store-listed-reference"
     }
   ]
