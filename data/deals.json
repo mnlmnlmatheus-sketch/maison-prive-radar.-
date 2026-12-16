@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15T05:04:18.680491+00:00",
+  "updatedAt": "2026-12-16T01:09:52.813024+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 318,
+  "totalVerifiedDeals": 312,
   "products": [
     {
       "id": "king-1560818176",
@@ -17,22 +17,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-10T09:34:20.871524+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1548203900",
-      "name": "Al Wataniah - Attar Al Wesal · 100 ML",
-      "brand": "Al Wataniah",
-      "shop": "The King of Parfums",
-      "price": 189.0,
-      "originalPrice": 379.0,
-      "discountPercent": 50.1,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/176638357-al-wataniah-attar-al-wesal-8b73843d598f07765617848293160559-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/al-wataniah-attar-al-wesal/?entry_path=category",
-      "category": "Perfumes árabes",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-01T11:47:27.534732+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -228,6 +212,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1572823408",
+      "name": "Stéphane Humbert Lucas 777 - Sand Dance · 50 ML (S/CAIXA C/TAMPA)",
+      "brand": "Stéphane Humbert Lucas 777",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2908.0,
+      "discountPercent": 38.1,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/dance-14d67e80ba5126930b17404235187861-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/stephane-humbert-lucas-777-sand-dance/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 50.0,
+      "concentration": null,
+      "checkedAt": "2026-12-16T01:09:45.567867+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1150081784",
       "name": "Kajal - Lamar Noir · 100 ML",
       "brand": "Kajal",
@@ -305,22 +305,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-05T00:57:10.183573+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-677301136",
-      "name": "Al Wataniah - Thahaani · 100 ML",
-      "brand": "Al Wataniah",
-      "shop": "The King of Parfums",
-      "price": 159.0,
-      "originalPrice": 249.0,
-      "discountPercent": 36.1,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/thahani1-b332c253f559b6eaf716896934099158-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/al-wataniah-thahaani/?entry_path=category",
-      "category": "Perfumes árabes",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-01T11:47:27.534732+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -593,6 +577,22 @@
       "volumeMl": 50.0,
       "concentration": null,
       "checkedAt": "2026-12-13T02:52:18.884136+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1562125703",
+      "name": "Memo Paris - Lalibela · 75ML SEM CAIXA",
+      "brand": "Memo Paris",
+      "shop": "The King of Parfums",
+      "price": 1359.0,
+      "originalPrice": 1954.0,
+      "discountPercent": 30.5,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-1-1641aa1d896a0691db17618239152422-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/memo-paris-lalibela/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 75.0,
+      "concentration": null,
+      "checkedAt": "2026-12-16T01:09:45.567867+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1028,22 +1028,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-685093418",
-      "name": "Xerjoff - Golden Green · 50 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2379.0,
-      "discountPercent": 24.4,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/golden-green1-778be6002268bc2e7e16908979364458-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-golden-green/?entry_path=category",
-      "category": "Perfumes de nicho",
-      "volumeMl": 50.0,
-      "concentration": null,
-      "checkedAt": "2026-12-01T11:47:27.534732+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1432828687",
       "name": "Gulf Orchid - Old Fashioned · 100 ML",
       "brand": "Gulf Orchid",
@@ -1232,7 +1216,7 @@
       "category": "Perfumes",
       "volumeMl": 90.0,
       "concentration": null,
-      "checkedAt": "2026-12-14T07:51:43.813977+00:00",
+      "checkedAt": "2026-12-16T01:09:45.567867+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1265,22 +1249,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-07T08:06:10.657018+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1641995423",
-      "name": "Xerjoff - 40 Knots · 100 ML (S/CAIXA)",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2299.0,
-      "discountPercent": 21.7,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/knots1-c6bcd7e5925264c48e16908968632379-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-40-knots/?entry_path=category",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-01T11:47:27.534732+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1601,6 +1569,38 @@
       "volumeMl": 100.0,
       "concentration": "EDP",
       "checkedAt": "2026-12-07T08:06:10.657018+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1586335155",
+      "name": "Birkholz - Bordeaux Plaisir de la Nuit · 100 ML (S/CAIXA)",
+      "brand": "Birkholz",
+      "shop": "The King of Parfums",
+      "price": 1599.0,
+      "originalPrice": 1959.0,
+      "discountPercent": 18.4,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/354146981-birkholz-bordeaux-plaisir-de-la-nuit-be6531aceba388fcab17848379088187-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/birkholz-bordeaux-plaisir-de-la-nuit-1nhgt/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-04T08:36:12.531531+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1571505043",
+      "name": "Stéphane Humbert Lucas 777 - The Queen and the Viper · 50 ML (SEM CAIXA)",
+      "brand": "Stéphane Humbert Lucas 777",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2199.0,
+      "discountPercent": 18.2,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/48e64740-1fbe-482c-88c1-a275c37fd7d3-1515a1464071682efd17647595987057-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/stephane-humbert-lucas-777-the-queen-and-the-viper-8ow71/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 50.0,
+      "concentration": null,
+      "checkedAt": "2026-12-16T01:09:45.567867+00:00",
       "basis": "store-listed-reference"
     }
   ]
