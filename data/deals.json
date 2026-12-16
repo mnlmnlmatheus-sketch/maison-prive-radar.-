@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T01:09:52.813024+00:00",
+  "updatedAt": "2026-12-16T12:22:46.494199+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 312,
+  "totalVerifiedDeals": 314,
   "products": [
     {
       "id": "king-1560818176",
@@ -900,6 +900,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1339122868",
+      "name": "Xerjoff - Duran Duran NeoRio Green · 50 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1759.0,
+      "originalPrice": 2379.0,
+      "discountPercent": 26.1,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-2025-07-31t192021-661-8c73e985dc3870066d17540004324299-640-0-f60d09869ae635074b17605438509674-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-duran-duran-neorio-green/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 50.0,
+      "concentration": null,
+      "checkedAt": "2026-12-16T12:22:37.983843+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1489596624",
       "name": "Marc Antoine Barrois - Aldebaran · 100 ML",
       "brand": "Marc Antoine Barrois",
@@ -964,6 +980,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1466828638",
+      "name": "Xerjoff - Alexandria II Anniversary · 100 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 2999.0,
+      "originalPrice": 3999.0,
+      "discountPercent": 25.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/captura-de-tela-2026-03-05-145437-b6b147a98e5768437817727332846410-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-alexandria-ii-anniversary-uvxkg/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-16T12:22:37.983843+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-339854874",
       "name": "Tiziana Terenzi - Orion · 100 ML",
       "brand": "Tiziana Terenzi",
@@ -1009,6 +1041,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-07T21:52:36.035355+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-305895777",
+      "name": "Dolce&Gabbana - The One for Men Eau de Parfum · 100ML",
+      "brand": "Dolce&Gabbana",
+      "shop": "The King of Parfums",
+      "price": 599.0,
+      "originalPrice": 799.0,
+      "discountPercent": 25.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/the-one-edp1-7c9df42ffd94ed724616154752035198-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/dolcegabbana-the-one-for-men-eau-de-parfum/?entry_path=category",
+      "category": "Perfumes",
+      "volumeMl": 100.0,
+      "concentration": "EDP",
+      "checkedAt": "2026-12-16T12:22:37.983843+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1156,22 +1204,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1466790025",
-      "name": "Le Labo - Fleur d'Oranger 27 · 100 ML",
-      "brand": "Le Labo",
-      "shop": "The King of Parfums",
-      "price": 2399.0,
-      "originalPrice": 3099.0,
-      "discountPercent": 22.6,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/329623026-le-labo-fleur-d-oranger-27-5100a3c1bc4ffc9bc517848364228146-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/le-labo-fleur-doranger-27-gnmdj/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-02T10:50:36.943795+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-654409930",
       "name": "Orientica - Royal Bleu · 80 ML",
       "brand": "Orientica",
@@ -1201,6 +1233,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-05T17:58:22.349031+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-349994640",
+      "name": "Animale - Animale Animale for Men · 100 ML",
+      "brand": "Animale",
+      "shop": "The King of Parfums",
+      "price": 249.0,
+      "originalPrice": 319.0,
+      "discountPercent": 21.9,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/892456000310-344ffb7f3432858e8717849127629815-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/animale-animale-animale-for-men/?entry_path=category",
+      "category": "Perfumes",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-16T12:22:37.983843+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1313,22 +1361,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-08T20:24:51.865886+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1584768952",
-      "name": "State of Mind - Natural Elegance · 100 ML (S/CAIXA)",
-      "brand": "State of Mind",
-      "shop": "The King of Parfums",
-      "price": 1099.0,
-      "originalPrice": 1399.0,
-      "discountPercent": 21.4,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/natutal-8540c7c438fdd35e0d17454898607330-640-0-69e1aa2c39e5bf27c717467442184400-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/state-of-mind-natural-elegance/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-02T10:50:36.943795+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1524,6 +1556,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-305889851",
+      "name": "Montblanc - Femme Individuelle · 75 ML",
+      "brand": "Montblanc",
+      "shop": "The King of Parfums",
+      "price": 319.0,
+      "originalPrice": 396.0,
+      "discountPercent": 19.4,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/mont-blanc-femme-individuelle-edt-perfumes-importados-perfumes-fracionados-decants-de-perfumes-perfumes-importados-baratos-perfume-original-macdecants21-256da1a1db53897c8515542218032689-640-01-3eb0a91fc0ebd53af316154959923804-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/montblanc-femme-individuelle/?entry_path=category",
+      "category": "Perfumes designer",
+      "volumeMl": 75.0,
+      "concentration": null,
+      "checkedAt": "2026-12-16T12:22:37.983843+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1116202657",
       "name": "By Kilian - Angels' Share · 100 ML",
       "brand": "By Kilian",
@@ -1553,54 +1601,6 @@
       "volumeMl": 90.0,
       "concentration": null,
       "checkedAt": "2026-12-13T17:37:30.195678+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1627356557",
-      "name": "Versace - Kit Versace Eros Eau de Parfum · 100 ML x 10 ML (Caixa danificada)",
-      "brand": "Versace",
-      "shop": "The King of Parfums",
-      "price": 749.0,
-      "originalPrice": 919.0,
-      "discountPercent": 18.5,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/kit-versace1-fede27cd15d8e4ab5c16389133984614-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/versace-kit-versace-eros-eau-de-parfum/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 100.0,
-      "concentration": "EDP",
-      "checkedAt": "2026-12-07T08:06:10.657018+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1586335155",
-      "name": "Birkholz - Bordeaux Plaisir de la Nuit · 100 ML (S/CAIXA)",
-      "brand": "Birkholz",
-      "shop": "The King of Parfums",
-      "price": 1599.0,
-      "originalPrice": 1959.0,
-      "discountPercent": 18.4,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/354146981-birkholz-bordeaux-plaisir-de-la-nuit-be6531aceba388fcab17848379088187-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/birkholz-bordeaux-plaisir-de-la-nuit-1nhgt/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-04T08:36:12.531531+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1571505043",
-      "name": "Stéphane Humbert Lucas 777 - The Queen and the Viper · 50 ML (SEM CAIXA)",
-      "brand": "Stéphane Humbert Lucas 777",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2199.0,
-      "discountPercent": 18.2,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/48e64740-1fbe-482c-88c1-a275c37fd7d3-1515a1464071682efd17647595987057-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/stephane-humbert-lucas-777-the-queen-and-the-viper-8ow71/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 50.0,
-      "concentration": null,
-      "checkedAt": "2026-12-16T01:09:45.567867+00:00",
       "basis": "store-listed-reference"
     }
   ]
