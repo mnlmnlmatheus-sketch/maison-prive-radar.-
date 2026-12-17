@@ -1,8 +1,24 @@
 {
-  "updatedAt": "2026-12-16T21:43:33.815710+00:00",
+  "updatedAt": "2026-12-17T02:23:47.303140+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 330,
+  "totalVerifiedDeals": 338,
   "products": [
+    {
+      "id": "king-1526509776",
+      "name": "Boadicea - Rebellious · 100 ML (S/ CAIXA e COM TAMPA)",
+      "brand": "Boadicea",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 4799.0,
+      "discountPercent": 62.5,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/342263117-boadicea-rebellious-4373233866693b212d17848372196718-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-rebellious-1f0lr/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-17T02:23:38.307910+00:00",
+      "basis": "store-listed-reference"
+    },
     {
       "id": "king-1560818176",
       "name": "Boadicea - Harmonious · 100 ML (S/ CAIXA C/ TAMPA)",
@@ -321,6 +337,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-07T08:06:10.657018+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1526509648",
+      "name": "Boadicea - Envious · 100 ML (S/ CAIXA e COM TAMPA)",
+      "brand": "Boadicea",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2799.0,
+      "discountPercent": 35.7,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/344157916-boadicea-envious-728684b968d87d7eed17848373280317-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-envious-e47bj/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-17T02:23:38.307910+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1268,6 +1300,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1547274899",
+      "name": "BDK - Villa Néroli · 100 ML",
+      "brand": "BDK",
+      "shop": "The King of Parfums",
+      "price": 1699.0,
+      "originalPrice": 2199.0,
+      "discountPercent": 22.7,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351766009-bdk-villa-neroli-3258c933738029637e17848376709914-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/bdk-villa-neroli-1jdnz/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-17T02:23:38.307910+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-371436497",
       "name": "Xerjoff - K’bridge Club · 50 ML",
       "brand": "Xerjoff",
@@ -1553,54 +1601,6 @@
       "volumeMl": 75.0,
       "concentration": null,
       "checkedAt": "2026-12-13T02:52:18.884136+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1517309421",
-      "name": "Sospiro - Traviata · 100 ML (S/ CAIXA)",
-      "brand": "Sospiro",
-      "shop": "The King of Parfums",
-      "price": 1599.0,
-      "originalPrice": 1999.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-4-2a2f9f572dda82466a17555526263017-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/sospiro-traviata/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-15T05:04:09.965002+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1517309591",
-      "name": "Sospiro - Maraschino · 100 ML (S/ CAIXA)",
-      "brand": "Sospiro",
-      "shop": "The King of Parfums",
-      "price": 1599.0,
-      "originalPrice": 1999.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/sem-titulo-1-0dfb8a0b268779f71517292541918901-640-0-53c2014b66c30b953b17555508107045-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/sospiro-maraschino/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-12T11:04:24.404765+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1576082016",
-      "name": "Sospiro - Vibranna · 100 ML (S/ CAIXA C/ TAMPA)",
-      "brand": "Sospiro",
-      "shop": "The King of Parfums",
-      "price": 1599.0,
-      "originalPrice": 1999.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/354168446-sospiro-vibranna-404f9ae6e8b3554f1e17848379209955-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/sospiro-vibranna-dsq22/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-09T20:54:56.290196+00:00",
       "basis": "store-listed-reference"
     }
   ]
