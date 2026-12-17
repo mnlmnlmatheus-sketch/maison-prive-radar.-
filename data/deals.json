@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T16:33:05.529143+00:00",
+  "updatedAt": "2026-12-17T21:12:58.202224+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 347,
+  "totalVerifiedDeals": 349,
   "products": [
     {
       "id": "king-1526509776",
@@ -64,7 +64,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-17T16:32:59.490530+00:00",
+      "checkedAt": "2026-12-17T21:12:49.720052+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -96,7 +96,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 50.0,
       "concentration": null,
-      "checkedAt": "2026-12-17T16:32:59.490530+00:00",
+      "checkedAt": "2026-12-17T21:12:49.720052+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -784,7 +784,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-17T16:32:59.490530+00:00",
+      "checkedAt": "2026-12-17T21:12:49.720052+00:00",
       "basis": "store-listed-reference"
     },
     {
