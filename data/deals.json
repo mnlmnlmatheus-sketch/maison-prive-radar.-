@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T09:46:57.131670+00:00",
+  "updatedAt": "2026-12-17T16:33:05.529143+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 344,
+  "totalVerifiedDeals": 347,
   "products": [
     {
       "id": "king-1526509776",
@@ -52,6 +52,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1531075495",
+      "name": "Boadicea - Empire · 100 ML (S/CAIXA e  COM TAMPA)",
+      "brand": "Boadicea",
+      "shop": "The King of Parfums",
+      "price": 1999.0,
+      "originalPrice": 3799.0,
+      "discountPercent": 47.4,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/342262649-boadicea-empire-386f11dc1cd1a3642217848372167450-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-empire-1ocjy/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-17T16:32:59.490530+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1555709781",
       "name": "Boadicea - Azrak · 100 ML (S/CAIXA C/TAMPA)",
       "brand": "Boadicea",
@@ -65,6 +81,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-10T09:34:20.871524+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1353110336",
+      "name": "Xerjoff - Torino 22 · 50 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1599.0,
+      "originalPrice": 2999.0,
+      "discountPercent": 46.7,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/torino221-2202e8d763d0343d9e16891145911598-640-0-fe4b3b211c9c2762ed17618355248275-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-torino22/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 50.0,
+      "concentration": null,
+      "checkedAt": "2026-12-17T16:32:59.490530+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -289,6 +321,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-10T09:34:20.871524+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1556851550",
+      "name": "Spirit of Kings - Arrakis · 100 ML (S/CAIXA C/TAMPA)",
+      "brand": "Spirit of Kings",
+      "shop": "The King of Parfums",
+      "price": 999.0,
+      "originalPrice": 1599.0,
+      "discountPercent": 37.5,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351767155-spirit-of-kings-arrakis-86950710768a03201e17848376768383-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/spirit-of-kings-arrakis-y2uw8/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-17T16:32:59.490530+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -721,6 +769,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-09T05:43:07.466837+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1518660647",
+      "name": "Boadicea - Empire · 100 ML",
+      "brand": "Boadicea",
+      "shop": "The King of Parfums",
+      "price": 2799.0,
+      "originalPrice": 3999.0,
+      "discountPercent": 30.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/342262649-boadicea-empire-386f11dc1cd1a3642217848372167450-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-empire-1ocjy/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-17T16:32:59.490530+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1537,70 +1601,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-08T07:41:49.853973+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-422500134",
-      "name": "Narciso Rodriguez - For Him Bleu Noir EDT · 100 ML",
-      "brand": "Narciso Rodriguez",
-      "shop": "The King of Parfums",
-      "price": 629.0,
-      "originalPrice": 799.0,
-      "discountPercent": 21.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/narciso-edt1-e777cd23def5c6ac1a16438421910467-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/narciso-rodriguez-for-him-bleu-noir-edt/?entry_path=category",
-      "category": "Perfumes",
-      "volumeMl": 100.0,
-      "concentration": "EDT",
-      "checkedAt": "2026-12-06T23:21:10.200909+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-969229528",
-      "name": "Versace - Red Jeans · 75 ML",
-      "brand": "Versace",
-      "shop": "The King of Parfums",
-      "price": 259.0,
-      "originalPrice": 329.0,
-      "discountPercent": 21.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/red-jeans1-57fca6f8a79992a5bd16281988405861-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/tester-versace-red-jeans-versace/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 75.0,
-      "concentration": null,
-      "checkedAt": "2026-12-13T02:52:18.884136+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-336739615",
-      "name": "Al Haramain - L'Aventure EDP · 100 ML",
-      "brand": "Al Haramain",
-      "shop": "The King of Parfums",
-      "price": 299.0,
-      "originalPrice": 379.0,
-      "discountPercent": 21.1,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/l-aventhure1-59bf5975e5430ddc2b16214636855405-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/al-haramain-laventure-edp/?entry_path=category",
-      "category": "Perfumes árabes",
-      "volumeMl": 100.0,
-      "concentration": "EDP",
-      "checkedAt": "2026-12-14T07:51:43.813977+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-969228039",
-      "name": "Versace - Blue Jeans · 75 ML",
-      "brand": "Versace",
-      "shop": "The King of Parfums",
-      "price": 299.0,
-      "originalPrice": 378.0,
-      "discountPercent": 20.9,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/blue-jeans1-1ff0ff87a83fcb388416281987532413-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/tester-versace-blue-jeans-versace/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 75.0,
-      "concentration": null,
-      "checkedAt": "2026-12-13T02:52:18.884136+00:00",
       "basis": "store-listed-reference"
     }
   ]
