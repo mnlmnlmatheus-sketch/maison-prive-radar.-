@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T02:23:47.303140+00:00",
+  "updatedAt": "2026-12-17T09:46:57.131670+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 338,
+  "totalVerifiedDeals": 344,
   "products": [
     {
       "id": "king-1526509776",
@@ -97,6 +97,22 @@
       "volumeMl": 100.0,
       "concentration": "EDP",
       "checkedAt": "2026-12-05T00:57:10.183573+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1281158368",
+      "name": "Xerjoff - Bouquet Ideale · 100 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1399.0,
+      "originalPrice": 2499.0,
+      "discountPercent": 44.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/bouquet-idealeeau-de-parfum-100ml1-b21efa941b3ec4a7bc16337232250530-640-0-8b5d32c92275d832a117545883451519-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-bouquet-ideale/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-17T09:46:51.111594+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1284,6 +1300,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1439205918",
+      "name": "Gritti - Tangerina · 100 ML",
+      "brand": "Gritti",
+      "shop": "The King of Parfums",
+      "price": 1539.0,
+      "originalPrice": 1999.0,
+      "discountPercent": 23.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-5-2c3d9bfdcf6e5dc54117708119173412-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/gritti-tangerina-42218/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-17T09:46:51.111594+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-342779200",
       "name": "Armaf - Club De Nuit Milestone · 105 ML",
       "brand": "Armaf",
@@ -1566,38 +1598,6 @@
       "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/blue-jeans1-1ff0ff87a83fcb388416281987532413-1024-1024.webp",
       "url": "https://www.thekingofparfums.com.br/produtos/tester-versace-blue-jeans-versace/?entry_path=category",
       "category": "Perfumes designer",
-      "volumeMl": 75.0,
-      "concentration": null,
-      "checkedAt": "2026-12-13T02:52:18.884136+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1632266573",
-      "name": "Nishane - Favonius · 100 ML",
-      "brand": "Nishane",
-      "shop": "The King of Parfums",
-      "price": 2399.0,
-      "originalPrice": 2999.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/340654425-nishane-favonius-0662fb294fce98107217848371431067-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/nishane-favonius-if7rw/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-15T05:04:09.965002+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1631589285",
-      "name": "Parfums De Marly - Delina · 75 ML S/CAIXA",
-      "brand": "Parfums De Marly",
-      "shop": "The King of Parfums",
-      "price": 1999.0,
-      "originalPrice": 2499.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/delina1-44e8a8845e65a6cd4c16270774183462-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/parfums-de-marly-delina/?entry_path=category",
-      "category": "Perfumes de nicho",
       "volumeMl": 75.0,
       "concentration": null,
       "checkedAt": "2026-12-13T02:52:18.884136+00:00",
