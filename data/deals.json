@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:53:52.793605+00:00",
+  "updatedAt": "2026-12-18T22:46:49.674288+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
   "totalVerifiedDeals": 358,
   "products": [
@@ -1476,6 +1476,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-371436497",
+      "name": "Xerjoff - K’bridge Club · 50 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1699.0,
+      "originalPrice": 2199.0,
+      "discountPercent": 22.7,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/97237104-xerjoff-kbridge-club-fe66cebb837814ab3517848269023013-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-kbridge-club/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 50.0,
+      "concentration": null,
+      "checkedAt": "2026-12-18T22:46:41.590133+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1547274899",
       "name": "BDK - Villa Néroli · 100 ML",
       "brand": "BDK",
@@ -1489,22 +1505,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-17T02:23:38.307910+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-371436497",
-      "name": "Xerjoff - K’bridge Club · 50 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1699.0,
-      "originalPrice": 2199.0,
-      "discountPercent": 22.7,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/97237104-xerjoff-kbridge-club-fe66cebb837814ab3517848269023013-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-kbridge-club/?entry_path=category",
-      "category": "Perfumes de nicho",
-      "volumeMl": 50.0,
-      "concentration": null,
-      "checkedAt": "2026-12-12T11:04:24.404765+00:00",
       "basis": "store-listed-reference"
     },
     {
