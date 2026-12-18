@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T21:12:58.202224+00:00",
+  "updatedAt": "2026-12-18T00:34:06.597062+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 349,
+  "totalVerifiedDeals": 356,
   "products": [
     {
       "id": "king-1526509776",
@@ -204,11 +204,11 @@
       "originalPrice": 2499.0,
       "discountPercent": 40.0,
       "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/106021694-xerjoff-dama-bianca-f470add4498b08d95417848273357239-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-dama-bianca/?entry_path=category",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-dama-bianca/?entry_path=category&entry_category_id=8624724",
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-07T08:06:10.657018+00:00",
+      "checkedAt": "2026-12-18T00:34:00.906592+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -932,6 +932,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-405036495",
+      "name": "Xerjoff - Dama Bianca · 100 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2499.0,
+      "discountPercent": 28.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/106021694-xerjoff-dama-bianca-f470add4498b08d95417848273357239-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-dama-bianca/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-18T00:34:00.906592+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-969798946",
       "name": "Xerjoff - Lira · 100 ML",
       "brand": "Xerjoff",
@@ -961,22 +977,6 @@
       "volumeMl": 50.0,
       "concentration": null,
       "checkedAt": "2026-12-16T21:43:28.056050+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-405036495",
-      "name": "Xerjoff - Dama Bianca · 100 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2499.0,
-      "discountPercent": 28.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/106021694-xerjoff-dama-bianca-f470add4498b08d95417848273357239-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-dama-bianca/?entry_path=category",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-07T08:06:10.657018+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1089,6 +1089,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-05T00:57:10.183573+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1572821180",
+      "name": "Stéphane Humbert Lucas 777 - Lady White Snake · 50 ML (S/CAIXA C/TAMPA)",
+      "brand": "Stéphane Humbert Lucas 777",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2414.0,
+      "discountPercent": 25.5,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/253058494-stephane-humbert-lucas-777-lady-white-snake-0fc3bde6a6118209c917848334218877-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/stephane-humbert-lucas-777-lady-white-snake/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 50.0,
+      "concentration": null,
+      "checkedAt": "2026-12-18T00:34:00.906592+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1585,22 +1601,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-08T20:24:51.865886+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-697049429",
-      "name": "Xerjoff - More Than Words · 100 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1899.0,
-      "originalPrice": 2414.0,
-      "discountPercent": 21.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/more-than1-d79bc164fb49ee741116926536217663-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-more-than-words/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-08T07:41:49.853973+00:00",
       "basis": "store-listed-reference"
     }
   ]
