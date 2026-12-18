@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18T06:34:18.030140+00:00",
-  "catalogTotal": 3540,
-  "verifiedLast14Days": 3407,
-  "brandsIdentified": 280,
+  "updatedAt": "2026-12-18T13:51:25.384179+00:00",
+  "catalogTotal": 3537,
+  "verifiedLast14Days": 3387,
+  "brandsIdentified": 282,
   "shops": [
     "DL Imports",
     "Droper",
@@ -11,18 +11,18 @@
     "The King of Parfums"
   ],
   "categories": {
-    "Perfumes de nicho": 451,
-    "Perfumes designer": 129,
-    "Perfumes árabes": 131,
-    "Roupas": 1620,
-    "Calçados": 677,
-    "Perfumes": 108,
+    "Perfumes de nicho": 448,
+    "Perfumes designer": 125,
+    "Perfumes árabes": 126,
+    "Perfumes": 105,
+    "Calçados": 680,
+    "Acessórios": 225,
+    "Roupas": 1622,
     "Bolsas": 167,
-    "Acessórios": 218,
     "Joias": 12,
     "Outros": 27
   },
-  "perfumeCount": 819,
-  "verifiedDeals": 365,
+  "perfumeCount": 804,
+  "verifiedDeals": 359,
   "limitations": "Catálogo público em crescimento. Produtos podem estar indisponíveis e os preços no checkout podem diferir."
 }
