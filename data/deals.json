@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T13:51:25.384179+00:00",
+  "updatedAt": "2026-12-18T18:53:52.793605+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 359,
+  "totalVerifiedDeals": 358,
   "products": [
     {
       "id": "king-1526509776",
@@ -145,6 +145,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-17T09:46:51.111594+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1307057604",
+      "name": "Profumi Di Polignano - Crema Limone · 100 ML",
+      "brand": "Profumi Di Polignano",
+      "shop": "The King of Parfums",
+      "price": 1299.0,
+      "originalPrice": 2299.0,
+      "discountPercent": 43.5,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-1-ee97dcae1c99a0c4dd17570984633539-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/profumi-di-polignano-crema-limone/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-18T18:53:44.491176+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1076,6 +1092,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1339126484",
+      "name": "Xerjoff - Duran Duran NeoRio Orange · 50 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1759.0,
+      "originalPrice": 2379.0,
+      "discountPercent": 26.1,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-2025-07-31t192241-980-fd1b324124c40b357617540005881693-640-0-1e826efd9e946aff6817605439969488-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-duran-duran-neorio-orange/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 50.0,
+      "concentration": null,
+      "checkedAt": "2026-12-18T18:53:44.491176+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1339121730",
       "name": "Xerjoff - Duran Duran NeoRio Yellow · 50 ML",
       "brand": "Xerjoff",
@@ -1569,38 +1601,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-07T21:52:36.035355+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1553508690",
-      "name": "The Fragrance - Pearl Harmony · 75 ML",
-      "brand": "The Fragrance",
-      "shop": "The King of Parfums",
-      "price": 2199.0,
-      "originalPrice": 2799.0,
-      "discountPercent": 21.4,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/353791750-the-fragrance-pearl-harmony-932c9712b7eef4b56117848378678743-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/the-fragrance-pearl-harmony-39ck4/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 75.0,
-      "concentration": null,
-      "checkedAt": "2026-12-14T07:51:43.813977+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-627367069",
-      "name": "Initio - Oud for Happiness · 90 ML",
-      "brand": "Initio",
-      "shop": "The King of Parfums",
-      "price": 2199.0,
-      "originalPrice": 2799.0,
-      "discountPercent": 21.4,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/blac1-d4624198515a03a7c416807987391482-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/initio-oud-for-happiness/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 90.0,
-      "concentration": null,
-      "checkedAt": "2026-12-10T09:34:20.871524+00:00",
       "basis": "store-listed-reference"
     }
   ]
