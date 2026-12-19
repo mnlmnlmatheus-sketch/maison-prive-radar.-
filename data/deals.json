@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T07:53:16.195700+00:00",
+  "updatedAt": "2026-12-19T14:09:08.219569+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 351,
+  "totalVerifiedDeals": 341,
   "products": [
     {
       "id": "king-1526509776",
@@ -497,22 +497,6 @@
       "volumeMl": 50.0,
       "concentration": "Parfum",
       "checkedAt": "2026-12-09T05:43:07.466837+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-568951846",
-      "name": "Afnan - Supremacy Not Only Intense · 100 ML",
-      "brand": "Afnan",
-      "shop": "The King of Parfums",
-      "price": 479.0,
-      "originalPrice": 729.0,
-      "discountPercent": 34.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/138151331-afnan-supremacy-not-only-intense-a256cb8eb1cff0355217848282158706-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/afnan-supremacy-not-only-intense/?entry_path=category",
-      "category": "Perfumes árabes",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-05T09:02:08.947023+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1313,6 +1297,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-06T00:02:24.463989+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-685093418",
+      "name": "Xerjoff - Golden Green · 50 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2379.0,
+      "discountPercent": 24.4,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/golden-green1-778be6002268bc2e7e16908979364458-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-golden-green/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 50.0,
+      "concentration": null,
+      "checkedAt": "2026-12-19T14:09:02.165592+00:00",
       "basis": "store-listed-reference"
     },
     {
