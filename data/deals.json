@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T00:58:48.903546+00:00",
+  "updatedAt": "2026-12-20T06:18:05.632780+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 332,
+  "totalVerifiedDeals": 340,
   "products": [
     {
       "id": "king-1526509776",
@@ -1412,6 +1412,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1466790025",
+      "name": "Le Labo - Fleur d'Oranger 27 · 100 ML",
+      "brand": "Le Labo",
+      "shop": "The King of Parfums",
+      "price": 2399.0,
+      "originalPrice": 3099.0,
+      "discountPercent": 22.6,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/329623026-le-labo-fleur-d-oranger-27-5100a3c1bc4ffc9bc517848364228146-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/le-labo-fleur-doranger-27-gnmdj/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-20T06:17:59.538135+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-654409930",
       "name": "Orientica - Royal Bleu · 80 ML",
       "brand": "Orientica",
@@ -1585,22 +1601,6 @@
       "volumeMl": 100.0,
       "concentration": "EDT",
       "checkedAt": "2026-12-06T23:21:10.200909+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-969229528",
-      "name": "Versace - Red Jeans · 75 ML",
-      "brand": "Versace",
-      "shop": "The King of Parfums",
-      "price": 259.0,
-      "originalPrice": 329.0,
-      "discountPercent": 21.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/red-jeans1-57fca6f8a79992a5bd16281988405861-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/tester-versace-red-jeans-versace/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 75.0,
-      "concentration": null,
-      "checkedAt": "2026-12-13T02:52:18.884136+00:00",
       "basis": "store-listed-reference"
     }
   ]
