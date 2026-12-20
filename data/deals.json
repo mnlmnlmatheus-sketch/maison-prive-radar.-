@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T17:45:35.168982+00:00",
+  "updatedAt": "2026-12-20T21:36:10.473286+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 319,
+  "totalVerifiedDeals": 325,
   "products": [
     {
       "id": "king-1526509776",
@@ -161,6 +161,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-12T11:04:24.404765+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-950554732",
+      "name": "Armaf - Club De Nuit Oud · 105 ML",
+      "brand": "Armaf",
+      "shop": "The King of Parfums",
+      "price": 459.0,
+      "originalPrice": 769.0,
+      "discountPercent": 40.3,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/o-j3dcftxzbax-54b41198095e44abc617185563458042-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/armaf-club-de-nuit-oud/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes árabes",
+      "volumeMl": 105.0,
+      "concentration": null,
+      "checkedAt": "2026-12-20T21:36:05.518259+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -500,6 +516,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-339833980",
+      "name": "Xerjoff - Renaissance · 100 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2699.0,
+      "discountPercent": 33.3,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/renaa1-c2531c28a9312ae70116221361767510-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-renaissance/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-20T21:36:05.518259+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1116934079",
       "name": "Xerjoff - Regio · 100 ML",
       "brand": "Xerjoff",
@@ -772,6 +804,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1281214107",
+      "name": "Creed - Aventus · 100 ML - S/CAIXA S/TAMPA",
+      "brand": "Creed",
+      "shop": "The King of Parfums",
+      "price": 1999.0,
+      "originalPrice": 2799.0,
+      "discountPercent": 28.6,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/aventus1-b4c94ab44d9d36dfaf16680247366766-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/creed-aventus1/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-20T21:36:05.518259+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1345296317",
       "name": "Creed - Green Irish Tweed · 100 ML (S/ CAIXA S/TAMPA)",
       "brand": "Creed",
@@ -897,6 +945,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-19T02:08:10.038823+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1565531592",
+      "name": "Xerjoff - Torino 21 · 100 ML (S/CAIXA)",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1459.0,
+      "originalPrice": 1999.0,
+      "discountPercent": 27.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/xerjoff-torino1-eec238c30cec1332f216510904159861-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-torino-21/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-20T21:36:05.518259+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1537,70 +1601,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-19T07:53:10.671409+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1518671351",
-      "name": "Electimuss - Black Caviar · 100 ML",
-      "brand": "Electimuss",
-      "shop": "The King of Parfums",
-      "price": 1999.0,
-      "originalPrice": 2499.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/342265549-electimuss-black-caviar-04c8a86c87d71c93a617848372254477-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/electimuss-black-caviar-efdud/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-18T18:53:44.491176+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1631589285",
-      "name": "Parfums De Marly - Delina · 75 ML S/CAIXA",
-      "brand": "Parfums De Marly",
-      "shop": "The King of Parfums",
-      "price": 1999.0,
-      "originalPrice": 2499.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/delina1-44e8a8845e65a6cd4c16270774183462-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/parfums-de-marly-delina/?entry_path=category",
-      "category": "Perfumes de nicho",
-      "volumeMl": 75.0,
-      "concentration": null,
-      "checkedAt": "2026-12-13T02:52:18.884136+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1116934921",
-      "name": "Xerjoff - Fiore d'Ulivo · 100 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1759.0,
-      "originalPrice": 2199.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/fiore1-2aa8d2b5faa51c949616451309870806-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-fiore-dulivo/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-17T16:32:59.490530+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1517309421",
-      "name": "Sospiro - Traviata · 100 ML (S/ CAIXA)",
-      "brand": "Sospiro",
-      "shop": "The King of Parfums",
-      "price": 1599.0,
-      "originalPrice": 1999.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-4-2a2f9f572dda82466a17555526263017-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/sospiro-traviata/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-15T05:04:09.965002+00:00",
       "basis": "store-listed-reference"
     }
   ]
