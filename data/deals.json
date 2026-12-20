@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T12:31:57.189215+00:00",
+  "updatedAt": "2026-12-20T17:45:35.168982+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 329,
+  "totalVerifiedDeals": 319,
   "products": [
     {
       "id": "king-1526509776",
@@ -708,22 +708,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1134594227",
-      "name": "Dolce&Gabbana - The One · 75 ML",
-      "brand": "Dolce&Gabbana",
-      "shop": "The King of Parfums",
-      "price": 699.0,
-      "originalPrice": 999.0,
-      "discountPercent": 30.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/the-one-gold-f1-6772af3c3dd888b4ee16479760909119-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/dolcegabbana-the-one-gold/?entry_path=category",
-      "category": "Perfumes",
-      "volumeMl": 75.0,
-      "concentration": null,
-      "checkedAt": "2026-12-06T17:06:41.845271+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-941569320",
       "name": "Parfums de Marly - Delina Crème Mains · 30 ML",
       "brand": "Parfums de Marly",
@@ -1300,22 +1284,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-654409930",
-      "name": "Orientica - Royal Bleu · 80 ML",
-      "brand": "Orientica",
-      "shop": "The King of Parfums",
-      "price": 699.0,
-      "originalPrice": 899.0,
-      "discountPercent": 22.2,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/royal1-0e0b9a58bfd39dcca216863417009994-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/orientica-royal-bleu/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes árabes",
-      "volumeMl": 80.0,
-      "concentration": null,
-      "checkedAt": "2026-12-06T17:06:41.845271+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-349994640",
       "name": "Animale - Animale Animale for Men · 100 ML",
       "brand": "Animale",
@@ -1601,6 +1569,38 @@
       "volumeMl": 75.0,
       "concentration": null,
       "checkedAt": "2026-12-13T02:52:18.884136+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1116934921",
+      "name": "Xerjoff - Fiore d'Ulivo · 100 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1759.0,
+      "originalPrice": 2199.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/fiore1-2aa8d2b5faa51c949616451309870806-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-fiore-dulivo/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-17T16:32:59.490530+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1517309421",
+      "name": "Sospiro - Traviata · 100 ML (S/ CAIXA)",
+      "brand": "Sospiro",
+      "shop": "The King of Parfums",
+      "price": 1599.0,
+      "originalPrice": 1999.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-4-2a2f9f572dda82466a17555526263017-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/sospiro-traviata/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-15T05:04:09.965002+00:00",
       "basis": "store-listed-reference"
     }
   ]

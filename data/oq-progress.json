@@ -1,57 +1,57 @@
 {
-  "lastRunAt": "2026-12-20T12:31:24.010489+00:00",
-  "cursor": 15,
-  "verifiedThisRun": 616,
-  "addedThisRun": 4,
+  "lastRunAt": "2026-12-20T17:44:56.968565+00:00",
+  "cursor": 23,
+  "verifiedThisRun": 476,
+  "addedThisRun": 2,
   "catalogSize": 3500,
   "status": [
     {
-      "category": "Calçados",
-      "url": "https://www.oqvestir.com.br/mercadoria/tenis",
-      "status": "ok",
-      "verified": 88
-    },
-    {
       "category": "Roupas",
-      "url": "https://www.oqvestir.com.br/masculino/roupas/casacos-e-jaquetas/casaco-e-jaqueta",
-      "status": "ok",
-      "verified": 88
-    },
-    {
-      "category": "Roupas",
-      "url": "https://www.oqvestir.com.br/made-by-oqvestir/feminino/roupas/calcas",
-      "status": "ok",
-      "verified": 88
-    },
-    {
-      "category": "Roupas",
-      "url": "https://www.oqvestir.com.br/made-by-oqvestir/masculino/roupas/camisetas",
-      "status": "ok",
-      "verified": 88
-    },
-    {
-      "category": "Roupas",
-      "url": "https://www.oqvestir.com.br/feminino/roupas/saias",
+      "url": "https://www.oqvestir.com.br/feminino/roupas/jeans",
       "status": "ok",
       "verified": 0
     },
     {
       "category": "Roupas",
-      "url": "https://www.oqvestir.com.br/masculino/roupas/camisas",
+      "url": "https://www.oqvestir.com.br/masculino/roupas/calcas",
       "status": "ok",
       "verified": 88
     },
     {
-      "category": "Calçados",
-      "url": "https://www.oqvestir.com.br/feminino/sapatos/sandalias",
+      "category": "Roupas",
+      "url": "https://www.oqvestir.com.br/feminino/roupas/bermudas-e-shorts",
       "status": "ok",
       "verified": 88
     },
     {
-      "category": "Calçados",
-      "url": "https://www.oqvestir.com.br/masculino/sapatos/tenis",
+      "category": "Roupas",
+      "url": "https://www.oqvestir.com.br/feminino/roupas/macacoes",
       "status": "ok",
       "verified": 88
+    },
+    {
+      "category": "Acessórios",
+      "url": "https://www.oqvestir.com.br/feminino/acessorios/oculos",
+      "status": "ok",
+      "verified": 18
+    },
+    {
+      "category": "Acessórios",
+      "url": "https://www.oqvestir.com.br/feminino/acessorios/cintos",
+      "status": "ok",
+      "verified": 88
+    },
+    {
+      "category": "Acessórios",
+      "url": "https://www.oqvestir.com.br/masculino/acessorios/cintos",
+      "status": "ok",
+      "verified": 49
+    },
+    {
+      "category": "Calçados",
+      "url": "https://www.oqvestir.com.br/masculino/sapatos/sapatos",
+      "status": "ok",
+      "verified": 57
     }
   ]
 }

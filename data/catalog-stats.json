@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T12:31:57.189215+00:00",
-  "catalogTotal": 3533,
-  "verifiedLast14Days": 3416,
-  "brandsIdentified": 275,
+  "updatedAt": "2026-12-20T17:45:35.168982+00:00",
+  "catalogTotal": 3529,
+  "verifiedLast14Days": 3386,
+  "brandsIdentified": 272,
   "shops": [
     "DL Imports",
     "Droper",
@@ -12,17 +12,17 @@
   ],
   "categories": {
     "Perfumes designer": 109,
-    "Perfumes árabes": 114,
-    "Perfumes de nicho": 502,
-    "Perfumes": 89,
-    "Calçados": 683,
-    "Roupas": 1612,
+    "Perfumes árabes": 116,
+    "Perfumes de nicho": 494,
+    "Acessórios": 217,
+    "Roupas": 1613,
     "Bolsas": 172,
-    "Acessórios": 216,
+    "Calçados": 683,
+    "Perfumes": 89,
     "Joias": 9,
     "Outros": 27
   },
-  "perfumeCount": 814,
-  "verifiedDeals": 329,
+  "perfumeCount": 808,
+  "verifiedDeals": 319,
   "limitations": "Catálogo público em crescimento. Produtos podem estar indisponíveis e os preços no checkout podem diferir."
 }
