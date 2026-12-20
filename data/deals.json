@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T22:07:05.015981+00:00",
+  "updatedAt": "2026-12-20T00:58:48.903546+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 339,
+  "totalVerifiedDeals": 332,
   "products": [
     {
       "id": "king-1526509776",
@@ -788,22 +788,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-484303510",
-      "name": "Al Haramain - Amber Oud Exclusif Sport · 60ML",
-      "brand": "Al Haramain",
-      "shop": "The King of Parfums",
-      "price": 329.0,
-      "originalPrice": 469.0,
-      "discountPercent": 29.9,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/ouod-sporyt1-4552e1619c89f2ca4616558604666650-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/al-haramain-amber-oud-exclusif-sport/?entry_path=category",
-      "category": "Perfumes árabes",
-      "volumeMl": 60.0,
-      "concentration": null,
-      "checkedAt": "2026-12-06T00:02:24.463989+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-941569320",
       "name": "Parfums de Marly - Delina Crème Mains · 30 ML",
       "brand": "Parfums de Marly",
@@ -1252,22 +1236,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1381606976",
-      "name": "Mercedes-Benz - Select · 100 ML",
-      "brand": "Mercedes-Benz",
-      "shop": "The King of Parfums",
-      "price": 329.0,
-      "originalPrice": 436.0,
-      "discountPercent": 24.5,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/122121529-mercedes-benz-select-a84c2d09ea1b40ca2717848278876629-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/mercedes-benz-select/?entry_path=category",
-      "category": "Perfumes",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-06T00:02:24.463989+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-685093418",
       "name": "Xerjoff - Golden Green · 50 ML",
       "brand": "Xerjoff",
@@ -1313,22 +1281,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-09T20:54:56.290196+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-488015434",
-      "name": "Al Haramain - L'Aventure Intense · 100 ML",
-      "brand": "Al Haramain",
-      "shop": "The King of Parfums",
-      "price": 319.0,
-      "originalPrice": 419.9,
-      "discountPercent": 24.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/124459516-al-haramain-l-aventure-intense-5c249f7e134cbd09e217848279382040-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/al-haramain-laventure-intense/?entry_path=category",
-      "category": "Perfumes árabes",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-06T00:02:24.463989+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1601,6 +1553,54 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-08T20:24:51.865886+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-697049429",
+      "name": "Xerjoff - More Than Words · 100 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1899.0,
+      "originalPrice": 2414.0,
+      "discountPercent": 21.3,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/more-than1-d79bc164fb49ee741116926536217663-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-more-than-words/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-08T07:41:49.853973+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-422500134",
+      "name": "Narciso Rodriguez - For Him Bleu Noir EDT · 100 ML",
+      "brand": "Narciso Rodriguez",
+      "shop": "The King of Parfums",
+      "price": 629.0,
+      "originalPrice": 799.0,
+      "discountPercent": 21.3,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/narciso-edt1-e777cd23def5c6ac1a16438421910467-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/narciso-rodriguez-for-him-bleu-noir-edt/?entry_path=category",
+      "category": "Perfumes",
+      "volumeMl": 100.0,
+      "concentration": "EDT",
+      "checkedAt": "2026-12-06T23:21:10.200909+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-969229528",
+      "name": "Versace - Red Jeans · 75 ML",
+      "brand": "Versace",
+      "shop": "The King of Parfums",
+      "price": 259.0,
+      "originalPrice": 329.0,
+      "discountPercent": 21.3,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/red-jeans1-57fca6f8a79992a5bd16281988405861-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/tester-versace-red-jeans-versace/?entry_path=category",
+      "category": "Perfumes designer",
+      "volumeMl": 75.0,
+      "concentration": null,
+      "checkedAt": "2026-12-13T02:52:18.884136+00:00",
       "basis": "store-listed-reference"
     }
   ]
