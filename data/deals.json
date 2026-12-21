@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T01:16:38.069151+00:00",
+  "updatedAt": "2026-12-21T07:19:30.234518+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 309,
+  "totalVerifiedDeals": 318,
   "products": [
     {
       "id": "king-1526509776",
@@ -804,6 +804,38 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1345296317",
+      "name": "Creed - Green Irish Tweed · 100 ML (S/ CAIXA S/TAMPA)",
+      "brand": "Creed",
+      "shop": "The King of Parfums",
+      "price": 1999.0,
+      "originalPrice": 2799.0,
+      "discountPercent": 28.6,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/creed-green-irish-tweed1-efcfb704c469e772d416624620786335-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/creed-green-irish-tweed/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-21T07:19:23.948154+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1276228683",
+      "name": "Creed - Silver Mountain Water · 100ML S/CAIXA S/TAMPA",
+      "brand": "Creed",
+      "shop": "The King of Parfums",
+      "price": 1999.0,
+      "originalPrice": 2799.0,
+      "discountPercent": 28.6,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/141526603-creed-silver-mountain-water-b7ac0c605903e053ca17848283570667-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/creed-silver-mountain-water1/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-21T07:19:23.948154+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1281214107",
       "name": "Creed - Aventus · 100 ML - S/CAIXA S/TAMPA",
       "brand": "Creed",
@@ -1316,6 +1348,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-654409930",
+      "name": "Orientica - Royal Bleu · 80 ML",
+      "brand": "Orientica",
+      "shop": "The King of Parfums",
+      "price": 699.0,
+      "originalPrice": 899.0,
+      "discountPercent": 22.2,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/royal1-0e0b9a58bfd39dcca216863417009994-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/orientica-royal-bleu/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes árabes",
+      "volumeMl": 80.0,
+      "concentration": null,
+      "checkedAt": "2026-12-21T07:19:23.948154+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-349994640",
       "name": "Animale - Animale Animale for Men · 100 ML",
       "brand": "Animale",
@@ -1553,54 +1601,6 @@
       "volumeMl": 75.0,
       "concentration": null,
       "checkedAt": "2026-12-21T01:16:29.900698+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1513496488",
-      "name": "Electimuss - Pomona Vitalis · 100 ML",
-      "brand": "Electimuss",
-      "shop": "The King of Parfums",
-      "price": 1999.0,
-      "originalPrice": 2499.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/340618942-electimuss-pomona-vitalis-d48d8fdd9f51a284c517848371345071-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/electimuss-pomona-vitalis-1pbyo/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-19T07:53:10.671409+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1518671351",
-      "name": "Electimuss - Black Caviar · 100 ML",
-      "brand": "Electimuss",
-      "shop": "The King of Parfums",
-      "price": 1999.0,
-      "originalPrice": 2499.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/342265549-electimuss-black-caviar-04c8a86c87d71c93a617848372254477-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/electimuss-black-caviar-efdud/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-18T18:53:44.491176+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1116934921",
-      "name": "Xerjoff - Fiore d'Ulivo · 100 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1759.0,
-      "originalPrice": 2199.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/fiore1-2aa8d2b5faa51c949616451309870806-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-fiore-dulivo/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-17T16:32:59.490530+00:00",
       "basis": "store-listed-reference"
     }
   ]
