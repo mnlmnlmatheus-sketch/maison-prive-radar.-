@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T07:19:30.234518+00:00",
+  "updatedAt": "2026-12-21T17:55:02.153316+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 318,
+  "totalVerifiedDeals": 314,
   "products": [
     {
       "id": "king-1526509776",
@@ -156,11 +156,11 @@
       "originalPrice": 2999.0,
       "discountPercent": 41.3,
       "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/xerjoff-decas1-26f76367a9639be0f116293134383543-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-decas/?entry_path=category",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-decas/?entry_path=category&entry_category_id=8624724",
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-12T11:04:24.404765+00:00",
+      "checkedAt": "2026-12-21T17:54:56.252322+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -356,22 +356,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1641994248",
-      "name": "Xerjoff - La Tosca · 100 ML (S/CAIXA)",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1599.0,
-      "originalPrice": 2499.0,
-      "discountPercent": 36.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/la-tosca1-cfff460ac41043524f16389028645803-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-la-tosca/?entry_path=category",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-07T08:06:10.657018+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1562123765",
       "name": "Spirit Of Kings - Harmony · 100 ML (S/CAIXA C/TAMPA)",
       "brand": "Spirit Of Kings",
@@ -492,11 +476,11 @@
       "originalPrice": 2999.0,
       "discountPercent": 33.3,
       "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/375x500-524321-f10d9faa728d81d37416269862782610-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-mefisto-gentiluomo/?entry_path=category",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-mefisto-gentiluomo/?entry_path=category&entry_category_id=8624724",
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-13T02:52:18.884136+00:00",
+      "checkedAt": "2026-12-21T17:54:56.252322+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -900,22 +884,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-405032573",
-      "name": "Xerjoff - La Tosca · 100 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2499.0,
-      "discountPercent": 28.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/la-tosca1-cfff460ac41043524f16389028645803-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-la-tosca/?entry_path=category",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-07T08:06:10.657018+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1524613707",
       "name": "Boadicea - Azrak · 100 ML",
       "brand": "Boadicea",
@@ -1153,6 +1121,22 @@
       "volumeMl": 100.0,
       "concentration": "EDP",
       "checkedAt": "2026-12-16T12:22:37.983843+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-984923395",
+      "name": "Mancera - Red Tobacco Intense · 120 ML",
+      "brand": "Mancera",
+      "shop": "The King of Parfums",
+      "price": 1099.0,
+      "originalPrice": 1455.0,
+      "discountPercent": 24.5,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-34-fc5812ba780ef5bd4e17225415516942-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/mancera-red-tobacco-intense/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 120.0,
+      "concentration": null,
+      "checkedAt": "2026-12-21T17:54:56.252322+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1601,6 +1585,22 @@
       "volumeMl": 75.0,
       "concentration": null,
       "checkedAt": "2026-12-21T01:16:29.900698+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1513496488",
+      "name": "Electimuss - Pomona Vitalis · 100 ML",
+      "brand": "Electimuss",
+      "shop": "The King of Parfums",
+      "price": 1999.0,
+      "originalPrice": 2499.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/340618942-electimuss-pomona-vitalis-d48d8fdd9f51a284c517848371345071-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/electimuss-pomona-vitalis-1pbyo/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-19T07:53:10.671409+00:00",
       "basis": "store-listed-reference"
     }
   ]
