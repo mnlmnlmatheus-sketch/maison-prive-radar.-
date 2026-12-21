@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T21:36:10.473286+00:00",
+  "updatedAt": "2026-12-21T01:16:38.069151+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 325,
+  "totalVerifiedDeals": 309,
   "products": [
     {
       "id": "king-1526509776",
@@ -820,38 +820,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1345296317",
-      "name": "Creed - Green Irish Tweed · 100 ML (S/ CAIXA S/TAMPA)",
-      "brand": "Creed",
-      "shop": "The King of Parfums",
-      "price": 1999.0,
-      "originalPrice": 2799.0,
-      "discountPercent": 28.6,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/creed-green-irish-tweed1-efcfb704c469e772d416624620786335-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/creed-green-irish-tweed/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-06T23:21:10.200909+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1276228683",
-      "name": "Creed - Silver Mountain Water · 100ML S/CAIXA S/TAMPA",
-      "brand": "Creed",
-      "shop": "The King of Parfums",
-      "price": 1999.0,
-      "originalPrice": 2799.0,
-      "discountPercent": 28.6,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/141526603-creed-silver-mountain-water-b7ac0c605903e053ca17848283570667-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/creed-silver-mountain-water1/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-06T23:21:10.200909+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-405036495",
       "name": "Xerjoff - Dama Bianca · 100 ML",
       "brand": "Xerjoff",
@@ -1492,22 +1460,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-422500134",
-      "name": "Narciso Rodriguez - For Him Bleu Noir EDT · 100 ML",
-      "brand": "Narciso Rodriguez",
-      "shop": "The King of Parfums",
-      "price": 629.0,
-      "originalPrice": 799.0,
-      "discountPercent": 21.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/narciso-edt1-e777cd23def5c6ac1a16438421910467-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/narciso-rodriguez-for-him-bleu-noir-edt/?entry_path=category",
-      "category": "Perfumes",
-      "volumeMl": 100.0,
-      "concentration": "EDT",
-      "checkedAt": "2026-12-06T23:21:10.200909+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-969229528",
       "name": "Versace - Red Jeans · 75 ML",
       "brand": "Versace",
@@ -1588,6 +1540,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1631589285",
+      "name": "Parfums De Marly - Delina · 75 ML S/CAIXA",
+      "brand": "Parfums De Marly",
+      "shop": "The King of Parfums",
+      "price": 1999.0,
+      "originalPrice": 2499.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/delina1-44e8a8845e65a6cd4c16270774183462-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/parfums-de-marly-delina/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 75.0,
+      "concentration": null,
+      "checkedAt": "2026-12-21T01:16:29.900698+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1513496488",
       "name": "Electimuss - Pomona Vitalis · 100 ML",
       "brand": "Electimuss",
@@ -1601,6 +1569,38 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-19T07:53:10.671409+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1518671351",
+      "name": "Electimuss - Black Caviar · 100 ML",
+      "brand": "Electimuss",
+      "shop": "The King of Parfums",
+      "price": 1999.0,
+      "originalPrice": 2499.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/342265549-electimuss-black-caviar-04c8a86c87d71c93a617848372254477-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/electimuss-black-caviar-efdud/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-18T18:53:44.491176+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1116934921",
+      "name": "Xerjoff - Fiore d'Ulivo · 100 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1759.0,
+      "originalPrice": 2199.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/fiore1-2aa8d2b5faa51c949616451309870806-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-fiore-dulivo/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-17T16:32:59.490530+00:00",
       "basis": "store-listed-reference"
     }
   ]
