@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22T00:33:46.314654+00:00",
+  "updatedAt": "2026-12-22T07:32:48.891978+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 306,
+  "totalVerifiedDeals": 311,
   "products": [
     {
       "id": "king-1526509776",
@@ -1056,7 +1056,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-08T07:41:49.853973+00:00",
+      "checkedAt": "2026-12-22T07:32:43.848263+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1348,6 +1348,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1554611874",
+      "name": "Boadicea - Ardent · 100 ML (S/ CAIXA C/ TAMPA)",
+      "brand": "Boadicea",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2299.0,
+      "discountPercent": 21.7,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/339944174-boadicea-ardent-406e742128894009f117848370903200-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-ardent-fnncl/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-22T07:32:43.848263+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1641993190",
       "name": "Xerjoff - Gran Ballo · 100 ML (S/CAIXA)",
       "brand": "Xerjoff",
@@ -1585,22 +1601,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-17T16:32:59.490530+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1517309421",
-      "name": "Sospiro - Traviata · 100 ML (S/ CAIXA)",
-      "brand": "Sospiro",
-      "shop": "The King of Parfums",
-      "price": 1599.0,
-      "originalPrice": 1999.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-4-2a2f9f572dda82466a17555526263017-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/sospiro-traviata/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-15T05:04:09.965002+00:00",
       "basis": "store-listed-reference"
     }
   ]
