@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22T15:52:52.540722+00:00",
+  "updatedAt": "2026-12-22T21:28:14.969474+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 311,
+  "totalVerifiedDeals": 308,
   "products": [
     {
       "id": "king-1526509776",
@@ -48,7 +48,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 75.0,
       "concentration": null,
-      "checkedAt": "2026-12-08T20:24:51.865886+00:00",
+      "checkedAt": "2026-12-22T21:28:06.686526+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -225,22 +225,6 @@
       "volumeMl": 75.0,
       "concentration": null,
       "checkedAt": "2026-12-22T15:52:46.543784+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1641993805",
-      "name": "Xerjoff - Casamorati Italica · 100 ML (S/CAIXA)",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1599.0,
-      "originalPrice": 2586.0,
-      "discountPercent": 38.2,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/xerjoff-italica1-e462fccba07a46aed416293133469335-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-casamorati-italica/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-08T20:24:51.865886+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -948,6 +932,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-505311307",
+      "name": "Xerjoff - Amabile · 100ml",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2414.0,
+      "discountPercent": 25.5,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/129142145-xerjoff-amabile-ce2a9d34d33709f8c317848280860661-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-amabile/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-22T21:28:06.686526+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1572821180",
       "name": "Stéphane Humbert Lucas 777 - Lady White Snake · 50 ML (S/CAIXA C/TAMPA)",
       "brand": "Stéphane Humbert Lucas 777",
@@ -961,22 +961,6 @@
       "volumeMl": 50.0,
       "concentration": null,
       "checkedAt": "2026-12-18T00:34:00.906592+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-505311307",
-      "name": "Xerjoff - Amabile · 100ml",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2414.0,
-      "discountPercent": 25.5,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/129142145-xerjoff-amabile-ce2a9d34d33709f8c317848280860661-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-amabile/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-08T20:24:51.865886+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1168,7 +1152,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-09T05:43:07.466837+00:00",
+      "checkedAt": "2026-12-22T21:28:06.686526+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1396,6 +1380,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1328968519",
+      "name": "Gritti - Gossip Night · 100 ML",
+      "brand": "Gritti",
+      "shop": "The King of Parfums",
+      "price": 1099.0,
+      "originalPrice": 1399.0,
+      "discountPercent": 21.4,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-2-98b10c2d127e6dc7a017594290703866-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/gritti-gossip-night/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-22T21:28:06.686526+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1584768952",
       "name": "State of Mind - Natural Elegance · 100 ML (S/CAIXA)",
       "brand": "State of Mind",
@@ -1409,22 +1409,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-20T12:31:51.192112+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1328968519",
-      "name": "Gritti - Gossip Night · 100 ML",
-      "brand": "Gritti",
-      "shop": "The King of Parfums",
-      "price": 1099.0,
-      "originalPrice": 1399.0,
-      "discountPercent": 21.4,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-2-98b10c2d127e6dc7a017594290703866-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/gritti-gossip-night/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-08T20:24:51.865886+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1585,6 +1569,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-17T16:32:59.490530+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1329005602",
+      "name": "Gritti - Tutù Blanc · 100 ML",
+      "brand": "Gritti",
+      "shop": "The King of Parfums",
+      "price": 1599.0,
+      "originalPrice": 1999.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-4-78fb0378487a82430e17594311803920-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/gritti-tutu-blanc/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-22T21:28:06.686526+00:00",
       "basis": "store-listed-reference"
     },
     {
