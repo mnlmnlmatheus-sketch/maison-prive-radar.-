@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T17:55:02.153316+00:00",
+  "updatedAt": "2026-12-22T00:33:46.314654+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 314,
+  "totalVerifiedDeals": 306,
   "products": [
     {
       "id": "king-1526509776",
@@ -580,22 +580,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-395138812",
-      "name": "Giorgio Armani - Stronger With You Intensely · 100 ML",
-      "brand": "Giorgio Armani",
-      "shop": "The King of Parfums",
-      "price": 829.0,
-      "originalPrice": 1199.0,
-      "discountPercent": 30.9,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/stronger1-991a7b92c2efa89dd716361429179022-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/giorgio-armani-stronger-with-you-intensely/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-07T21:52:36.035355+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1531075240",
       "name": "Boadicea - Knight of Love · 100 ML (S/CAIXA e  COM TAMPA)",
       "brand": "Boadicea",
@@ -1076,22 +1060,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1375467695",
-      "name": "Nishane - Kredo · 100 ML (S/ CAIXA)",
-      "brand": "Nishane",
-      "shop": "The King of Parfums",
-      "price": 1499.0,
-      "originalPrice": 1999.0,
-      "discountPercent": 25.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/kredo1-22a33ac63e3ecba9af16869476983532-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/nishane-kredo/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-07T21:52:36.035355+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-305476393",
       "name": "Versace - Pour Homme Dylan Blue · 100 ML",
       "brand": "Versace",
@@ -1396,22 +1364,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1554611874",
-      "name": "Boadicea - Ardent · 100 ML (S/ CAIXA C/ TAMPA)",
-      "brand": "Boadicea",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2299.0,
-      "discountPercent": 21.7,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/339944174-boadicea-ardent-406e742128894009f117848370903200-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-ardent-fnncl/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-07T21:52:36.035355+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1553508690",
       "name": "The Fragrance - Pearl Harmony · 75 ML",
       "brand": "The Fragrance",
@@ -1601,6 +1553,54 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-19T07:53:10.671409+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1518671351",
+      "name": "Electimuss - Black Caviar · 100 ML",
+      "brand": "Electimuss",
+      "shop": "The King of Parfums",
+      "price": 1999.0,
+      "originalPrice": 2499.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/342265549-electimuss-black-caviar-04c8a86c87d71c93a617848372254477-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/electimuss-black-caviar-efdud/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-18T18:53:44.491176+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1116934921",
+      "name": "Xerjoff - Fiore d'Ulivo · 100 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1759.0,
+      "originalPrice": 2199.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/fiore1-2aa8d2b5faa51c949616451309870806-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-fiore-dulivo/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-17T16:32:59.490530+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1517309421",
+      "name": "Sospiro - Traviata · 100 ML (S/ CAIXA)",
+      "brand": "Sospiro",
+      "shop": "The King of Parfums",
+      "price": 1599.0,
+      "originalPrice": 1999.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-4-2a2f9f572dda82466a17555526263017-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/sospiro-traviata/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-15T05:04:09.965002+00:00",
       "basis": "store-listed-reference"
     }
   ]
