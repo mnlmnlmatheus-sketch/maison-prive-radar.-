@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T07:32:48.891978+00:00",
+  "updatedAt": "2026-12-22T15:52:52.540722+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
   "totalVerifiedDeals": 311,
   "products": [
@@ -224,7 +224,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 75.0,
       "concentration": null,
-      "checkedAt": "2026-12-08T07:41:49.853973+00:00",
+      "checkedAt": "2026-12-22T15:52:46.543784+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -257,22 +257,6 @@
       "volumeMl": 50.0,
       "concentration": null,
       "checkedAt": "2026-12-16T01:09:45.567867+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1150081784",
-      "name": "Kajal - Lamar Noir · 100 ML",
-      "brand": "Kajal",
-      "shop": "The King of Parfums",
-      "price": 1299.0,
-      "originalPrice": 2099.0,
-      "discountPercent": 38.1,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/lamar_noir-shop_1_afcb9289-29cf-4e99-a04d-6b5d086b04e5_2033x-54848a1fe954ce906b17417146456618-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/kajal-lamar-noir/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-08T07:41:49.853973+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -656,7 +640,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-08T20:24:51.865886+00:00",
+      "checkedAt": "2026-12-22T15:52:46.543784+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1456,7 +1440,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-08T07:41:49.853973+00:00",
+      "checkedAt": "2026-12-22T15:52:46.543784+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1601,6 +1585,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-17T16:32:59.490530+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1517309421",
+      "name": "Sospiro - Traviata · 100 ML (S/ CAIXA)",
+      "brand": "Sospiro",
+      "shop": "The King of Parfums",
+      "price": 1599.0,
+      "originalPrice": 1999.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-4-2a2f9f572dda82466a17555526263017-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/sospiro-traviata/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-15T05:04:09.965002+00:00",
       "basis": "store-listed-reference"
     }
   ]
