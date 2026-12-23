@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:18:15.055441+00:00",
+  "updatedAt": "2026-12-23T08:53:31.077863+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
   "totalVerifiedDeals": 308,
   "products": [
@@ -144,7 +144,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-09T20:54:56.290196+00:00",
+      "checkedAt": "2026-12-23T08:53:25.752811+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -304,7 +304,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 90.0,
       "concentration": null,
-      "checkedAt": "2026-12-09T20:54:56.290196+00:00",
+      "checkedAt": "2026-12-23T08:53:25.752811+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -512,7 +512,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 90.0,
       "concentration": null,
-      "checkedAt": "2026-12-10T09:34:20.871524+00:00",
+      "checkedAt": "2026-12-23T08:53:25.752811+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -608,7 +608,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-10T09:34:20.871524+00:00",
+      "checkedAt": "2026-12-23T08:53:25.752811+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -736,7 +736,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 90.0,
       "concentration": null,
-      "checkedAt": "2026-12-09T20:54:56.290196+00:00",
+      "checkedAt": "2026-12-23T08:53:25.752811+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1004,11 +1004,11 @@
       "originalPrice": 2399.0,
       "discountPercent": 25.0,
       "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/89155165-tiziana-terenzi-orion-9f03cc079ddb6ebe4017848264789376-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/tiziana-terenzi-orion/?entry_path=category",
+      "url": "https://www.thekingofparfums.com.br/produtos/tiziana-terenzi-orion/?entry_path=category&entry_category_id=8624724",
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-09T20:54:56.290196+00:00",
+      "checkedAt": "2026-12-23T08:53:25.752811+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1092,6 +1092,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1431784391",
+      "name": "Gulf Orchid - Mangotini · 100 ML",
+      "brand": "Gulf Orchid",
+      "shop": "The King of Parfums",
+      "price": 249.0,
+      "originalPrice": 329.0,
+      "discountPercent": 24.3,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/323059645-gulf-orchid-mangotini-6309f36be0f3c02a6f17848361758629-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/gulf-orchid-mangotini-84d9c/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-23T08:53:25.752811+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1432828687",
       "name": "Gulf Orchid - Old Fashioned · 100 ML",
       "brand": "Gulf Orchid",
@@ -1105,22 +1121,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-12T11:04:24.404765+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1431784391",
-      "name": "Gulf Orchid - Mangotini · 100 ML",
-      "brand": "Gulf Orchid",
-      "shop": "The King of Parfums",
-      "price": 249.0,
-      "originalPrice": 329.0,
-      "discountPercent": 24.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/323059645-gulf-orchid-mangotini-6309f36be0f3c02a6f17848361758629-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/gulf-orchid-mangotini-84d9c/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-09T20:54:56.290196+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1348,6 +1348,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-627367069",
+      "name": "Initio - Oud for Happiness · 90 ML",
+      "brand": "Initio",
+      "shop": "The King of Parfums",
+      "price": 2199.0,
+      "originalPrice": 2799.0,
+      "discountPercent": 21.4,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/blac1-d4624198515a03a7c416807987391482-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/initio-oud-for-happiness/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 90.0,
+      "concentration": null,
+      "checkedAt": "2026-12-23T08:53:25.752811+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1553508690",
       "name": "The Fragrance - Pearl Harmony · 75 ML",
       "brand": "The Fragrance",
@@ -1361,22 +1377,6 @@
       "volumeMl": 75.0,
       "concentration": null,
       "checkedAt": "2026-12-14T07:51:43.813977+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-627367069",
-      "name": "Initio - Oud for Happiness · 90 ML",
-      "brand": "Initio",
-      "shop": "The King of Parfums",
-      "price": 2199.0,
-      "originalPrice": 2799.0,
-      "discountPercent": 21.4,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/blac1-d4624198515a03a7c416807987391482-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/initio-oud-for-happiness/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 90.0,
-      "concentration": null,
-      "checkedAt": "2026-12-10T09:34:20.871524+00:00",
       "basis": "store-listed-reference"
     },
     {
