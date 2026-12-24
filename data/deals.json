@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T17:44:08.315970+00:00",
+  "updatedAt": "2026-12-24T22:52:39.910822+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
   "totalVerifiedDeals": 310,
   "products": [
@@ -688,7 +688,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 30.0,
       "concentration": null,
-      "checkedAt": "2026-12-15T05:04:09.965002+00:00",
+      "checkedAt": "2026-12-24T22:52:33.653952+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1184,7 +1184,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-15T05:04:09.965002+00:00",
+      "checkedAt": "2026-12-24T22:52:33.653952+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1572,6 +1572,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1517309421",
+      "name": "Sospiro - Traviata · 100 ML (S/ CAIXA)",
+      "brand": "Sospiro",
+      "shop": "The King of Parfums",
+      "price": 1599.0,
+      "originalPrice": 1999.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-4-2a2f9f572dda82466a17555526263017-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/sospiro-traviata/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-24T22:52:33.653952+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1576082016",
       "name": "Sospiro - Vibranna · 100 ML (S/ CAIXA C/ TAMPA)",
       "brand": "Sospiro",
@@ -1585,22 +1601,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-23T02:18:06.622026+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1329005602",
-      "name": "Gritti - Tutù Blanc · 100 ML",
-      "brand": "Gritti",
-      "shop": "The King of Parfums",
-      "price": 1599.0,
-      "originalPrice": 1999.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-4-78fb0378487a82430e17594311803920-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/gritti-tutu-blanc/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-22T21:28:06.686526+00:00",
       "basis": "store-listed-reference"
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T17:44:08.315970+00:00",
-  "catalogTotal": 3528,
+  "updatedAt": "2026-12-24T22:52:39.910822+00:00",
+  "catalogTotal": 3527,
   "verifiedLast14Days": 3396,
   "brandsIdentified": 260,
   "shops": [
@@ -11,18 +11,18 @@
     "The King of Parfums"
   ],
   "categories": {
-    "Perfumes de nicho": 489,
+    "Perfumes de nicho": 488,
     "Perfumes": 83,
-    "Calçados": 688,
-    "Perfumes árabes": 113,
     "Perfumes designer": 74,
+    "Perfumes árabes": 113,
     "Roupas": 1655,
-    "Acessórios": 220,
     "Bolsas": 172,
+    "Acessórios": 220,
+    "Calçados": 688,
     "Joias": 7,
     "Outros": 27
   },
-  "perfumeCount": 759,
+  "perfumeCount": 758,
   "verifiedDeals": 310,
   "limitations": "Catálogo público em crescimento. Produtos podem estar indisponíveis e os preços no checkout podem diferir."
 }
