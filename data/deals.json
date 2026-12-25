@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-25T17:44:53.236745+00:00",
+  "updatedAt": "2026-12-25T22:53:08.173429+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 311,
+  "totalVerifiedDeals": 302,
   "products": [
     {
       "id": "king-1526509776",
@@ -260,6 +260,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1556851550",
+      "name": "Spirit of Kings - Arrakis · 100 ML (S/CAIXA C/TAMPA)",
+      "brand": "Spirit of Kings",
+      "shop": "The King of Parfums",
+      "price": 999.0,
+      "originalPrice": 1599.0,
+      "discountPercent": 37.5,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351767155-spirit-of-kings-arrakis-86950710768a03201e17848376768383-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/spirit-of-kings-arrakis-y2uw8/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-25T22:53:02.313313+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1560817162",
       "name": "Spirit Of Kings - Sagira · 100 ML (S/ CAIXA C/ TAMPA)",
       "brand": "Spirit Of Kings",
@@ -276,22 +292,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1556851550",
-      "name": "Spirit of Kings - Arrakis · 100 ML (S/CAIXA C/TAMPA)",
-      "brand": "Spirit of Kings",
-      "shop": "The King of Parfums",
-      "price": 999.0,
-      "originalPrice": 1599.0,
-      "discountPercent": 37.5,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351767155-spirit-of-kings-arrakis-86950710768a03201e17848376768383-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/spirit-of-kings-arrakis-y2uw8/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-17T16:32:59.490530+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1639603568",
       "name": "Initio - Paragon · 90 ML (S/CAIXA)",
       "brand": "Initio",
@@ -305,6 +305,22 @@
       "volumeMl": 90.0,
       "concentration": null,
       "checkedAt": "2026-12-23T08:53:25.752811+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1526509648",
+      "name": "Boadicea - Envious · 100 ML (S/ CAIXA e COM TAMPA)",
+      "brand": "Boadicea",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2799.0,
+      "discountPercent": 35.7,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/344157916-boadicea-envious-728684b968d87d7eed17848373280317-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-envious-e47bj/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-25T22:53:02.313313+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -337,22 +353,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-18T06:34:09.695753+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1526509648",
-      "name": "Boadicea - Envious · 100 ML (S/ CAIXA e COM TAMPA)",
-      "brand": "Boadicea",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2799.0,
-      "discountPercent": 35.7,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/344157916-boadicea-envious-728684b968d87d7eed17848373280317-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-envious-e47bj/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-17T02:23:38.307910+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1316,6 +1316,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1641993190",
+      "name": "Xerjoff - Gran Ballo · 100 ML (S/CAIXA)",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2299.0,
+      "discountPercent": 21.7,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/gran-ballo1-172bd4e65caf47976216389031648016-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-gran-ballo/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-25T22:53:02.313313+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1554611874",
       "name": "Boadicea - Ardent · 100 ML (S/ CAIXA C/ TAMPA)",
       "brand": "Boadicea",
@@ -1329,22 +1345,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-22T07:32:43.848263+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1641993190",
-      "name": "Xerjoff - Gran Ballo · 100 ML (S/CAIXA)",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2299.0,
-      "discountPercent": 21.7,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/gran-ballo1-172bd4e65caf47976216389031648016-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-gran-ballo/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-16T21:43:28.056050+00:00",
       "basis": "store-listed-reference"
     },
     {
