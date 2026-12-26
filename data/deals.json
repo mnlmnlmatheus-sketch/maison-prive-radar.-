@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-25T22:53:08.173429+00:00",
+  "updatedAt": "2026-12-26T02:59:38.724887+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 302,
+  "totalVerifiedDeals": 303,
   "products": [
     {
       "id": "king-1526509776",
@@ -788,22 +788,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-405036495",
-      "name": "Xerjoff - Dama Bianca · 100 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2499.0,
-      "discountPercent": 28.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/106021694-xerjoff-dama-bianca-f470add4498b08d95417848273357239-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-dama-bianca/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-18T00:34:00.906592+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-969798946",
       "name": "Xerjoff - Lira · 100 ML",
       "brand": "Xerjoff",
@@ -816,7 +800,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-16T21:43:28.056050+00:00",
+      "checkedAt": "2026-12-26T02:59:33.059091+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -832,7 +816,23 @@
       "category": "Perfumes de nicho",
       "volumeMl": 50.0,
       "concentration": null,
-      "checkedAt": "2026-12-16T21:43:28.056050+00:00",
+      "checkedAt": "2026-12-26T02:59:33.059091+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-405036495",
+      "name": "Xerjoff - Dama Bianca · 100 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2499.0,
+      "discountPercent": 28.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/106021694-xerjoff-dama-bianca-f470add4498b08d95417848273357239-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-dama-bianca/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-18T00:34:00.906592+00:00",
       "basis": "store-listed-reference"
     },
     {
