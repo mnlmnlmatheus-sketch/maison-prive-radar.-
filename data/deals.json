@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-26T09:55:55.079874+00:00",
+  "updatedAt": "2026-12-26T16:23:14.488511+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 303,
+  "totalVerifiedDeals": 293,
   "products": [
     {
       "id": "king-1526509776",
@@ -52,6 +52,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1531075495",
+      "name": "Boadicea - Empire · 100 ML (S/CAIXA e  COM TAMPA)",
+      "brand": "Boadicea",
+      "shop": "The King of Parfums",
+      "price": 1999.0,
+      "originalPrice": 3799.0,
+      "discountPercent": 47.4,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/342262649-boadicea-empire-386f11dc1cd1a3642217848372167450-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-empire-1ocjy/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-26T16:23:08.770455+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1555709781",
       "name": "Boadicea - Azrak · 100 ML (S/CAIXA C/TAMPA)",
       "brand": "Boadicea",
@@ -65,22 +81,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-23T02:18:06.622026+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1531075495",
-      "name": "Boadicea - Empire · 100 ML (S/CAIXA e  COM TAMPA)",
-      "brand": "Boadicea",
-      "shop": "The King of Parfums",
-      "price": 1999.0,
-      "originalPrice": 3799.0,
-      "discountPercent": 47.4,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/342262649-boadicea-empire-386f11dc1cd1a3642217848372167450-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/boadicea-empire-1ocjy/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-17T21:12:49.720052+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -308,6 +308,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1562123765",
+      "name": "Spirit Of Kings - Harmony · 100 ML (S/CAIXA C/TAMPA)",
+      "brand": "Spirit Of Kings",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2799.0,
+      "discountPercent": 35.7,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351981784-spirit-of-kings-harmony-a63310bcef6647e6d117848377178241-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/spirit-of-kings-harmony-30e83/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-26T16:23:08.770455+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1526509648",
       "name": "Boadicea - Envious · 100 ML (S/ CAIXA e COM TAMPA)",
       "brand": "Boadicea",
@@ -337,38 +353,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-23T21:56:40.657764+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1562123765",
-      "name": "Spirit Of Kings - Harmony · 100 ML (S/CAIXA C/TAMPA)",
-      "brand": "Spirit Of Kings",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2799.0,
-      "discountPercent": 35.7,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351981784-spirit-of-kings-harmony-a63310bcef6647e6d117848377178241-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/spirit-of-kings-harmony-30e83/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-18T06:34:09.695753+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1082685477",
-      "name": "Animale - Animale Seduction Homme · 30 ML",
-      "brand": "Animale",
-      "shop": "The King of Parfums",
-      "price": 129.0,
-      "originalPrice": 199.0,
-      "discountPercent": 35.2,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/animale-sedcution1-2777a31ba3a664d3c316299490977294-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/animale-animale-seduction-homme/?entry_path=category",
-      "category": "Perfumes",
-      "volumeMl": 30.0,
-      "concentration": null,
-      "checkedAt": "2026-12-12T11:04:24.404765+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -656,7 +640,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-17T21:12:49.720052+00:00",
+      "checkedAt": "2026-12-26T16:23:08.770455+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1108,22 +1092,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1432828687",
-      "name": "Gulf Orchid - Old Fashioned · 100 ML",
-      "brand": "Gulf Orchid",
-      "shop": "The King of Parfums",
-      "price": 249.0,
-      "originalPrice": 329.0,
-      "discountPercent": 24.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/323303496-gulf-orchid-old-fashioned-f419badace93627ff917848362191313-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/gulf-orchid-old-fashioned-1xs57/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-12T11:04:24.404765+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1270621054",
       "name": "Nautica - Voyage · 100 (S/CAIXA)",
       "brand": "Nautica",
@@ -1568,7 +1536,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-17T16:32:59.490530+00:00",
+      "checkedAt": "2026-12-26T16:23:08.770455+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1601,6 +1569,38 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-23T02:18:06.622026+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1329005602",
+      "name": "Gritti - Tutù Blanc · 100 ML",
+      "brand": "Gritti",
+      "shop": "The King of Parfums",
+      "price": 1599.0,
+      "originalPrice": 1999.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-4-78fb0378487a82430e17594311803920-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/gritti-tutu-blanc/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-22T21:28:06.686526+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-305889851",
+      "name": "Montblanc - Femme Individuelle · 75 ML",
+      "brand": "Montblanc",
+      "shop": "The King of Parfums",
+      "price": 319.0,
+      "originalPrice": 396.0,
+      "discountPercent": 19.4,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/mont-blanc-femme-individuelle-edt-perfumes-importados-perfumes-fracionados-decants-de-perfumes-perfumes-importados-baratos-perfume-original-macdecants21-256da1a1db53897c8515542218032689-640-01-3eb0a91fc0ebd53af316154959923804-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/montblanc-femme-individuelle/?entry_path=category",
+      "category": "Perfumes designer",
+      "volumeMl": 75.0,
+      "concentration": null,
+      "checkedAt": "2026-12-16T12:22:37.983843+00:00",
       "basis": "store-listed-reference"
     }
   ]
