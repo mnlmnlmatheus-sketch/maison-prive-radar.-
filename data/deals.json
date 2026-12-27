@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-27T00:45:57.631803+00:00",
+  "updatedAt": "2026-12-27T07:12:45.999005+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 293,
+  "totalVerifiedDeals": 290,
   "products": [
     {
       "id": "king-1526509776",
@@ -128,7 +128,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-18T18:53:44.491176+00:00",
+      "checkedAt": "2026-12-27T07:12:40.268033+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -772,6 +772,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1126164589",
+      "name": "Xerjoff - JTC 400 · 50 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2499.0,
+      "discountPercent": 28.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/400-527dc0fc4e16e87c5d17316154656642-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-jtc-400/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 50.0,
+      "concentration": null,
+      "checkedAt": "2026-12-27T07:12:40.268033+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-405036495",
       "name": "Xerjoff - Dama Bianca · 100 ML",
       "brand": "Xerjoff",
@@ -868,6 +884,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1339121730",
+      "name": "Xerjoff - Duran Duran NeoRio Yellow · 50 ML",
+      "brand": "Xerjoff",
+      "shop": "The King of Parfums",
+      "price": 1759.0,
+      "originalPrice": 2379.0,
+      "discountPercent": 26.1,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-2025-07-31t191537-800-5b17263f839acfe82917540001922025-640-0-941417a56cdad66b1d17605437945647-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-duran-duran-neorio-yellow/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 50.0,
+      "concentration": null,
+      "checkedAt": "2026-12-27T07:12:40.268033+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1339122868",
       "name": "Xerjoff - Duran Duran NeoRio Green · 50 ML",
       "brand": "Xerjoff",
@@ -897,22 +929,6 @@
       "volumeMl": 50.0,
       "concentration": null,
       "checkedAt": "2026-12-18T18:53:44.491176+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1339121730",
-      "name": "Xerjoff - Duran Duran NeoRio Yellow · 50 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1759.0,
-      "originalPrice": 2379.0,
-      "discountPercent": 26.1,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-2025-07-31t191537-800-5b17263f839acfe82917540001922025-640-0-941417a56cdad66b1d17605437945647-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-duran-duran-neorio-yellow/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 50.0,
-      "concentration": null,
-      "checkedAt": "2026-12-18T06:34:09.695753+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1396,22 +1412,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-969229528",
-      "name": "Versace - Red Jeans · 75 ML",
-      "brand": "Versace",
-      "shop": "The King of Parfums",
-      "price": 259.0,
-      "originalPrice": 329.0,
-      "discountPercent": 21.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/red-jeans1-57fca6f8a79992a5bd16281988405861-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/tester-versace-red-jeans-versace/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 75.0,
-      "concentration": null,
-      "checkedAt": "2026-12-13T02:52:18.884136+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-336739615",
       "name": "Al Haramain - L'Aventure EDP · 100 ML",
       "brand": "Al Haramain",
@@ -1425,22 +1425,6 @@
       "volumeMl": 100.0,
       "concentration": "EDP",
       "checkedAt": "2026-12-14T07:51:43.813977+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-969228039",
-      "name": "Versace - Blue Jeans · 75 ML",
-      "brand": "Versace",
-      "shop": "The King of Parfums",
-      "price": 299.0,
-      "originalPrice": 378.0,
-      "discountPercent": 20.9,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/blue-jeans1-1ff0ff87a83fcb388416281987532413-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/tester-versace-blue-jeans-versace/?entry_path=category",
-      "category": "Perfumes designer",
-      "volumeMl": 75.0,
-      "concentration": null,
-      "checkedAt": "2026-12-13T02:52:18.884136+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1601,6 +1585,22 @@
       "volumeMl": 75.0,
       "concentration": null,
       "checkedAt": "2026-12-16T12:22:37.983843+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1547906340",
+      "name": "Spirit Of Kings - Matar · 100 ML",
+      "brand": "Spirit Of Kings",
+      "shop": "The King of Parfums",
+      "price": 1299.0,
+      "originalPrice": 1599.0,
+      "discountPercent": 18.8,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351982545-spirit-of-kings-matar-0cbd891064e83f1cfa17848377237370-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/spirit-of-kings-matar-6nhs3/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-26T16:23:08.770455+00:00",
       "basis": "store-listed-reference"
     }
   ]
