@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-27T14:34:10.626806+00:00",
-  "catalogTotal": 3530,
-  "verifiedLast14Days": 3340,
+  "updatedAt": "2026-12-27T19:45:53.339237+00:00",
+  "catalogTotal": 3528,
+  "verifiedLast14Days": 3300,
   "brandsIdentified": 258,
   "shops": [
     "DL Imports",
@@ -12,17 +12,17 @@
   ],
   "categories": {
     "Perfumes": 80,
-    "Perfumes de nicho": 501,
     "Perfumes designer": 69,
-    "Calçados": 676,
     "Perfumes árabes": 113,
+    "Perfumes de nicho": 502,
+    "Roupas": 1666,
+    "Calçados": 676,
     "Bolsas": 171,
-    "Roupas": 1669,
     "Acessórios": 217,
     "Joias": 7,
     "Outros": 27
   },
-  "perfumeCount": 763,
-  "verifiedDeals": 290,
+  "perfumeCount": 764,
+  "verifiedDeals": 284,
   "limitations": "Catálogo público em crescimento. Produtos podem estar indisponíveis e os preços no checkout podem diferir."
 }
