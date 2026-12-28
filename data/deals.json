@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T06:26:53.362942+00:00",
+  "updatedAt": "2026-12-28T17:47:24.850249+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 283,
+  "totalVerifiedDeals": 277,
   "products": [
     {
       "id": "king-1526509776",
@@ -596,22 +596,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1226973986",
-      "name": "Nautica - Voyage · 100 ML",
-      "brand": "Nautica",
-      "shop": "The King of Parfums",
-      "price": 139.0,
-      "originalPrice": 199.0,
-      "discountPercent": 30.2,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/nautica-voyage1-5a6d3ccbaabe46b0d516214636695260-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/nautica-voyage/?entry_path=category",
-      "category": "Perfumes",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-14T07:51:43.813977+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1536244927",
       "name": "Boadicea - Blue Sapphire · 100 ML (S/ CAIXA e COM TAMPA)",
       "brand": "Boadicea",
@@ -1108,22 +1092,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-1270621054",
-      "name": "Nautica - Voyage · 100 (S/CAIXA)",
-      "brand": "Nautica",
-      "shop": "The King of Parfums",
-      "price": 129.0,
-      "originalPrice": 169.0,
-      "discountPercent": 23.7,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/nautica-voyage1-5a6d3ccbaabe46b0d516214636695260-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/nautica-voyage/?entry_path=category",
-      "category": "Perfumes",
-      "volumeMl": null,
-      "concentration": null,
-      "checkedAt": "2026-12-14T07:51:43.813977+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1178300958",
       "name": "Kajal - Lamar · 100 ML",
       "brand": "Kajal",
@@ -1248,7 +1216,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-20T06:17:59.538135+00:00",
+      "checkedAt": "2026-12-28T17:47:16.500781+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1412,22 +1380,6 @@
       "basis": "store-listed-reference"
     },
     {
-      "id": "king-336739615",
-      "name": "Al Haramain - L'Aventure EDP · 100 ML",
-      "brand": "Al Haramain",
-      "shop": "The King of Parfums",
-      "price": 299.0,
-      "originalPrice": 379.0,
-      "discountPercent": 21.1,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/l-aventhure1-59bf5975e5430ddc2b16214636855405-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/al-haramain-laventure-edp/?entry_path=category",
-      "category": "Perfumes árabes",
-      "volumeMl": 100.0,
-      "concentration": "EDP",
-      "checkedAt": "2026-12-14T07:51:43.813977+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
       "id": "king-1584756002",
       "name": "Boadicea - Oud Sapphire · 100 ML (S/CAIXA C/TAMPA)",
       "brand": "Boadicea",
@@ -1460,6 +1412,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1513496488",
+      "name": "Electimuss - Pomona Vitalis · 100 ML",
+      "brand": "Electimuss",
+      "shop": "The King of Parfums",
+      "price": 1999.0,
+      "originalPrice": 2499.0,
+      "discountPercent": 20.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/340618942-electimuss-pomona-vitalis-d48d8fdd9f51a284c517848371345071-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/electimuss-pomona-vitalis-1pbyo/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-28T17:47:16.500781+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1631589285",
       "name": "Parfums De Marly - Delina · 75 ML S/CAIXA",
       "brand": "Parfums De Marly",
@@ -1473,22 +1441,6 @@
       "volumeMl": 75.0,
       "concentration": null,
       "checkedAt": "2026-12-21T01:16:29.900698+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1513496488",
-      "name": "Electimuss - Pomona Vitalis · 100 ML",
-      "brand": "Electimuss",
-      "shop": "The King of Parfums",
-      "price": 1999.0,
-      "originalPrice": 2499.0,
-      "discountPercent": 20.0,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/340618942-electimuss-pomona-vitalis-d48d8fdd9f51a284c517848371345071-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/electimuss-pomona-vitalis-1pbyo/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-19T07:53:10.671409+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1601,6 +1553,54 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-26T16:23:08.770455+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1547278608",
+      "name": "Spirit of Kings - Arrakis · 100 ML",
+      "brand": "Spirit of Kings",
+      "shop": "The King of Parfums",
+      "price": 1299.0,
+      "originalPrice": 1599.0,
+      "discountPercent": 18.8,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351767155-spirit-of-kings-arrakis-86950710768a03201e17848376768383-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/spirit-of-kings-arrakis-y2uw8/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-25T22:53:02.313313+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1538399386",
+      "name": "Jo Malone - Wood Sage & Sea Salt · 100 ML",
+      "brand": "Jo Malone",
+      "shop": "The King of Parfums",
+      "price": 1299.0,
+      "originalPrice": 1599.0,
+      "discountPercent": 18.8,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/348780755-jo-malone-wood-sage-sea-salt-f9b776904cb8fec5c617848374432833-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/jo-malone-wood-sage-sea-salt-178do/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes designer",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-20T00:58:41.244805+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1116202657",
+      "name": "By Kilian - Angels' Share · 100 ML",
+      "brand": "By Kilian",
+      "shop": "The King of Parfums",
+      "price": 3499.0,
+      "originalPrice": 4299.0,
+      "discountPercent": 18.6,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/angels-share1-2d17e278d2fd86631116355424518887-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/by-kilian-angels-share/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-22T00:33:40.016818+00:00",
       "basis": "store-listed-reference"
     }
   ]
