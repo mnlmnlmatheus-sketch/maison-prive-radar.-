@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:51:41.975194+00:00",
+  "updatedAt": "2026-12-28T06:26:53.362942+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
   "totalVerifiedDeals": 283,
   "products": [
@@ -260,6 +260,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1560817162",
+      "name": "Spirit Of Kings - Sagira · 100 ML (S/ CAIXA C/ TAMPA)",
+      "brand": "Spirit Of Kings",
+      "shop": "The King of Parfums",
+      "price": 999.0,
+      "originalPrice": 1599.0,
+      "discountPercent": 37.5,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/352535117-spirit-of-kings-sagira-67b06bd1aad541fc0417848377335556-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/spirit-of-kings-sagira-1h3a6/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-28T06:26:47.455889+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1556851550",
       "name": "Spirit of Kings - Arrakis · 100 ML (S/CAIXA C/TAMPA)",
       "brand": "Spirit of Kings",
@@ -273,22 +289,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-25T22:53:02.313313+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1560817162",
-      "name": "Spirit Of Kings - Sagira · 100 ML (S/ CAIXA C/ TAMPA)",
-      "brand": "Spirit Of Kings",
-      "shop": "The King of Parfums",
-      "price": 999.0,
-      "originalPrice": 1599.0,
-      "discountPercent": 37.5,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/352535117-spirit-of-kings-sagira-67b06bd1aad541fc0417848377335556-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/spirit-of-kings-sagira-1h3a6/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-19T02:08:10.038823+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -864,7 +864,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-19T02:08:10.038823+00:00",
+      "checkedAt": "2026-12-28T06:26:47.455889+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1440,7 +1440,7 @@
       "category": "Perfumes de nicho",
       "volumeMl": 100.0,
       "concentration": null,
-      "checkedAt": "2026-12-19T02:08:10.038823+00:00",
+      "checkedAt": "2026-12-28T06:26:47.455889+00:00",
       "basis": "store-listed-reference"
     },
     {
