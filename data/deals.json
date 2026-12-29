@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T01:53:07.004327+00:00",
+  "updatedAt": "2026-12-29T09:32:07.917040+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 277,
+  "totalVerifiedDeals": 273,
   "products": [
     {
       "id": "king-1526509776",
@@ -481,22 +481,6 @@
       "volumeMl": 90.0,
       "concentration": null,
       "checkedAt": "2026-12-23T08:53:25.752811+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-310141270",
-      "name": "Guy Laroche - Drakkar Noir · 100 ML",
-      "brand": "Guy Laroche",
-      "shop": "The King of Parfums",
-      "price": 219.0,
-      "originalPrice": 319.0,
-      "discountPercent": 31.3,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/drakkar-noir1-25832545dbf17023a016159980637246-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/guy-laroche-drakkar-noir/?entry_path=category",
-      "category": "Perfumes",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-15T05:04:09.965002+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1601,6 +1585,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-22T00:33:40.016818+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1629912695",
+      "name": "Initio - Atomic Rose · 90 ML (S/CAIXA)",
+      "brand": "Initio",
+      "shop": "The King of Parfums",
+      "price": 2199.0,
+      "originalPrice": 2699.0,
+      "discountPercent": 18.5,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/atomic-rose-efd579ba6c83a605bc17206393596264-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/initio-atomic-rose/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 90.0,
+      "concentration": null,
+      "checkedAt": "2026-12-23T21:56:40.657764+00:00",
       "basis": "store-listed-reference"
     }
   ]
