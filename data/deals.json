@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T18:00:44.346758+00:00",
+  "updatedAt": "2026-12-29T23:36:36.277145+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 273,
+  "totalVerifiedDeals": 274,
   "products": [
     {
       "id": "king-1526509776",
@@ -1524,6 +1524,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1538399386",
+      "name": "Jo Malone - Wood Sage & Sea Salt · 100 ML",
+      "brand": "Jo Malone",
+      "shop": "The King of Parfums",
+      "price": 1299.0,
+      "originalPrice": 1599.0,
+      "discountPercent": 18.8,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/348780755-jo-malone-wood-sage-sea-salt-f9b776904cb8fec5c617848374432833-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/jo-malone-wood-sage-sea-salt-178do/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes designer",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-29T23:36:30.733311+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1547906340",
       "name": "Spirit Of Kings - Matar · 100 ML",
       "brand": "Spirit Of Kings",
@@ -1553,22 +1569,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-25T22:53:02.313313+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1538399386",
-      "name": "Jo Malone - Wood Sage & Sea Salt · 100 ML",
-      "brand": "Jo Malone",
-      "shop": "The King of Parfums",
-      "price": 1299.0,
-      "originalPrice": 1599.0,
-      "discountPercent": 18.8,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/348780755-jo-malone-wood-sage-sea-salt-f9b776904cb8fec5c617848374432833-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/jo-malone-wood-sage-sea-salt-178do/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes designer",
-      "volumeMl": 100.0,
-      "concentration": null,
-      "checkedAt": "2026-12-20T00:58:41.244805+00:00",
       "basis": "store-listed-reference"
     },
     {
