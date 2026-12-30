@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T23:36:36.277145+00:00",
+  "updatedAt": "2026-12-30T06:21:38.843621+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 274,
+  "totalVerifiedDeals": 275,
   "products": [
     {
       "id": "king-1526509776",
@@ -161,6 +161,22 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-21T17:54:56.252322+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1302892091",
+      "name": "Kajal - Masa · 100 ML",
+      "brand": "Kajal",
+      "shop": "The King of Parfums",
+      "price": 1299.0,
+      "originalPrice": 2199.0,
+      "discountPercent": 40.9,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/msa-6d36a5cc6d878d174a17468044847838-640-0-5399c2dbdc77af6ff517567354393791-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/kajal-masa/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-30T06:21:31.585705+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1233,22 +1249,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-16T12:22:37.983843+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-329630222",
-      "name": "Viktor&Rolf - Spicebomb Extreme · 90 ML",
-      "brand": "Viktor&Rolf",
-      "shop": "The King of Parfums",
-      "price": 899.0,
-      "originalPrice": 1149.0,
-      "discountPercent": 21.8,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/spice-extreme1-81a40cdc83f80a72ea16196308593227-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/viktorrolf-spicebomb-extreme/?entry_path=category",
-      "category": "Perfumes",
-      "volumeMl": 90.0,
-      "concentration": null,
-      "checkedAt": "2026-12-16T01:09:45.567867+00:00",
       "basis": "store-listed-reference"
     },
     {
