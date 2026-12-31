@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T10:51:50.769948+00:00",
-  "catalogTotal": 3533,
-  "verifiedLast14Days": 3196,
+  "updatedAt": "2026-12-31T18:44:35.551800+00:00",
+  "catalogTotal": 3543,
+  "verifiedLast14Days": 3214,
   "brandsIdentified": 265,
   "shops": [
     "DL Imports",
@@ -11,18 +11,18 @@
     "The King of Parfums"
   ],
   "categories": {
-    "Perfumes de nicho": 534,
-    "Perfumes": 71,
+    "Perfumes": 76,
+    "Perfumes árabes": 109,
+    "Perfumes de nicho": 543,
+    "Calçados": 684,
     "Perfumes designer": 71,
-    "Perfumes árabes": 110,
-    "Roupas": 1642,
-    "Calçados": 680,
+    "Roupas": 1637,
+    "Acessórios": 211,
     "Bolsas": 178,
-    "Acessórios": 213,
     "Joias": 7,
     "Outros": 27
   },
-  "perfumeCount": 786,
-  "verifiedDeals": 253,
+  "perfumeCount": 799,
+  "verifiedDeals": 258,
   "limitations": "Catálogo público em crescimento. Produtos podem estar indisponíveis e os preços no checkout podem diferir."
 }

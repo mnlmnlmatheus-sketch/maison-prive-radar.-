@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T10:51:50.769948+00:00",
+  "updatedAt": "2026-12-31T18:44:35.551800+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 253,
+  "totalVerifiedDeals": 258,
   "products": [
     {
       "id": "king-1526509776",
@@ -1508,6 +1508,38 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1586335155",
+      "name": "Birkholz - Bordeaux Plaisir de la Nuit · 100 ML (S/CAIXA)",
+      "brand": "Birkholz",
+      "shop": "The King of Parfums",
+      "price": 1599.0,
+      "originalPrice": 1959.0,
+      "discountPercent": 18.4,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/354146981-birkholz-bordeaux-plaisir-de-la-nuit-be6531aceba388fcab17848379088187-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/birkholz-bordeaux-plaisir-de-la-nuit-1nhgt/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-31T18:44:27.940574+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1582899444",
+      "name": "Birkholz - Saint Tropez Eclat du Soleil · 100 ML (S/ CAIXA)",
+      "brand": "Birkholz",
+      "shop": "The King of Parfums",
+      "price": 1799.0,
+      "originalPrice": 2199.0,
+      "discountPercent": 18.2,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/351980381-birkholz-saint-tropez-eclat-du-soleil-fdf0f748cbea86f47d17848377063783-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/birkholz-saint-tropez-eclat-du-soleil-12rxp/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2026-12-31T18:44:27.940574+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1582899807",
       "name": "Birkholz - Visions Of Venice · 100 ML (S/ CAIXA)",
       "brand": "Birkholz",
@@ -1569,38 +1601,6 @@
       "volumeMl": 75.0,
       "concentration": null,
       "checkedAt": "2026-12-24T10:19:16.340106+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1024145837",
-      "name": "Tom Ford - Noir Extreme Parfum · 50 ML",
-      "brand": "Tom Ford",
-      "shop": "The King of Parfums",
-      "price": 1399.0,
-      "originalPrice": 1699.0,
-      "discountPercent": 17.7,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/233011354-tom-ford-noir-extreme-parfum-b4d37c24942f61b7b217848322952493-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/tom-ford-noir-extreme-parfum/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 50.0,
-      "concentration": "Parfum",
-      "checkedAt": "2026-12-22T00:33:40.016818+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1067589632",
-      "name": "Unique'e Luxury - Mashumaro · 1OO ML",
-      "brand": "Unique'e Luxury",
-      "shop": "The King of Parfums",
-      "price": 3299.0,
-      "originalPrice": 3999.0,
-      "discountPercent": 17.5,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/captura-de-tela-2024-11-19-164447-fe77dea940e3b9198c17320462969721-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/uniquee-luxury-mashumaro/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": null,
-      "concentration": null,
-      "checkedAt": "2026-12-29T01:52:59.125630+00:00",
       "basis": "store-listed-reference"
     }
   ]
