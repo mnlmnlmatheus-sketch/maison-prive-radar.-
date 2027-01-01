@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T18:44:35.551800+00:00",
+  "updatedAt": "2027-01-01T00:33:29.320703+00:00",
   "basis": "Desconto anunciado pela própria loja; não comparar com preço histórico",
-  "totalVerifiedDeals": 258,
+  "totalVerifiedDeals": 261,
   "products": [
     {
       "id": "king-1526509776",
@@ -81,22 +81,6 @@
       "volumeMl": 100.0,
       "concentration": null,
       "checkedAt": "2026-12-23T02:18:06.622026+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1353110336",
-      "name": "Xerjoff - Torino 22 · 50 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1599.0,
-      "originalPrice": 2999.0,
-      "discountPercent": 46.7,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/torino221-2202e8d763d0343d9e16891145911598-640-0-fe4b3b211c9c2762ed17618355248275-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-torino22/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 50.0,
-      "concentration": null,
-      "checkedAt": "2026-12-17T21:12:49.720052+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -372,6 +356,22 @@
       "basis": "store-listed-reference"
     },
     {
+      "id": "king-1487252774",
+      "name": "Marc-Antoine Barrois - B683 · 100 ML",
+      "brand": "Marc-Antoine Barrois",
+      "shop": "The King of Parfums",
+      "price": 1999.0,
+      "originalPrice": 3104.0,
+      "discountPercent": 35.6,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/334474439-marc-antoine-barrois-b683-c8531d8673e26bb2a017848367717659-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/marc-antoine-barrois-b683-1k2c7/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2027-01-01T00:33:23.388137+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
       "id": "king-1048984450",
       "name": "Xerjoff - Tony Iommi Deified Parfum · 50ML",
       "brand": "Xerjoff",
@@ -481,6 +481,22 @@
       "volumeMl": 90.0,
       "concentration": null,
       "checkedAt": "2026-12-23T08:53:25.752811+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1518673646",
+      "name": "Electimuss - Aurora · 100 ML",
+      "brand": "Electimuss",
+      "shop": "The King of Parfums",
+      "price": 1699.0,
+      "originalPrice": 2499.0,
+      "discountPercent": 32.0,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/342266241-electimuss-aurora-7acf5f0d8600af978117848372284104-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/electimuss-aurora-12rkf/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2027-01-01T00:33:23.388137+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -897,6 +913,22 @@
       "volumeMl": 50.0,
       "concentration": null,
       "checkedAt": "2026-12-25T17:44:47.483403+00:00",
+      "basis": "store-listed-reference"
+    },
+    {
+      "id": "king-1489596624",
+      "name": "Marc Antoine Barrois - Aldebaran · 100 ML",
+      "brand": "Marc Antoine Barrois",
+      "shop": "The King of Parfums",
+      "price": 1999.0,
+      "originalPrice": 2699.0,
+      "discountPercent": 25.9,
+      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/334927280-marc-antoine-barrois-aldebaran-aef18d36e23960bc4917848368137058-1024-1024.webp",
+      "url": "https://www.thekingofparfums.com.br/produtos/marc-antoine-barrois-aldebaran-1bwke/?entry_path=category&entry_category_id=8624724",
+      "category": "Perfumes de nicho",
+      "volumeMl": 100.0,
+      "concentration": null,
+      "checkedAt": "2027-01-01T00:33:23.388137+00:00",
       "basis": "store-listed-reference"
     },
     {
@@ -1569,38 +1601,6 @@
       "volumeMl": 50.0,
       "concentration": null,
       "checkedAt": "2026-12-25T03:05:19.137057+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1424544386",
-      "name": "Xerjoff - Torino24 · 50 ML",
-      "brand": "Xerjoff",
-      "shop": "The King of Parfums",
-      "price": 1799.0,
-      "originalPrice": 2199.0,
-      "discountPercent": 18.2,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/torino-24-1e590dfdd067020ac317416310087119-640-0-90387b41b6153cc04117696171346030-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/xerjoff-torino24-15k99/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 50.0,
-      "concentration": null,
-      "checkedAt": "2026-12-24T02:37:31.738975+00:00",
-      "basis": "store-listed-reference"
-    },
-    {
-      "id": "king-1580617390",
-      "name": "Memo Paris - French Leather · 75 ML (S/CAIXA S/TAMPA)",
-      "brand": "Memo Paris",
-      "shop": "The King of Parfums",
-      "price": 1399.0,
-      "originalPrice": 1699.0,
-      "discountPercent": 17.7,
-      "image": "https://acdn-us.mitiendanube.com/stores/001/216/674/products/novo-projeto-43-bcc946b5cd17f66f6117225522263589-640-0-7188cad07ca45504e717510738939590-1024-1024.webp",
-      "url": "https://www.thekingofparfums.com.br/produtos/memo-paris-french-leather1/?entry_path=category&entry_category_id=8624724",
-      "category": "Perfumes de nicho",
-      "volumeMl": 75.0,
-      "concentration": null,
-      "checkedAt": "2026-12-24T10:19:16.340106+00:00",
       "basis": "store-listed-reference"
     }
   ]
